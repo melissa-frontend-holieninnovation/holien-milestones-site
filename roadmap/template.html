@@ -5,32 +5,39 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#12324b">
-<title>Holien milestones · Portfolio and SenditGo roadmap</title>
+<title>SenditGo · Current roadmap</title>
 <style>{{css}}</style>
 </head>
 <body>
 <main>
-<h1 class="sr-only">Holien milestones · Portfolio roadmap</h1>
-<nav class="portfolio-tools" aria-label="Portfolio chart controls">
-<div><button id="snapshot-jump" type="button">v1.5 snapshot</button><button id="scope-jump" type="button">December–May scope</button><button id="fit" type="button" aria-pressed="false">Fit chart</button></div>
-<div><label class="release-filter">Release <select id="release"></select></label><a href="#chart-title">Feature details</a><a href="{{svg}}">Full-size chart ↗</a></div>
+<h1 class="sr-only">SenditGo · Current roadmap</h1>
+<nav class="portfolio-tools" aria-label="Roadmap controls">
+<div><button id="scope-jump" type="button">Current work</button><button id="fit" type="button" aria-pressed="false">Fit chart</button><div class="switch" aria-label="Timeline scale"><button type="button" id="monthly" aria-pressed="true">Monthly</button><button type="button" id="weekly" aria-pressed="false">Weekly</button></div><div id="pager" hidden><button type="button" id="previous" aria-label="Previous weeks">←</button> <span id="period"></span> <button type="button" id="next" aria-label="Next weeks">→</button></div></div>
+<div><label class="release-filter">Release <select id="release"></select></label><a id="details-link" href="#chart-title">Feature details</a><a href="{{svg}}">Full-size chart ↗</a>{{archive}}</div>
 </nav>
-<div id="portfolio-chart" class="portfolio-chart" role="region" aria-label="Scrollable portfolio Gantt" tabindex="0">{{portfolio_chart}}</div>
+<form id="filters"><label>Workstream<select id="lane"></select></label><label>Platform<select id="surface"></select></label><label>Planning priority<select id="priority"></select></label><label>Engineering priority<select id="engineering"></select></label><label>Status<select id="status"></select></label><label class="search">Find a feature<input id="query" type="search" placeholder="Search current work or history"></label><button type="reset">Clear</button></form>
+<div class="bar"><button type="button" id="queue" aria-pressed="false">Delivery priority queue</button><span id="count" aria-live="polite"></span></div>
+<p class="capacity-note">Web and App share the confirmed Melissa + AI implementation capacity. App build dates and full V2 completion await scoped estimates and an allocated slot. May is a target.</p>
+<p class="chart-key"><span><i class="work-key" aria-hidden="true"></i> Solid = booked / confirmed work</span><span><i class="work-key proposed-key" aria-hidden="true"></i> Dashed = proposed / forecast</span><span><i class="milestone-key" aria-hidden="true"></i> Diamonds = checkpoints</span><span>End of a reserved test window does not imply completion.</span></p>
+<div id="portfolio-chart" class="portfolio-chart" role="region" aria-label="Scrollable current SenditGo Gantt" tabindex="0">{{portfolio_chart}}</div>
 <div id="portfolio-tip" role="status" hidden></div>
-<p class="portfolio-caption">September v1.5 planning snapshot and December SenditGo scope · Updated {{updated}} Taipei · {{portfolio}}</p>
-<section aria-labelledby="chart-title"><div class="title-line"><h2 id="chart-title" tabindex="-1">SenditGo feature details</h2></div>
-<form id="filters"><label>Product<select id="lane"></select></label><label>Platform<select id="surface"></select></label><label>Planning priority<select id="priority"></select></label><label>Engineering priority<select id="engineering"></select></label><label>Status<select id="status"></select></label><label class="search">Find a feature<input id="query" type="search" placeholder="Search by title or ID"></label><button type="reset">Clear</button></form>
-<div class="bar"><div class="switch" aria-label="Timeline scale"><button type="button" id="monthly" aria-pressed="true">Monthly</button><button type="button" id="weekly" aria-pressed="false">Weekly</button></div><div id="pager" hidden><button type="button" id="previous" aria-label="Previous weeks">←</button> <span id="period"></span> <button type="button" id="next" aria-label="Next weeks">→</button></div><button type="button" id="queue" aria-pressed="false">AU priority queue</button><span id="count" aria-live="polite"></span></div>
-<div class="scale" aria-label="Timeline dates"><b>Planning window</b><div class="ticks" id="ticks"></div></div>
-<div class="scale marker-row"><span>◆ Milestones</span><div id="markers"></div></div>
+<p class="portfolio-caption">Updated {{updated}} Taipei · Select a bar for its work stage, capacity assumption, release candidate and dependencies.</p>
+<p id="chart-empty" class="empty" hidden>No current dated work matches. Open Feature details &amp; history to see matching records.</p>
 <p id="selected-milestone" role="status" hidden></p>
-<div id="timeline"></div><noscript>Enable JavaScript for filtering and feature details, or open the full-size chart above.</noscript>
+<section id="undated-scope" class="undated-scope" aria-labelledby="undated-title">
+<h2 id="undated-title">Core scope awaiting dated slots</h2>
+<p>Work packages and open decisions awaiting dates. The next checkpoint is a planning or readiness review.</p>
+<div class="scope-table-wrap"><table><thead><tr><th scope="col">Scope</th><th scope="col">Next checkpoint</th><th scope="col">What is needed</th></tr></thead><tbody id="undated-scope-rows"></tbody></table></div>
 </section>
-<section aria-labelledby="release-title"><h2 id="release-title">Release outlook</h2><div class="outlook">{{outlook}}</div></section>
+<section><details id="feature-register" class="secondary feature-register"><summary id="chart-title" tabindex="-1">Feature details &amp; history</summary>
+<p class="register-caption">Current work, open decisions and completed records. Related reports point to their scheduled package so shared work is counted once.</p>
+<div id="timeline"></div><noscript>Enable JavaScript for filtering and feature details, or open the full-size chart above.</noscript>
+</details></section>
+<section><details class="secondary"><summary id="release-title">Release outlook</summary><div class="outlook">{{outlook}}</div></details></section>
 <section><details class="secondary"><summary>Rolling biweekly release windows</summary><div class="cycle-list">{{cycles}}</div></details></section>
-<section><h2>Decision and release milestones</h2><div class="milestones">{{milestones}}</div></section>
-<section><h2>Path to release</h2><div class="notes">{{path}}</div></section>
-<footer>HOLIEN milestones · Sterling redevelopment remains parked pending scope review. {{archive}}</footer>
+<section><details class="secondary"><summary>Decision and release milestones</summary><div class="milestones">{{milestones}}</div></details></section>
+<section><details class="secondary"><summary>Path to release</summary><div class="notes">{{path}}</div></details></section>
+<footer>SenditGo · Current roadmap {{portfolio}}</footer>
 </main>
 <script type="application/json" id="data">{{data}}</script>
 {{private}}

@@ -2,9 +2,39 @@
 const roadmap = JSON.parse(document.getElementById('data').textContent);
 const features = roadmap.features;
 const byId = new Map(features.map(item => [item.id, item]));
+const planning = item => item.planning || {};
+const reportedTime = item => {
+  const value = Date.parse(planning(item).reportedAt || '');
+  return Number.isFinite(value) ? value : Number.MAX_SAFE_INTEGER;
+};
+const reportedLabel = item => {
+  const value = reportedTime(item);
+  return value === Number.MAX_SAFE_INTEGER ? '' : new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'}).format(value)+' Taipei';
+};
+const hasRankedQueue = features.some(item => Number.isInteger(planning(item).queueRank));
+const historical = item => /^(released|resolved|historical|archived|cancelled|complete|done)$/i.test(item.status);
+function scheduledItem(item) {
+  const seen = new Set([item.id]);
+  while (planning(item).scheduledVia && byId.has(planning(item).scheduledVia) && !seen.has(planning(item).scheduledVia)) {
+    item = byId.get(planning(item).scheduledVia);
+    seen.add(item.id);
+  }
+  return item;
+}
+function workWindow(item) {
+  const work = scheduledItem(item);
+  if (!work.start) return 'Not scheduled';
+  const plan = planning(work);
+  const startSession = plan.startSession || 'AM';
+  const endSession = plan.endSession || 'PM';
+  if (startSession === 'PM' || endSession === 'AM') {
+    if (work.start === work.finish && startSession === endSession) return work.start+' '+startSession;
+    return work.start+' '+startSession+' – '+work.finish+' '+endSession;
+  }
+  return work.start + (work.finish !== work.start ? ' – '+work.finish : '');
+}
 const day = 86400000;
 const parseDate = value => Date.parse(value + 'T00:00:00Z');
-
 const first = parseDate(roadmap.begin);
 const last = parseDate(roadmap.end) + day;
 const today = parseDate(new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Taipei'}).format(new Date()));
@@ -13,6 +43,7 @@ const get = id => document.getElementById(id);
 const select = id => /** @type {HTMLSelectElement} */ (get(id));
 const queryBox = /** @type {HTMLInputElement} */ (get('query'));
 const filters = /** @type {HTMLFormElement} */ (get('filters'));
+const register = /** @type {HTMLDetailsElement} */ (get('feature-register'));
 const hooks = /** @type {{linkedTitle?: (id:string)=>string, linkedSearch?: (id:string)=>string, appendLinkedDetails?: (id:string, dl:HTMLElement)=>void}} */ (window);
 const openGroups = new Set(roadmap.lanes.slice(0, 2));
 const openPackages = new Set();
@@ -30,7 +61,7 @@ function options(id, values, label) {
   select(id).add(new Option(label, ''));
   for (const value of values) select(id).add(new Option(value, value));
 }
-options('lane', roadmap.lanes, 'All products');
+options('lane', roadmap.lanes, 'All workstreams');
 options('surface', [...new Set(features.flatMap(x => x.surfaces))].sort(), 'All platforms');
 options('priority', [...new Set(features.map(x => x.priority))].sort(), 'All priorities');
 options('engineering', ['P0','P1','P2','Unrated'], 'All priorities');
@@ -42,70 +73,78 @@ function releaseWindow(item) {
 }
 options('release', [...new Set(features.map(releaseWindow))].sort(), 'All releases');
 const portfolioChart = get('portfolio-chart');
+const chartSvg = /** @type {SVGSVGElement} */ (portfolioChart.querySelector('svg'));
+const axisLeft = Number(chartSvg.getAttribute('data-axis-left'));
+const pixelsPerDay = Number(chartSvg.getAttribute('data-day-width'));
 const tip = get('portfolio-tip');
 const dayMarker = portfolioChart.querySelector('#portfolio-today');
 if (dayMarker) {
-  const origin = parseDate(dayMarker.getAttribute('data-origin'));
-  const pixelsPerDay = Number(dayMarker.getAttribute('data-day-width'));
-  const left = Number(dayMarker.getAttribute('data-axis-left'));
-  if (today >= origin && today < last) {
-    dayMarker.setAttribute('transform', 'translate('+(left+(today-origin)/day*pixelsPerDay)+' 0)');
+  if (today >= first && today < last) {
+    dayMarker.setAttribute('transform', 'translate('+(axisLeft+(today-first)/day*pixelsPerDay)+' 0)');
+    dayMarker.setAttribute('display', 'inline');
     dayMarker.querySelector('text').textContent = 'Today · '+shortDate(today);
-  } else {
-    dayMarker.setAttribute('display','none');
-  }
-}
-for (const feature of portfolioChart.querySelectorAll('[data-tip]')) {
-  feature.setAttribute('tabindex','0');
-  feature.setAttribute('aria-label',JSON.parse(feature.getAttribute('data-tip')).name);
+  } else dayMarker.setAttribute('display','none');
 }
 function scrollPortfolio(x, y) {
-  const svg = portfolioChart.querySelector('svg');
-  const scale = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width;
+  const scale = chartSvg.getBoundingClientRect().width / chartSvg.viewBox.baseVal.width;
   portfolioChart.scrollTo({left:Math.max(0,x*scale-12),top:Math.max(0,y*scale-8)});
 }
+function setFit(fit) {
+  portfolioChart.classList.toggle('fit',fit);
+  get('fit').setAttribute('aria-pressed',String(fit));
+}
 function jumpToScope() {
-  const group = portfolioChart.querySelector('#current-scope');
-  if (!(group instanceof SVGGraphicsElement)) return;
   const matches = Array.from(portfolioChart.querySelectorAll('[data-feature-id]:not([data-filtered-out])'));
   if (!matches.length) {
+    register.open=true;
     get('chart-title').focus();
+    get('chart-title').scrollIntoView({block:'start'});
     return;
   }
   const filtered = select('release').value || queryBox.value || select('lane').value || select('surface').value || select('priority').value || select('engineering').value || select('status').value || queueOrder;
-  const svgRect = portfolioChart.querySelector('svg').getBoundingClientRect();
-  const mark = matches[0].getBoundingClientRect();
   if (filtered) {
+    const svgRect = chartSvg.getBoundingClientRect();
+    const mark = matches[0].getBoundingClientRect();
     portfolioChart.scrollTo({left:Math.max(0,mark.left-svgRect.left-32),top:Math.max(0,mark.top-svgRect.top-65)});
-  } else {
-    const origin = dayMarker ? parseDate(dayMarker.getAttribute('data-origin')) : first;
-    const left = dayMarker ? Number(dayMarker.getAttribute('data-axis-left')) + (first-origin)/day*Number(dayMarker.getAttribute('data-day-width')) : 0;
-    scrollPortfolio(left-40,group.getBBox().y);
-  }
+  } else scrollPortfolio(Math.max(0,(Math.min(Math.max(today,first),last-day)-first)/day*pixelsPerDay),0);
 }
 get('scope-jump').onclick=jumpToScope;
-get('snapshot-jump').onclick=()=>scrollPortfolio(0,0);
 get('fit').onclick=()=>{
-  const fit=portfolioChart.classList.toggle('fit');
-  get('fit').setAttribute('aria-pressed',String(fit));
+  const fit=!portfolioChart.classList.contains('fit');
+  setFit(fit);
   if (fit) scrollPortfolio(0,0);
 };
+get('details-link').onclick=()=>{register.open=true;};
+let describedFeature = null;
+function hideTooltip() {
+  tip.hidden=true;
+  if (describedFeature) describedFeature.removeAttribute('aria-describedby');
+  describedFeature=null;
+}
 function tooltip(event) {
   if (!(event.target instanceof Element)) return;
-  const feature = event.target.closest('[data-tip],[data-feature-id]');
-  if (!feature) {tip.hidden=true;return;}
-  const id = feature.getAttribute('data-feature-id');
-  const item = byId.get(id);
-  const raw = feature.getAttribute('data-tip');
-  let description;
+  const feature = event.target.closest('[data-feature-id],[data-marker-title]');
+  if (!feature) {hideTooltip();return;}
+  const item = byId.get(feature.getAttribute('data-feature-id'));
+  let lines;
   if (item) {
-    description = [item.title, item.start+' – '+item.finish, item.status+' · '+item.confidence, item.scope];
-  } else if (raw) {
-    const archive = JSON.parse(raw);
-    description = [archive.name, 'v1.5 · '+archive.span, ...(archive.rows||[]).map(r=>r.join(' · '))];
-  } else return;
-  tip.textContent=description.filter(Boolean).join('\n');
+    const plan = planning(item);
+    lines=[item.title,
+      (plan.queueRank ? 'Queue #'+plan.queueRank+' · ' : '')+'Planning '+item.priority+' · '+item.status,
+      'Work window: '+workWindow(item)+' · '+item.confidence,
+      'Release candidate: '+(item.release || 'Not assigned'),
+      plan.checkpoint ? 'Next checkpoint: '+plan.checkpoint : '',
+      plan.resourcePool ? 'Capacity: '+plan.resourcePool : '',
+      plan.workType ? 'Stage: '+plan.workType : '',
+      plan.readiness,plan.estimateBasis,item.scope];
+  }
+  else lines=[feature.getAttribute('data-marker-title'),feature.getAttribute('data-day'),feature.getAttribute('data-note')];
+  if (describedFeature && describedFeature!==feature) describedFeature.removeAttribute('aria-describedby');
+  describedFeature=feature;
+  const text=lines.filter(Boolean).join('\n');
+  if (tip.textContent!==text) tip.textContent=text;
   tip.hidden=false;
+  feature.setAttribute('aria-describedby','portfolio-tip');
   const bounds=feature.getBoundingClientRect();
   const x=event.clientX ?? Math.max(0,bounds.left);
   const y=event.clientY ?? Math.max(0,bounds.top);
@@ -114,67 +153,34 @@ function tooltip(event) {
 }
 portfolioChart.addEventListener('pointermove',tooltip);
 portfolioChart.addEventListener('focusin',tooltip);
-portfolioChart.addEventListener('pointerleave',()=>{tip.hidden=true;});
-portfolioChart.addEventListener('focusout',()=>{tip.hidden=true;});
-portfolioChart.addEventListener('scroll',()=>{tip.hidden=true;});
+portfolioChart.addEventListener('pointerleave',hideTooltip);
+portfolioChart.addEventListener('focusout',hideTooltip);
+portfolioChart.addEventListener('scroll',hideTooltip);
 portfolioChart.addEventListener('click',event=>{
   if (!(event.target instanceof Element)) return;
-  const feature=event.target.closest('[data-feature-id]');
-  if (feature) {
-    tip.hidden=true;
-    const id=feature.getAttribute('data-feature-id');
-    if (location.hash==='#'+id) reveal();
-    return;
+  const feature=event.target.closest('[data-feature-id],[data-marker-title]');
+  if (!feature) return;
+  const marker=feature.getAttribute('data-marker-title');
+  if (marker) {
+    get('selected-milestone').hidden=false;
+    get('selected-milestone').textContent=feature.getAttribute('data-day')+' · '+marker+' · '+feature.getAttribute('data-note');
   }
-  tooltip(event);
+  const href=feature.getAttribute('href') || '';
+  if (href.startsWith('#')) {
+    hideTooltip();
+    if (location.hash===href) reveal();
+  } else tooltip(event);
 });
-document.addEventListener('keydown',event=>{if(event.key==='Escape')tip.hidden=true;});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')hideTooltip();});
 select('release').addEventListener('change',()=>{render();if(select('release').value)jumpToScope();});
 function windowBounds() {
   const start = weekly ? first + weekPage*28*day : first;
   return [start, weekly ? Math.min(last,start+28*day) : last];
 }
-function todayMarker(parent, start, end, label) {
-  if (today < start || today >= end) return;
-  const el = node('span',label ? 'Today' : '', 'today');
-  el.style.left = ((today-start)/(end-start)*100) + '%';
-  parent.append(el);
-}
-function drawAxis(start,end) {
-  const ticks = get('ticks');
-  ticks.replaceChildren();
-  for (let date = start; date < end;) {
-    const instant = new Date(date);
-    const text = weekly ? shortDate(date) : instant.toLocaleDateString('en-GB',{month:'short',timeZone:'UTC'});
-    const tick = node('span',text,'tick');
-    tick.style.left = ((date-start)/(end-start)*100) + '%';
-    ticks.append(tick);
-    date = weekly ? date+7*day : Date.UTC(instant.getUTCFullYear(),instant.getUTCMonth()+1,1);
-  }
-  todayMarker(ticks,start,end,true);
-  const markers = get('markers');
-  markers.replaceChildren();
-  const ends = [];
-  const width = Math.max(100,ticks.getBoundingClientRect().width);
-  for (const mark of roadmap.markers) {
-    const date = parseDate(mark.day);
-    if (date < start || date >= end) continue;
-    const position = (date-start)/(end-start)*100;
-    let level = ends.findIndex(x => position-x > 1800/width);
-    if (level < 0) level=ends.length;
-    ends[level]=position;
-    const button = node('button','◆','diamond');
-    button.title = shortDate(date)+' · '+mark.title;
-    button.setAttribute('aria-label',button.title);
-    button.style.left = 'clamp(0px, '+position+'%, calc(100% - 16px))';
-    button.style.top = level*19+'px';
-    button.onclick = () => {
-      get('selected-milestone').hidden = false;
-      get('selected-milestone').textContent = button.title+' · '+mark.note;
-    };
-    markers.append(button);
-  }
-  markers.style.height = Math.max(1,ends.length)*19+'px';
+function jumpToWeek() {
+  const [start]=windowBounds();
+  setFit(false);
+  scrollPortfolio((start-first)/day*pixelsPerDay,0);
 }
 function detail(dl, label, value) {
   if (!value) return;
@@ -193,24 +199,19 @@ function disclosure(cls, key, openSet, summary, initiallyOpen) {
   });
   return details;
 }
-function drawFeature(item,start,end) {
+function drawFeature(item) {
+  const plan = planning(item);
+  const work = scheduledItem(item);
+  const workPlan = planning(work);
   const summary = node('summary',undefined,'row');
   const name = node('span',typeof hooks.linkedTitle === 'function' ? hooks.linkedTitle(item.id) : item.title,'name');
+  if (plan.queueRank) name.prepend(node('span','#'+String(plan.queueRank).padStart(2,'0')+' · '+item.priority,'queue-rank'));
   if (/blocked|awaiting|decision/i.test(item.status)) name.append(node('span',item.status,'flag'));
-  const dateText = item.start ? item.start + (item.finish !== item.start ? ' – '+item.finish : '') : 'Unscheduled';
-  name.append(node('span', dateText,'date-range'));
-  const track = node('span',undefined,'track');
-  const a = item.start && parseDate(item.start);
-  const b = item.finish && parseDate(item.finish)+day;
-  if (a && b && b>start && a<end) {
-    const bar = node('span',undefined,'range'+(item.confidence==='Forecast'?' forecast':''));
-    bar.style.left = ((Math.max(a,start)-start)/(end-start)*100)+'%';
-    bar.style.width = ((Math.min(b,end)-Math.max(a,start))/(end-start)*100)+'%';
-    bar.title = dateText;
-    track.append(bar);
-  } else track.append(node('span',a?'Outside view':'Unscheduled','undated'));
-  todayMarker(track,start,end,false);
-  summary.append(name,track);
+  const dateText = workWindow(item);
+  const dates = node('span',undefined,'feature-date');
+  dates.append(node('span','Work: '+dateText));
+  if (work.release) dates.append(node('span','Release candidate: '+work.release,'release-date'));
+  summary.append(name,dates);
   const block = disclosure('feature',item.id,openFeatures,summary,false);
   block.id = item.id;
   const panel = node('div',undefined,'panel');
@@ -222,9 +223,22 @@ function drawFeature(item,start,end) {
   detail(dl,'Planning priority',item.priority);
   detail(dl,'Engineering priority',item.engineeringPriority);
   detail(dl,'AU urgency',item.urgency);
-  detail(dl,'Planned work',dateText);
-  detail(dl,'Date confidence',item.confidence);
-  detail(dl,'Release window',item.release || 'TBD');
+  detail(dl,'Reported',reportedLabel(item));
+  detail(dl,'Queue position',workPlan.queueRank ? '#'+workPlan.queueRank : '');
+  detail(dl,'Resource pool',workPlan.resourcePool);
+  detail(dl,'Concurrent stream slots',workPlan.capacityUnits == null ? '' : String(workPlan.capacityUnits));
+  detail(dl,'Work stage',workPlan.workType);
+  detail(dl,'Readiness',plan.readiness || workPlan.readiness);
+  detail(dl,'Work window',dateText);
+  detail(dl,'Date confidence',work.confidence);
+  detail(dl,'Scheduling basis',workPlan.estimateBasis);
+  detail(dl,'Release candidate',work.release || 'Not assigned');
+  detail(dl,'Next checkpoint',plan.checkpoint || workPlan.checkpoint);
+  if (work.id !== item.id) {
+    const a = node('a',work.title);
+    a.href = '#'+work.id;
+    detail(dl,'Scheduled through',a);
+  }
   detail(dl,'Actual date',item.actual);
   detail(dl,'Scope',item.scope);
   if (item.dependencies.length) {
@@ -242,7 +256,6 @@ function drawFeature(item,start,end) {
 }
 function render() {
   const [start,end] = windowBounds();
-  drawAxis(start,end);
   get('pager').hidden = !weekly;
   (/** @type {HTMLButtonElement} */ (get('previous'))).disabled = weekPage===0;
   (/** @type {HTMLButtonElement} */ (get('next'))).disabled = end===last;
@@ -250,42 +263,47 @@ function render() {
   get('monthly').setAttribute('aria-pressed',String(!weekly));
   get('weekly').setAttribute('aria-pressed',String(weekly));
   const query = queryBox.value.toLowerCase().trim();
-  const visible = features.filter(x => (!select('release').value || releaseWindow(x)===select('release').value) && (!queueOrder || x.id.startsWith('AU-')) && (!select('lane').value || x.lane===select('lane').value) &&
+  const inQueue = x => hasRankedQueue ? Number.isInteger(planning(x).queueRank) : x.id.startsWith('AU-') && !historical(x) && !planning(x).scheduledVia;
+  const visible = features.filter(x => (!select('release').value || releaseWindow(scheduledItem(x))===select('release').value) && (!queueOrder || inQueue(x)) && (!select('lane').value || x.lane===select('lane').value) &&
     (!select('surface').value || x.surfaces.includes(select('surface').value)) &&
     (!select('priority').value || x.priority===select('priority').value) &&
     (!select('engineering').value || x.engineeringPriority.split(', ').includes(select('engineering').value)) &&
     (!select('status').value || x.status===select('status').value) &&
-    (!query || (x.title+' '+x.id+' '+x.group+' '+(typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(x.id) : '')).toLowerCase().includes(query)));
-  get('count').textContent = visible.length+' of '+features.length+' records';
-  const visibleIds = new Set(visible.map(x=>x.id));
-  portfolioChart.classList.toggle('week-grid',weekly);
-  for (const bar of portfolioChart.querySelectorAll('[data-feature-id]')) {
-    bar.toggleAttribute('data-filtered-out',!visibleIds.has(bar.getAttribute('data-feature-id')));
+    (!query || (x.title+' '+x.id+' '+x.group+' '+Object.values(planning(x)).join(' ')+' '+(typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(x.id) : '')).toLowerCase().includes(query)));
+  if (queueOrder) {
+    const rank = value => ['P0','P1','P2','Unrated'].indexOf(value);
+    visible.sort((a,b)=>(planning(a).queueRank || 9999)-(planning(b).queueRank || 9999) || rank(a.priority)-rank(b.priority) || reportedTime(a)-reportedTime(b) || a.id.localeCompare(b.id));
   }
+  const visibleIds = new Set(visible.flatMap(x=>[x.id,scheduledItem(x).id]));
+  portfolioChart.classList.toggle('week-grid',weekly);
+  let chartItems=0;
+  for (const bar of portfolioChart.querySelectorAll('[data-feature-id]')) {
+    const show=visibleIds.has(bar.getAttribute('data-feature-id'));
+    bar.toggleAttribute('data-filtered-out',!show);
+    if (show) chartItems++;
+  }
+  get('count').textContent = chartItems+' scheduled packages · '+visible.length+' of '+features.length+' records';
+  get('chart-empty').hidden=chartItems>0;
   const filtered = visible.length!==features.length;
+  if (filtered && visible.length && !chartItems) register.open=true;
   get('queue').setAttribute('aria-pressed',String(queueOrder));
   const timeline = get('timeline');
   timeline.replaceChildren();
+  if (queueOrder && visible.length) {
+    const summary = node('summary','Proposed delivery order','lane-summary');
+    summary.append(node('small',String(visible.length)+' work packages'));
+    const queue = disclosure('group','delivery-queue',openGroups,summary,true);
+    queue.style.setProperty('--ink','#3563b0');
+    for (const item of visible) queue.append(drawFeature(item));
+    timeline.append(queue);
+    return;
+  }
   roadmap.lanes.forEach((lane,index) => {
     const items = visible.filter(x=>x.lane===lane);
-    const groupTitle = x => queueOrder ? x.priority+' · submission order' : x.group;
+    const groupTitle = x => queueOrder ? (planning(x).resourcePool || x.priority+' · priority order') : x.group;
     if (!items.length) return;
-    const summary = node('summary',undefined,'lane-summary');
-    const label = node('span',lane);
-    label.append(node('small',String(items.length)));
-    const laneTrack = node('span',undefined,'track');
-    for (const item of items) {
-      if (!item.start) continue;
-      const a = Math.max(start,parseDate(item.start));
-      const b = Math.min(end,parseDate(item.finish)+day);
-      if (a>=b) continue;
-      const bar = node('span',undefined,'range');
-      bar.style.left = ((a-start)/(end-start)*100)+'%';
-      bar.style.width = ((b-a)/(end-start)*100)+'%';
-      laneTrack.append(bar);
-    }
-    todayMarker(laneTrack,start,end,false);
-    summary.append(label,laneTrack);
+    const summary = node('summary',lane,'lane-summary');
+    summary.append(node('small',String(items.length)));
     const group = disclosure('group',lane,openGroups,summary,filtered);
     group.style.setProperty('--ink',roadmap.colors[index%roadmap.colors.length]);
     for (const title of new Set(items.map(groupTitle))) {
@@ -293,28 +311,62 @@ function render() {
       const sub = node('summary',title);
       sub.append(node('small',String(rows.length)));
       const pack = disclosure('pack',lane+' / '+title,openPackages,sub,filtered || items.length<5);
-      for (const item of rows) pack.append(drawFeature(item,start,end));
+      for (const item of rows) pack.append(drawFeature(item));
       group.append(pack);
     }
     timeline.append(group);
   });
-  if (!visible.length) timeline.append(node('p','No features match these filters.','empty'));
+  if (!visible.length) timeline.append(node('p','No records match these filters.','empty'));
 }
 function reveal() {
   const id = location.hash.slice(1);
   if (!byId.has(id)) return;
-  if (!get(id)) {filters.reset();render();}
+  if (!get(id)) {
+    for (const name of ['lane','surface','priority','engineering','status']) select(name).value='';
+    queryBox.value='';
+    queueOrder=false;
+    select('release').value='';
+    openFeatures.add(id);
+    render();
+  }
   const feature = get(id);
   for(let el=feature;el;el=el.parentElement) if (el instanceof HTMLDetailsElement) el.open=true;
   feature.scrollIntoView({block:'center'});
 }
+function showUndatedScope() {
+  const ids = ['DISPATCH-PAIR','AU-120','ORDER-PROOF','APP-UT','APP-CORE','APP-PROOF','APP-TUTORIAL','V2-INTEGRATION','V2-UAT','ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'];
+  const items = ids.map(id=>byId.get(id)).filter(item=>item && !scheduledItem(item).start && !historical(item));
+  const section = get('undated-scope');
+  const body = get('undated-scope-rows');
+  section.hidden = !items.length;
+  body.replaceChildren();
+  for (const item of items) {
+    const plan = planning(item);
+    const row = node('tr');
+    const scope = node('td');
+    const a = node('a',item.title);
+    a.href = '#'+item.id;
+    a.onclick = ()=>{register.open=true;if(location.hash===a.hash)reveal();};
+    scope.append(a);
+    if (item.priority !== 'Unrated') scope.append(node('span',item.priority,'scope-priority'));
+    if (plan.workType === 'Decision') scope.append(node('span','Decision','scope-priority'));
+    const checkpoint = node('td',plan.checkpoint || 'Not booked');
+    checkpoint.className = 'checkpoint-cell';
+    const readiness = plan.readiness || item.scope || item.status;
+    const next = node('td',readiness.length>210 ? readiness.slice(0,207).replace(/\s+\S*$/,'')+'…' : readiness);
+    next.title = readiness;
+    row.append(scope,checkpoint,next);
+    body.append(row);
+  }
+}
 filters.addEventListener('input',render);
 filters.addEventListener('reset',()=>{queueOrder=false;select('release').value='';queueMicrotask(render);});
-get('queue').onclick=()=>{queueOrder=!queueOrder;render();};
-get('monthly').onclick = () => {weekly=false;render();};
-get('weekly').onclick = () => {weekly=true;render();};
-get('previous').onclick = () => {weekPage--;render();};
-get('next').onclick = () => {weekPage++;render();};
+get('queue').onclick=()=>{queueOrder=!queueOrder;render();register.open=true;};
+get('monthly').onclick = () => {weekly=false;render();scrollPortfolio(0,0);};
+get('weekly').onclick = () => {weekly=true;render();jumpToWeek();};
+get('previous').onclick = () => {weekPage=Math.max(0,weekPage-1);render();jumpToWeek();};
+get('next').onclick = () => {weekPage=Math.min(Math.ceil((last-first)/(28*day))-1,weekPage+1);render();jumpToWeek();};
 window.addEventListener('hashchange',reveal);
+showUndatedScope();
 render();
 reveal();
