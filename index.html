@@ -451,6 +451,7 @@ function render() {
     const rank = value => ['P0','P1','P2','Unrated'].indexOf(value);
     visible.sort((a,b)=>(planning(a).queueRank || 9999)-(planning(b).queueRank || 9999) || rank(a.priority)-rank(b.priority) || reportedTime(a)-reportedTime(b) || a.id.localeCompare(b.id));
   }
+  showUndatedScope(visible);
   const visibleIds = new Set(visible.flatMap(x=>[x.id,scheduledItem(x).id]));
   portfolioChart.classList.toggle('week-grid',weekly);
   let chartItems=0;
@@ -520,9 +521,10 @@ function navigateToFeature(id,updateHash=true) {
   feature.scrollIntoView({block:'center'});
 }
 function reveal() {navigateToFeature(location.hash.slice(1),false);}
-function showUndatedScope() {
+function showUndatedScope(visible) {
   const ids = ['WEB-SKIN-CORE','WEB-SKIN-PAGES','WEB-SKIN-PARITY','OM-WORKFLOW','OM-V2-ACCEPT','DISPATCH-PAIR','AU-120','ORDER-PROOF','OM-LIST-BEHAVIOUR','ROUTE-ROSTER','APP-UT','APP-CORE','APP-PROOF','APP-TUTORIAL','V2-INTEGRATION','V2-UAT','ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'];
-  const items = ids.map(id=>byId.get(id)).filter(item=>item && !scheduledItem(item).start && !historical(item));
+  const visibleIds = new Set(visible.map(item=>item.id));
+  const items = ids.map(id=>byId.get(id)).filter(item=>item && visibleIds.has(item.id) && !scheduledItem(item).start && !historical(item));
   const section = get('undated-scope');
   const body = get('undated-scope-rows');
   section.hidden = !items.length;
@@ -557,7 +559,6 @@ get('previous').setAttribute('aria-label','Previous four weeks');
 get('next').setAttribute('aria-label','Next four weeks');
 window.addEventListener('resize',updatePeriod);
 window.addEventListener('hashchange',reveal);
-showUndatedScope();
 render();
 reveal();
 </script>
