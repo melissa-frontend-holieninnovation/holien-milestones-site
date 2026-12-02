@@ -115,7 +115,7 @@ def page(model, archive='archive/index.html', private='', svg='jira-milestones.s
         'next_delivery': dates[0].strftime('%a, %d %b %Y'),
         'following_deliveries': ' · '.join(day.strftime('%d %b') for day in dates[1:4]),
         'next_delivery_scope': escape(model['cycles'][0][1]),
-        'following_delivery_scopes': ''.join('<p><b>'+day.strftime('%d %b')+'</b> — '+escape(cycle[1])+'</p>' for day, cycle in zip(dates[1:3], model['cycles'][1:3])),
+        'following_delivery_scopes': ''.join('<p><b>'+day.strftime('%d %b')+'</b> — '+escape(cycle[1])+'</p>' for day, cycle in zip(dates[1:4], model['cycles'][1:4])),
         'portfolio': '' if archive else '<a href="tickets.html">Private ticket register</a>',
         'archive': f'<a href="{archive}">Archived roadmaps</a>' if archive else '',
     }

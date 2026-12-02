@@ -1,5 +1,5 @@
 {
-  "updated": "02 Dec 2026, 16:32",
+  "updated": "02 Dec 2026, 16:53",
   "begin": "2026-12-01",
   "end": "2027-05-31",
   "lanes": [
@@ -31,8 +31,13 @@
     ],
     [
       "8 Jan · OM delivery",
-      "One coordinated OM release plan",
-      "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates."
+      "OM, Edit Order/direct POD and order lists",
+      "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD and the Orders/Run Sheet list slice. Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch follow on 22 January. Preserve completed work; each substream retains its unresolved contract and acceptance gates."
+    ],
+    [
+      "22 Jan · Order creation and redistribution",
+      "Create Order / Order Redistribution",
+      "Planned 22 January delivery: Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch, following the 8 January OM release. Both retain equal P1 planning priority. Existing integration evidence and earlier review checkpoints remain in place; remaining implementation and independent QA need allocation. Eligibility, custody, persistence and recovery decisions remain explicit. Driver self-redistribution remains an undecided App scope."
     ],
     [
       "Scope and capacity",
@@ -42,7 +47,7 @@
     [
       "Later fortnightly deliveries",
       "Prioritise and allocate the next increments",
-      "Keep the calendar from 22 January through 28 May. Old April Route/Roster dates inherited from the superseded March OM plan need reforecasting. May 31 remains a separate business target; full App/integration/UAT completion is not implied."
+      "Keep the calendar from 5 February through 28 May. Old April Route/Roster dates inherited from the superseded March OM plan need reforecasting. May 31 remains a separate business target; full App/integration/UAT completion is not implied."
     ]
   ],
   "milestones": [
@@ -74,7 +79,7 @@
     [
       "15 Dec",
       "Contract review",
-      "Resolve order editing, eligibility, handover and list contracts against the planned 8 January OM scope."
+      "Review order editing and list contracts for 8 January OM, and eligibility/handover contracts for the 22 January Create Order / Order Redistribution delivery."
     ],
     [
       "21–23 Dec · provisional",
@@ -93,8 +98,13 @@
     ],
     [
       "8 Jan",
-      "OM and related order delivery",
-      "One planned release with distinct substreams, evidence and unresolved gates."
+      "OM delivery",
+      "OM List/Map, existing concurrency/lock/selection, active-driver/future-shift handling, Edit Order/direct POD and the Orders/Run Sheet list slice."
+    ],
+    [
+      "22 Jan",
+      "Create Order / Order Redistribution",
+      "Next biweekly release after OM: Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch. Remaining contracts, integration and acceptance govern readiness."
     ],
     [
       "31 May · business target",
@@ -151,57 +161,57 @@
     {
       "day": "2027-01-08",
       "title": "Delivery · 8 Jan",
-      "note": "Order Management and related order operations. Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates."
+      "note": "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD and the Orders/Run Sheet list slice. Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch follow on 22 January. Preserve completed work; each substream retains its unresolved contract and acceptance gates."
     },
     {
       "day": "2027-01-22",
       "title": "Delivery · 22 Jan",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Planned 22 January delivery: Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch, following the 8 January OM release. Both retain equal P1 planning priority. Existing integration evidence and earlier review checkpoints remain in place; remaining implementation and independent QA need allocation. Eligibility, custody, persistence and recovery decisions remain explicit. Driver self-redistribution remains an undecided App scope."
     },
     {
       "day": "2027-02-05",
       "title": "Delivery · 5 Feb",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-02-19",
       "title": "Delivery · 19 Feb",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-03-05",
       "title": "Delivery · 5 Mar",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-03-19",
       "title": "Delivery · 19 Mar",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-04-02",
       "title": "Delivery · 2 Apr",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-04-16",
       "title": "Delivery · 16 Apr",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-04-30",
       "title": "Delivery · 30 Apr",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-05-14",
       "title": "Delivery · 14 May",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-05-28",
       "title": "Delivery · 28 May",
-      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-05-31",
@@ -210,11 +220,11 @@
     }
   ],
   "path": [
-    "User-confirmed delivery sequence: 11 December Web V2 prototype + future-date assignment + fleet-filtered notifications + GA4 App/Web; 24 December Web V2 theme/aesthetics; 8 January OM and related order operations. Delivery remains fortnightly, with the explicit 24 December exception.",
+    "User-confirmed delivery sequence: 11 December Web V2 prototype + future-date assignment + fleet-filtered notifications + GA4 App/Web; 24 December Web V2 theme/aesthetics; 8 January OM; 22 January Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch. Delivery remains fortnightly, with the explicit 24 December exception.",
     "Keep the booked platform QA plan through 9 December and release preparation on 10–11 December. Future-date assignment is AU 92; it is separate from the active-driver/future-shift contract in the January OM scope. Notification filtering is by fleet. Existing passed/released evidence is preserved.",
     "The 11 December prototype is a review deliverable. The 24 December theme preserves V1 workflows and uses the approved look-only migration. Its sourced estimate is approximately 24.5 agent-days; accepted progress and remaining effort must be reconciled against the new deadline. Exact implementation and independent-QA slots are unallocated, so there is a visible capacity risk.",
     "The proposed 18–23 December OM acceptance reservation supports the planned 8 January release. Reuse the landed integration and distinguish the V1 Simulate/Review/Apply baseline from the V2 direct-update increment. Do not repeat finished implementation or infer atomic parallel backend operations from sequential acknowledgements.",
-    "Related January order work retains separate gates: Edit Order lifecycle and ERP/App consistency; existing Create/Import integration and multi-fleet acceptance; Express Dispatch eligibility/custody/recovery; and the Orders/Run Sheet list slice. Other management-list enhancements and unresolved cash/sample/new-SKU decisions are not silently added.",
+    "January scope is sequenced across two releases. The 8 January OM package retains Edit Order lifecycle/ERP/App consistency and the Orders/Run Sheet list slice. Existing Create/Import integration and multi-fleet acceptance, plus manager-controlled Order Redistribution / Express Dispatch eligibility/custody/recovery, move to 22 January at equal P1 priority. Their earlier review checkpoints remain in place. Other management-list enhancements and unresolved cash/sample/new-SKU decisions are not silently added.",
     "Individual Web prototype reviews remain provisionally 15–16 December, followed by App IA on 21–23 December and a year-end prototype-readiness target. Rewards, points and driver self-redistribution remain deferred or undecided. App build dates require shared-capacity allocation.",
     "The old January–March theme and March/April OM dates are superseded by the new delivery plan. Their downstream April/May Route/Roster reservation is also withdrawn for reforecasting; retain the scope and dependencies without inventing a new delivery date.",
     "Later fortnightly dates continue through 28 May. May 31 is a business target, not a release-cycle date or a promised full V2 rollout. An active critical incident can explicitly displace lower-priority planned work; every included release scope still needs acceptance and approval."
@@ -232,58 +242,58 @@
     ],
     [
       "2027-01-08 · Planned delivery",
-      "Order Management and related order operations",
-      "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates."
+      "OM, Edit Order/direct POD and order lists",
+      "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD and the Orders/Run Sheet list slice. Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch follow on 22 January. Preserve completed work; each substream retains its unresolved contract and acceptance gates."
     ],
     [
       "2027-01-22 · Planned delivery",
-      "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Create Order / Order Redistribution",
+      "Planned 22 January delivery: Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch, following the 8 January OM release. Both retain equal P1 planning priority. Existing integration evidence and earlier review checkpoints remain in place; remaining implementation and independent QA need allocation. Eligibility, custody, persistence and recovery decisions remain explicit. Driver self-redistribution remains an undecided App scope."
     ],
     [
       "2027-02-05 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-02-19 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-03-05 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-03-19 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-04-02 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-04-16 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-04-30 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-05-14 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
       "2027-05-28 · Planned delivery",
       "Scope to allocate",
-      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM and 22 January Create Order / Order Redistribution plans using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ]
   ],
   "features": [
@@ -664,7 +674,7 @@
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
       "release": "2027-01-08",
-      "scope": "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates.",
+      "scope": "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD and the Orders/Run Sheet list slice. Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch follow on 22 January. Preserve completed work; each substream retains its unresolved contract and acceptance gates.",
       "start": "2027-01-08",
       "status": "Conditional",
       "surfaces": [
@@ -674,14 +684,14 @@
         "API",
         "QA"
       ],
-      "title": "8 January delivery · OM and related order operations",
+      "title": "8 January delivery · OM, Edit Order and order lists",
       "urgency": "",
       "planning": {
         "queueRank": null,
         "resourcePool": "",
         "workType": "Release",
         "estimateBasis": "User-set first January delivery scope.",
-        "readiness": "Consolidate the existing OM and related order substreams; unresolved rules and acceptance remain blockers against the 8 January target.",
+        "readiness": "Consolidate the OM List/Map, Edit Order/direct POD and Orders/Run Sheet list substreams for 8 January. Create/Import and manager-controlled redistribution are assigned to 22 January; unresolved rules and acceptance remain explicit.",
         "scheduledVia": "",
         "reportedAt": "",
         "checkpoint": "2026-12-15",
@@ -1372,22 +1382,22 @@
       "id": "DISPATCH-PAIR",
       "lane": "Fleet Web V2",
       "priority": "P1",
-      "release": "2027-01-08 planned OM delivery",
-      "scope": "Support dispatcher-controlled transfer of unfinished orders, subject to driver eligibility, custody, persistence and acknowledgement contracts. Create Order retains equal P1 planning priority and can advance independently. This scope is separate from the undecided proposal for drivers to swap orders themselves. Next contract review remains 15 December.",
+      "release": "2027-01-22 planned delivery",
+      "scope": "Support dispatcher-controlled transfer of unfinished orders, subject to driver eligibility, custody, persistence and acknowledgement contracts. Create Order retains equal P1 planning priority and can advance independently. This scope is separate from the undecided proposal for drivers to swap orders themselves. Planned delivery is 22 January, the biweekly release after 8 January OM. Next contract review remains 15 December.",
       "start": "",
       "status": "Blocked",
       "surfaces": [
         "Web",
         "API"
       ],
-      "title": "Manager-controlled Express Dispatch",
+      "title": "Order Redistribution / Express Dispatch",
       "urgency": "",
       "planning": {
         "queueRank": 5,
         "resourcePool": "Web implementation + API",
         "workType": "Decision",
-        "estimateBasis": "No remaining-effort estimate or accepted eligibility/custody contract. Planned target: 8 January OM delivery; exact remaining effort and work/QA slots remain unconfirmed.",
-        "readiness": "8 January related-OM target; equal P1 with Create/Import. Eligibility, custody, acknowledgement and atomic recovery contracts still gate implementation. Driver self-redistribution is separate and undecided.",
+        "estimateBasis": "No remaining-effort estimate or accepted eligibility/custody contract. Planned target: 22 January Create Order / Order Redistribution delivery; exact remaining effort and work/QA slots remain unconfirmed.",
+        "readiness": "22 January Order Redistribution / Express Dispatch target; manager-controlled and equal P1 with Create/Import. Eligibility, custody, acknowledgement and atomic recovery contracts still gate implementation. Driver self-redistribution is separate and undecided.",
         "scheduledVia": "",
         "reportedAt": "2026-10-29T22:07:34Z",
         "checkpoint": "2026-12-15",
@@ -2374,8 +2384,8 @@
       "id": "AU-118",
       "lane": "V1 AU improvements and operational maintenance",
       "priority": "P1",
-      "release": "2027-01-08 planned OM delivery",
-      "scope": "Reserve a contract/readback and integration-sizing review for the Create/Import free-text increment. Reconcile the reported API UAT with the older task record, review raw customer/address/Product Group and partial outcomes, then define the smallest complete slice. Equal P1 planning priority with Express Dispatch. The user-set related-order delivery target is 8 January. The 14–18 December reservation remains a contract/readback/integration-sizing review, not feature completion.",
+      "release": "2027-01-22 planned delivery",
+      "scope": "Reserve a contract/readback and integration-sizing review for the Create/Import free-text increment. Reconcile the reported API UAT with the older task record, review raw customer/address/Product Group and partial outcomes, then define the smallest complete slice. Equal P1 planning priority with Express Dispatch. The user-set delivery target is 22 January, the biweekly release after 8 January OM. The 14–18 December reservation remains a contract/readback/integration-sizing review, not feature completion.",
       "start": "2026-12-14",
       "status": "In progress",
       "surfaces": [
@@ -2388,8 +2398,8 @@
         "queueRank": 6,
         "resourcePool": "Web implementation",
         "workType": "Review",
-        "estimateBasis": "Proposed work reservation, not an estimated completion date. Remaining effort and owner booking are unconfirmed; unfinished cases carry forward. Planned target: 8 January OM delivery; exact remaining effort and work/QA slots remain unconfirmed.",
-        "readiness": "API UAT was reported, while task fields retain older To do text. Reconcile contract and real readback before assigning an implementation finish.",
+        "estimateBasis": "Proposed work reservation, not an estimated completion date. Remaining effort and owner booking are unconfirmed; unfinished cases carry forward. Planned target: 22 January Create Order / Order Redistribution delivery; exact remaining effort and work/QA slots remain unconfirmed.",
+        "readiness": "22 January Create Order/Create-Import target, equal P1 with manager-controlled Order Redistribution / Express Dispatch. Reconcile reported API UAT, contract and real readback; remaining integration and independent acceptance slots are unallocated.",
         "scheduledVia": "",
         "reportedAt": "2026-11-16T04:32:19Z",
         "checkpoint": "2026-12-04",

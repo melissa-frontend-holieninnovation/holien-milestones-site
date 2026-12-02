@@ -14,7 +14,8 @@ Several AU reports share one implementation or acceptance package. Their source 
 | --- | --- |
 | **11 December 2026** | Web V2 prototype; assigning orders to a future date; notifications filtered by fleet; GA4 for App and Web |
 | **24 December 2026** | Web V2 theme and aesthetic updates, retaining existing behaviour |
-| **8 January 2027** | Order Management and related order operations, with distinct readiness gates |
+| **8 January 2027** | Order Management, Edit Order/direct POD and Orders/Run Sheets list behaviour, with distinct readiness gates |
+| **22 January 2027** | Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch, with equal P1 planning priority |
 
 Delivery is fortnightly from 11 December. The 25 December cycle is explicitly moved to **24 December**; subsequent dates remain 8/22 January, 5/19 February, 5/19 March, 2/16/30 April and 14/28 May. **31 May is a separate business target**, not a release-cycle date. Later cycle scope still needs allocation.
 
@@ -22,7 +23,7 @@ The current QA workbook (version 4, 2 December) retains its booked platform work
 
 The approved look-only migration estimate is approximately **24.5 agent-days**. The 24 December delivery target supersedes the old January–March reservation, but accepted progress, remaining effort and independent-QA coverage still need reconciliation. No parallel Web/App engineer or completed effort is invented. Exact theme and January OM implementation/acceptance slots remain open against the user-set dates.
 
-January OM comprises the existing concurrency/lock/selection integration, the agreed V2 List/Map increment, active-driver/future-shift handling, Edit Order/direct POD, existing Create/Import integration, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Existing released work is a baseline, not a new build. Unresolved business/API rules remain blockers; other management lists, cash/sample/new-SKU decisions, rewards and driver self-redistribution are not silently added.
+The **8 January OM** scope comprises the existing concurrency/lock/selection integration, the agreed V2 List/Map increment, active-driver/future-shift handling, Edit Order/direct POD and the Orders/Run Sheet list slice. **Create Order/Create-Import and manager-controlled Order Redistribution / Express Dispatch are planned for 22 January**, the next biweekly release, with equal P1 planning priority. Their earlier contract/readback checkpoints remain in place; implementation and independent acceptance slots remain to be allocated. Existing released work is a baseline, not a new build. Unresolved business/API rules remain blockers; other management lists, cash/sample/new-SKU decisions, rewards and driver self-redistribution are not silently added.
 
 The old March/April OM reservation is superseded. Its derived April/May Route/Roster slots are withdrawn for reforecasting, while scope and dependencies remain. Remaining App implementation, full integration and UAT still require allocation within the shared Melissa + AI capacity.
 
