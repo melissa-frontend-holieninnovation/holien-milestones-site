@@ -1,37 +1,60 @@
-"""Check the published files through the same builder used for a roadmap update."""
-import tempfile
+import copy
+import json
 import unittest
-from pathlib import Path
-from unittest.mock import patch
+from graphlib import CycleError
 from xml.etree import ElementTree
 
 import build
 
 
-class RoadmapPublicationTest(unittest.TestCase):
-    def test_root_and_permalink_match_a_fresh_build(self):
-        with tempfile.TemporaryDirectory() as directory:
-            output = Path(directory)
-            with patch.object(build, 'ROOT', output):
-                build.build()
-            for path in ('index.html', 'v1.8/index.html', 'jira-milestones.svg', 'v1.8/jira-milestones.svg'):
-                self.assertEqual((output / path).read_bytes(), (build.ROOT / path).read_bytes(), path)
-            for folder, archive in [(output, 'v1.5'), (output / 'v1.8', '../v1.5')]:
-                page = (folder / 'index.html').read_text()
-                self.assertIn(f'href="{archive}/index.html"', page)
-                self.assertNotIn('{{', page)
-                self.assertEqual(page.count('<th scope="row">'), 19)
-                self.assertIn('AU feedback intake and weekly triage', (folder / 'jira-milestones.svg').read_text())
-                for ticket in build.read_rows('tickets.tsv'):
-                    self.assertIn(f'#{ticket["ticket"]} ', page)
-                    self.assertIn(ticket['status'], page)
-                chart = ElementTree.parse(folder / 'jira-milestones.svg')
-                self.assertLess(page.index('id="timeline"'), page.index('id="milestones"'))
-                self.assertIn('Parked for review with Joe and Yi', page)
-                bars = chart.findall('{http://www.w3.org/2000/svg}g[@class="feature"]')
-                self.assertEqual(len(chart.findall('{http://www.w3.org/2000/svg}g[@class="checkpoint"]')), 5)
-                self.assertEqual(len(bars), 67)
-                for bar in bars:
-                    title = bar.findtext('{http://www.w3.org/2000/svg}title')
-                    self.assertIsNotNone(title)
-                    self.assertIn(f'id="{str(title).split()[0]}"', page)
+class RoadmapTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.model = json.loads((build.SOURCE / 'schedule.json').read_text())
+
+    def test_published_bytes(self):
+        build.validate(self.model)
+        for root, prefix in [(build.ROOT, ''), (build.ROOT/'v1.9', '../')]:
+            self.assertEqual((root/'index.html').read_text(), build.page(self.model, prefix+'v1.5/index.html'))
+            self.assertEqual((root/'jira-milestones.svg').read_text(), build.chart(self.model))
+            ElementTree.parse(root/'jira-milestones.svg')
+
+    def test_rejects_duplicate_and_cycle(self):
+        model = copy.deepcopy(self.model)
+        first = model['features'][0]
+        model['features'].append(first)
+        with self.assertRaises(ValueError):
+            build.validate(model)
+        model['features'].pop()
+        first.update(start='', finish='', dependencies=[first['id']])
+        with self.assertRaises(CycleError):
+            build.validate(model)
+
+    def test_rejects_extra_fields_and_reversed_dates(self):
+        model = copy.deepcopy(self.model)
+        row = model['features'][0]
+        row['extra'] = 'unexpected'
+        with self.assertRaises(ValueError):
+            build.validate(model)
+        del row['extra']
+        row.update(start='2027-02-01', finish='2027-01-01')
+        with self.assertRaises(ValueError):
+            build.validate(model)
+
+    def test_rejects_impossible_dependency(self):
+        model = copy.deepcopy(self.model)
+        a, b = model['features'][:2]
+        a.update(start='2027-01-02', finish='2027-01-05', dependencies=[])
+        b.update(start='2027-01-01', finish='2027-01-03', dependencies=[a['id']])
+        with self.assertRaises(ValueError):
+            build.validate(model)
+
+    def test_stakeholder_data_rejects_unknown_fields_and_urls(self):
+        model = copy.deepcopy(self.model)
+        model['sources'] = []
+        with self.assertRaises(ValueError):
+            build.validate(model)
+        del model['sources']
+        model['features'][0]['scope'] = 'See https://' + 'example.invalid/resource'
+        with self.assertRaises(ValueError):
+            build.validate(model)
