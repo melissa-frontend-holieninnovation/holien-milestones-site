@@ -50,7 +50,6 @@ const openPackages = new Set();
 const openFeatures = new Set();
 let weekly = false;
 let queueOrder = false;
-let weekPage = Math.max(0, Math.min(Math.ceil((last-first)/(28*day))-1, Math.floor((today-first)/(28*day))));
 function node(tag, content, cls) {
   const el = document.createElement(tag);
   if (content !== undefined) el.textContent = content;
@@ -88,10 +87,12 @@ if (dayMarker) {
 function scrollPortfolio(x, y) {
   const scale = chartSvg.getBoundingClientRect().width / chartSvg.viewBox.baseVal.width;
   portfolioChart.scrollTo({left:Math.max(0,x*scale-12),top:Math.max(0,y*scale-8)});
+  updatePeriod();
 }
 function setFit(fit) {
   portfolioChart.classList.toggle('fit',fit);
   get('fit').setAttribute('aria-pressed',String(fit));
+  updatePeriod();
 }
 function jumpToScope() {
   const matches = Array.from(portfolioChart.querySelectorAll('[data-feature-id]:not([data-filtered-out])'));
@@ -156,6 +157,7 @@ portfolioChart.addEventListener('focusin',tooltip);
 portfolioChart.addEventListener('pointerleave',hideTooltip);
 portfolioChart.addEventListener('focusout',hideTooltip);
 portfolioChart.addEventListener('scroll',hideTooltip);
+portfolioChart.addEventListener('scroll',updatePeriod);
 portfolioChart.addEventListener('click',event=>{
   if (!(event.target instanceof Element)) return;
   const feature=event.target.closest('[data-feature-id],[data-marker-title]');
@@ -166,21 +168,44 @@ portfolioChart.addEventListener('click',event=>{
     get('selected-milestone').textContent=feature.getAttribute('data-day')+' · '+marker+' · '+feature.getAttribute('data-note');
   }
   const href=feature.getAttribute('href') || '';
-  if (href.startsWith('#')) {
+  const targetId=feature.getAttribute('data-feature-id') || href.split('#')[1];
+  if (byId.has(targetId)) {
+    event.preventDefault();
     hideTooltip();
-    if (location.hash===href) reveal();
+    navigateToFeature(targetId);
   } else tooltip(event);
+});
+document.addEventListener('click',event=>{
+  if (event.defaultPrevented || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !(event.target instanceof Element)) return;
+  const anchor=event.target.closest('a[href^="#"]');
+  const id=anchor?.getAttribute('href')?.slice(1);
+  if (!byId.has(id)) return;
+  event.preventDefault();
+  navigateToFeature(id);
 });
 document.addEventListener('keydown',event=>{if(event.key==='Escape')hideTooltip();});
 select('release').addEventListener('change',()=>{render();if(select('release').value)jumpToScope();});
 function windowBounds() {
-  const start = weekly ? first + weekPage*28*day : first;
-  return [start, weekly ? Math.min(last,start+28*day) : last];
+  const scale = chartSvg.getBoundingClientRect().width / chartSvg.viewBox.baseVal.width || 1;
+  const left = portfolioChart.scrollLeft / scale;
+  const right = (portfolioChart.scrollLeft+portfolioChart.clientWidth) / scale;
+  const start = Math.max(first,Math.min(last-day,first+Math.floor((left-axisLeft)/pixelsPerDay+1e-7)*day));
+  const end = Math.max(start+day,Math.min(last,first+Math.ceil((right-axisLeft)/pixelsPerDay-1e-7)*day));
+  return [start,end];
 }
-function jumpToWeek() {
-  const [start]=windowBounds();
+function updatePeriod() {
+  const [start,end]=windowBounds();
+  get('pager').hidden=!weekly;
+  get('previous').disabled=start<=first;
+  get('next').disabled=end>=last;
+  get('period').textContent='Visible: '+shortDate(start)+' – '+shortDate(end-day);
+}
+function jumpToWeek(start=first+Math.max(0,Math.floor((today-first)/(28*day)))*28*day) {
   setFit(false);
-  scrollPortfolio((start-first)/day*pixelsPerDay,0);
+  const scale=chartSvg.getBoundingClientRect().width/chartSvg.viewBox.baseVal.width || 1;
+  const target=Math.min(last-day,Math.max(first,start));
+  portfolioChart.scrollTo({left:target===first?0:(axisLeft+(target-first)/day*pixelsPerDay)*scale,top:0});
+  updatePeriod();
 }
 function detail(dl, label, value) {
   if (!value) return;
@@ -255,11 +280,7 @@ function drawFeature(item) {
   return block;
 }
 function render() {
-  const [start,end] = windowBounds();
-  get('pager').hidden = !weekly;
-  (/** @type {HTMLButtonElement} */ (get('previous'))).disabled = weekPage===0;
-  (/** @type {HTMLButtonElement} */ (get('next'))).disabled = end===last;
-  get('period').textContent = shortDate(start)+' – '+shortDate(end-day);
+  updatePeriod();
   get('monthly').setAttribute('aria-pressed',String(!weekly));
   get('weekly').setAttribute('aria-pressed',String(weekly));
   const query = queryBox.value.toLowerCase().trim();
@@ -282,7 +303,7 @@ function render() {
     bar.toggleAttribute('data-filtered-out',!show);
     if (show) chartItems++;
   }
-  get('count').textContent = chartItems+' scheduled packages · '+visible.length+' of '+features.length+' records';
+  get('count').textContent = chartItems+' scheduled '+(chartItems===1?'package':'packages')+' · '+visible.length+' of '+features.length+' records';
   get('chart-empty').hidden=chartItems>0;
   const filtered = visible.length!==features.length;
   if (filtered && visible.length && !chartItems) register.open=true;
@@ -318,21 +339,31 @@ function render() {
   });
   if (!visible.length) timeline.append(node('p','No records match these filters.','empty'));
 }
-function reveal() {
-  const id = location.hash.slice(1);
+function navigateToFeature(id,updateHash=true) {
   if (!byId.has(id)) return;
+  const item=byId.get(id);
+  openFeatures.add(id);
   if (!get(id)) {
-    for (const name of ['lane','surface','priority','engineering','status']) select(name).value='';
-    queryBox.value='';
-    queueOrder=false;
-    select('release').value='';
-    openFeatures.add(id);
+    if (select('lane').value && select('lane').value!==item.lane) select('lane').value='';
+    if (select('surface').value && !item.surfaces.includes(select('surface').value)) select('surface').value='';
+    if (select('priority').value && select('priority').value!==item.priority) select('priority').value='';
+    if (select('engineering').value && !item.engineeringPriority.split(', ').includes(select('engineering').value)) select('engineering').value='';
+    if (select('status').value && select('status').value!==item.status) select('status').value='';
+    if (select('release').value && select('release').value!==releaseWindow(scheduledItem(item))) select('release').value='';
+    const search=(item.title+' '+item.id+' '+item.group+' '+Object.values(planning(item)).join(' ')+' '+(typeof hooks.linkedSearch==='function'?hooks.linkedSearch(item.id):'')).toLowerCase();
+    if (queryBox.value && !search.includes(queryBox.value.toLowerCase().trim())) queryBox.value='';
+    const eligible=hasRankedQueue?Number.isInteger(planning(item).queueRank):item.id.startsWith('AU-')&&!historical(item)&&!planning(item).scheduledVia;
+    if (queueOrder && !eligible) queueOrder=false;
     render();
   }
   const feature = get(id);
+  if (!feature) return;
+  register.open=true;
   for(let el=feature;el;el=el.parentElement) if (el instanceof HTMLDetailsElement) el.open=true;
+  if (updateHash && location.hash!=='#'+id) history.pushState(null,'','#'+id);
   feature.scrollIntoView({block:'center'});
 }
+function reveal() {navigateToFeature(location.hash.slice(1),false);}
 function showUndatedScope() {
   const ids = ['DISPATCH-PAIR','AU-120','ORDER-PROOF','APP-UT','APP-CORE','APP-PROOF','APP-TUTORIAL','V2-INTEGRATION','V2-UAT','ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'];
   const items = ids.map(id=>byId.get(id)).filter(item=>item && !scheduledItem(item).start && !historical(item));
@@ -346,7 +377,6 @@ function showUndatedScope() {
     const scope = node('td');
     const a = node('a',item.title);
     a.href = '#'+item.id;
-    a.onclick = ()=>{register.open=true;if(location.hash===a.hash)reveal();};
     scope.append(a);
     if (item.priority !== 'Unrated') scope.append(node('span',item.priority,'scope-priority'));
     if (plan.workType === 'Decision') scope.append(node('span','Decision','scope-priority'));
@@ -364,8 +394,11 @@ filters.addEventListener('reset',()=>{queueOrder=false;select('release').value='
 get('queue').onclick=()=>{queueOrder=!queueOrder;render();register.open=true;};
 get('monthly').onclick = () => {weekly=false;render();scrollPortfolio(0,0);};
 get('weekly').onclick = () => {weekly=true;render();jumpToWeek();};
-get('previous').onclick = () => {weekPage=Math.max(0,weekPage-1);render();jumpToWeek();};
-get('next').onclick = () => {weekPage=Math.min(Math.ceil((last-first)/(28*day))-1,weekPage+1);render();jumpToWeek();};
+get('previous').onclick = () => jumpToWeek(windowBounds()[0]-28*day);
+get('next').onclick = () => jumpToWeek(windowBounds()[0]+28*day);
+get('previous').setAttribute('aria-label','Previous four weeks');
+get('next').setAttribute('aria-label','Next four weeks');
+window.addEventListener('resize',updatePeriod);
 window.addEventListener('hashchange',reveal);
 showUndatedScope();
 render();
