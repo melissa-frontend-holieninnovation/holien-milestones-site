@@ -1,5 +1,5 @@
 {
-  "updated": "02 Dec 2026, 16:53",
+  "updated": "02 Dec 2026, 17:27",
   "begin": "2026-12-01",
   "end": "2027-05-31",
   "lanes": [
@@ -711,7 +711,7 @@
       "lane": "Official Website",
       "priority": "Unrated",
       "release": "",
-      "scope": "Review desktop, tablet and mobile layouts, media controls and enquiry entry.",
+      "scope": "Both sites have desktop and mobile browser measurements. QA will check the phones on 3 December and recheck corrected accessibility issues. Allow half a day after DEV changes.",
       "start": "2026-12-02",
       "status": "DEV reviewed",
       "surfaces": [
@@ -746,7 +746,7 @@
       "lane": "Official Website",
       "priority": "Unrated",
       "release": "",
-      "scope": "Approve final wording, brand contrast and supporting measures. Next decision 2026-12-11.",
+      "scope": "Brand and product owners review measured claims, small-text contrast and factual search descriptions. Allow half a day after the review package.",
       "start": "",
       "status": "Awaiting decision",
       "surfaces": [
@@ -779,7 +779,7 @@
       "lane": "Official Website",
       "priority": "Unrated",
       "release": "",
-      "scope": "Confirm that the notice matches enquiry handling, retention and analytics. Next decision 2026-12-11.",
+      "scope": "Infrastructure documents hosting, overseas access, enquiry retention and deletion. The privacy owner then reconciles both notices and approves them. Allow one working day after evidence is available.",
       "start": "",
       "status": "Awaiting decision",
       "surfaces": [
@@ -812,7 +812,7 @@
       "lane": "Official Website",
       "priority": "Unrated",
       "release": "",
-      "scope": "Verify submission, delivery and receipt for each enquiry route. Next decision 2026-12-04.",
+      "scope": "Vineyard DEV accepted one test by SMTP. The mailbox owner must verify arrival and Reply-To. SenditGo still needs its service route and receipt contract. Allow half a day of QA after each service is ready.",
       "start": "",
       "status": "Blocked",
       "surfaces": [
@@ -847,9 +847,9 @@
       "lane": "Official Website",
       "priority": "Unrated",
       "release": "",
-      "scope": "Verify canonical redirects, crawlability, performance and site analytics.",
+      "scope": "Frontend and analytics are verifying every public route, crawl exclusions, analytics consent and reporting. Hosting owners must correct redirects and error responses. Allow 1–2 working days for integration and the daily export.",
       "start": "",
-      "status": "Planned",
+      "status": "In progress",
       "surfaces": [
         "Website"
       ],
@@ -885,7 +885,7 @@
       "lane": "Official Website",
       "priority": "Unrated",
       "release": "",
-      "scope": "Approve the final content and verify the live public routes and enquiry receipt. Next decision 2026-12-18.",
+      "scope": "Release owner reviews the search, analytics, privacy, enquiry and device receipts before authorising cutover. Verify the public origin and rollback health immediately afterwards. Search visibility and field performance require later observation.",
       "start": "",
       "status": "Awaiting decision",
       "surfaces": [
