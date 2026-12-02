@@ -10,6 +10,7 @@ label{display:grid;gap:3px;min-width:0;color:#405b70;font-size:11px;font-weight:
 .portfolio-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #e5e7eb;font-size:12px}
 .portfolio-tools>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.portfolio-tools button{font-size:12px}
 .switch{display:flex;gap:4px}.release-filter{display:flex;align-items:center;gap:5px}.release-filter select{width:auto}
+.delivery-summary{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;background:#f4f7fb;border-left:4px solid #be123c;padding:12px 14px;margin:12px 0 4px}.delivery-summary>div{flex:1;min-width:250px}.delivery-label{font-size:11px;font-weight:700;color:#9c1740;text-transform:uppercase;letter-spacing:.05em}.delivery-summary h2{font-size:21px;line-height:1.35}.delivery-summary strong{font-size:13px}.delivery-summary p{font-size:12px;color:#42596a;margin-top:3px}
 #pager{white-space:nowrap;font-size:11px}#pager[hidden]{display:none}
 form{display:flex;align-items:end;flex-wrap:wrap;gap:8px;padding:9px 0 0}
 form>label{flex:1;min-width:112px}form>label.search{flex:1.6;min-width:180px}

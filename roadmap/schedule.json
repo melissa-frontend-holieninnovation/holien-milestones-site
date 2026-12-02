@@ -1,5 +1,5 @@
 {
-  "updated": "02 Dec 2026, 15:42",
+  "updated": "02 Dec 2026, 16:32",
   "begin": "2026-12-01",
   "end": "2027-05-31",
   "lanes": [
@@ -20,106 +20,86 @@
   ],
   "outlook": [
     [
-      "Booked · 2–11 Dec",
-      "Current QA and release gate",
-      "The version-4 QA plan stages platform checks, exports, 9 December retests and freeze, then 10–11 December preparation. It has zero spare buffer; ordinary Web regression and full OM acceptance are not included."
+      "11 Dec · Next delivery",
+      "Web V2 prototype, future-date assignment, fleet notifications and GA4 App/Web",
+      "Confirmed delivery scope: the Web V2 prototype; assigning orders to a future date; notifications filtered by fleet; GA4 for App and Web. Preserve booked QA through 9 December, then 10–11 December preparation. Prototype delivery is separate from the production theme update."
     ],
     [
-      "Reservation · 14–23 Dec",
-      "P0 follow-up then OM acceptance",
-      "Reserve independent QA sequentially: Insight 14–15, Driver Reporting 16–17, OM 18–23. Each is an unconfirmed test timebox; active incidents must pre-empt earlier work explicitly."
+      "24 Dec · Theme delivery",
+      "Web V2 appearance, existing behaviour",
+      "User-set delivery date for the look-only Web V2 theme. This is the explicit exception to the 25 December cycle. Reuse the approved design system and retain existing workflows. Remaining effort, behaviour parity, rollout/rollback and QA coverage must be confirmed; the prior January–March visual reservation is superseded."
     ],
     [
-      "Coverage hold · 24 Dec–3 Jan",
-      "No assumed holiday release",
-      "25 December is a calendar placeholder only. Use 8 January or a later accepted staffed candidate; avoid counting unconfirmed support and QA capacity."
+      "8 Jan · OM delivery",
+      "One coordinated OM release plan",
+      "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates."
     ],
     [
       "Scope and capacity",
-      "Implementation dates stay gated",
-      "Create Order and Express Dispatch retain equal P1 planning priority. Edit Order lifecycle/ERP/route/App rules, separate cash/sample/SKU decisions and allocation within the shared implementation pool govern reliable delivery dates."
+      "Dates are targets; work evidence remains explicit",
+      "Web and Driver App share Melissa + AI capacity. The existing look-only estimate is about 24.5 agent-days, with accepted progress and remaining effort not yet reconciled to 24 December. This is a delivery risk, not a second later theme build. Exact theme and January OM implementation/QA bookings remain to be allocated."
     ],
     [
-      "Shared capacity confirmed · durations provisional",
-      "Shared implementation and QA",
-      "Web and Driver App share the confirmed Melissa + AI implementation capacity. Visual work has a sourced 24.5-agent-day plan; later package lengths are provisional budgets. Native implementation and full-scope integration/UAT remain unallocated. May is a business target, not a committed release."
+      "Later fortnightly deliveries",
+      "Prioritise and allocate the next increments",
+      "Keep the calendar from 22 January through 28 May. Old April Route/Roster dates inherited from the superseded March OM plan need reforecasting. May 31 remains a separate business target; full App/integration/UAT completion is not implied."
     ]
   ],
   "milestones": [
     [
       "4 Dec",
       "Readiness review",
-      "Check candidate scope, owners and test capacity."
+      "Reconcile the explicit 11 December manifest and the remaining theme/OM effort and acceptance capacity."
     ],
     [
       "7 Dec",
       "Roadmap delivery",
-      "Review the rolling schedule and open decisions."
+      "Review the one current delivery plan and unresolved dependencies."
     ],
     [
       "9 Dec",
       "QA and scope freeze",
-      "Freeze the independently tested manifest."
+      "Freeze the independently accepted 11 December manifest and record blocked scope."
     ],
     [
       "11 Dec",
-      "Release candidate",
-      "Release requires approval and a tested rollback."
+      "Next delivery",
+      "Web V2 prototype, future-date assignment, fleet notifications and GA4 App/Web"
     ],
     [
-      "Mid-Dec · booking open",
+      "15–16 Dec · booking open",
       "Individual prototype reviews",
-      "Individual operations-manager sessions with Melissa observing. Exact dates remain to be confirmed."
+      "Individual operations-manager sessions with Melissa observing; participant bookings remain open."
     ],
     [
       "15 Dec",
       "Contract review",
-      "Proposed review of order editing, eligible stops and handover."
+      "Resolve order editing, eligibility, handover and list contracts against the planned 8 January OM scope."
     ],
     [
-      "Following week · provisional",
+      "21–23 Dec · provisional",
       "App IA review",
-      "Provisional 21–23 December after individual Web reviews; exact booking remains open."
+      "App IA follows the individual Web reviews; bookings remain open."
     ],
     [
-      "25 Dec",
-      "Holiday window",
-      "Calendar placeholder only. No staffed delivery assumed; use January or a later accepted window."
+      "24 Dec",
+      "Web V2 theme delivery",
+      "Look-only aesthetic update; approved scope, parity and rollout/rollback gates still apply."
     ],
     [
-      "Year-end target",
+      "31 Dec · target",
       "Prototype readiness",
-      "Aim to have the prototypes ready for development in 2027; outstanding decisions and validation remain visible."
+      "Year-end prototype readiness remains a target for subsequent App development."
     ],
     [
       "8 Jan",
-      "January window",
-      "Next planning window for a held or unready increment."
+      "OM and related order delivery",
+      "One planned release with distinct substreams, evidence and unresolved gates."
     ],
     [
-      "2027-03-02 · provisional",
-      "Visual parity reservation",
-      "Conditional five staffed-day acceptance allowance after the full visual budget; no verified December credit assumed."
-    ],
-    [
-      "2027-04-01 · provisional",
-      "OM acceptance reservation",
-      "Shared independent acceptance follows the OM implementation reservation. Native dates remain capacity-unallocated."
-    ],
-    [
-      "2027-05-04 · provisional",
-      "Route / Roster acceptance reservation",
-      "Shared acceptance follows implementation and conservative holiday exclusions."
-    ],
-    [
-      "2027-05-14 · provisional",
-      "May scope review",
-      "Review capacity and the accepted manifest; full-scope integration and UAT have no allocated window yet."
-    ],
-    [
-      "2027-05-31 · provisional",
+      "31 May · business target",
       "May business target",
-      "Business target only; not a promised full Web/App rollout."
+      "Separate from the final May fortnightly delivery on 28 May. No promise that all Web/App scope is complete."
     ]
   ],
   "markers": [
@@ -140,13 +120,8 @@
     },
     {
       "day": "2026-12-11",
-      "title": "Release candidate",
-      "note": "Release requires approval and a tested rollback."
-    },
-    {
-      "day": "2026-12-15",
-      "title": "Individual prototype reviews",
-      "note": "Mid-December planning window, provisionally 15-16 December. Individual sessions with Melissa observing; exact bookings remain open."
+      "title": "Next delivery · 11 Dec",
+      "note": "Web V2 prototype, future-date assignment, fleet notifications and GA4 App/Web. Confirmed delivery scope: the Web V2 prototype; assigning orders to a future date; notifications filtered by fleet; GA4 for App and Web. Preserve booked QA through 9 December, then 10–11 December preparation. Prototype delivery is separate from the production theme update."
     },
     {
       "day": "2026-12-15",
@@ -154,14 +129,19 @@
       "note": "Proposed review of order editing, eligible stops and handover."
     },
     {
+      "day": "2026-12-15",
+      "title": "Individual prototype reviews",
+      "note": "Mid-December planning window, provisionally 15-16 December. Individual sessions with Melissa observing; exact bookings remain open."
+    },
+    {
       "day": "2026-12-21",
       "title": "App IA review",
       "note": "Provisional 21–23 December App IA after individual Web reviews. Exact booking remains open; driver self-redistribution is a scope decision."
     },
     {
-      "day": "2026-12-25",
-      "title": "Holiday window",
-      "note": "Calendar placeholder only; no delivery capacity assumed 24 December–3 January without confirmed coverage."
+      "day": "2026-12-24",
+      "title": "Delivery · 24 Dec",
+      "note": "Web V2 theme and aesthetic updates. User-set delivery date for the look-only Web V2 theme. This is the explicit exception to the 25 December cycle. Reuse the approved design system and retain existing workflows. Remaining effort, behaviour parity, rollout/rollback and QA coverage must be confirmed; the prior January–March visual reservation is superseded."
     },
     {
       "day": "2026-12-31",
@@ -170,110 +150,140 @@
     },
     {
       "day": "2027-01-08",
-      "title": "January window",
-      "note": "Next planning window for a held or unready increment."
+      "title": "Delivery · 8 Jan",
+      "note": "Order Management and related order operations. Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates."
     },
     {
-      "day": "2027-03-02",
-      "title": "Visual parity reservation",
-      "note": "Conditional five staffed-day acceptance allowance after the full visual budget; no verified December credit assumed."
+      "day": "2027-01-22",
+      "title": "Delivery · 22 Jan",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
-      "day": "2027-04-01",
-      "title": "OM acceptance reservation",
-      "note": "Shared independent acceptance follows the OM implementation reservation. Native dates remain capacity-unallocated."
+      "day": "2027-02-05",
+      "title": "Delivery · 5 Feb",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
-      "day": "2027-05-04",
-      "title": "Route / Roster acceptance reservation",
-      "note": "Shared acceptance follows implementation and conservative holiday exclusions."
+      "day": "2027-02-19",
+      "title": "Delivery · 19 Feb",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+    },
+    {
+      "day": "2027-03-05",
+      "title": "Delivery · 5 Mar",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+    },
+    {
+      "day": "2027-03-19",
+      "title": "Delivery · 19 Mar",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+    },
+    {
+      "day": "2027-04-02",
+      "title": "Delivery · 2 Apr",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+    },
+    {
+      "day": "2027-04-16",
+      "title": "Delivery · 16 Apr",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+    },
+    {
+      "day": "2027-04-30",
+      "title": "Delivery · 30 Apr",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-05-14",
-      "title": "May scope review",
-      "note": "Review capacity and the accepted manifest; full-scope integration and UAT have no allocated window yet."
+      "title": "Delivery · 14 May",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
+    },
+    {
+      "day": "2027-05-28",
+      "title": "Delivery · 28 May",
+      "note": "Scope to allocate. Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     },
     {
       "day": "2027-05-31",
       "title": "May business target",
-      "note": "Business target only; not a promised full Web/App rollout."
+      "note": "Business target on 31 May; the preceding fortnightly delivery is 28 May. Full Web/App completion still requires accepted scope and capacity."
     }
   ],
   "path": [
-    "Booked QA follows the current platform plan: 2–7 December future-date/notification Gap Tests; App checks through 8 December; Web GA4 7–8 December; 9 December retests/freeze; 10–11 December release preparation. Those slots do not cover all OM or P0 acceptance.",
-    "Immediate incident triage can displace lower-priority booked work. The next independent-QA reservations are Insight 14–15 December, Driver Reporting 16–17 December and shared OM acceptance 18–23 December. These are proposed test windows with residuals carried forward, not completion estimates.",
-    "Initial Web foundation review → individual operations-manager prototype sessions in mid-December → App IA the following week → year-end prototype readiness target. Exact participant bookings remain open. Points/rewards, driver self-redistribution and unresolved order/business rules are decisions, not approved builds.",
-    "Every delivery package uses one capacity allocation. Original AU reports retain their own priorities and submission dates but link to shared implementation/verification where appropriate. Blocked higher-priority work keeps its place without creating fictitious parallel capacity.",
-    "Shared Web/App implementation by Melissa + AI is confirmed. Remaining effort, allocation within that shared pool, independent QA bookings and company leave remain provisional. Reserve maintenance capacity, serialise acceptance and reforecast when an incident or unresolved contract uses the available margin.",
-    "Conservative visual capacity: 24.5 total agent-days retained until accepted December credit exists; 31 staffed weekdays at 80% from 4 January reaches 22 February. Proposed soak/acceptance follows 23 February–2 March. Later Web packages reserve implementation and shared QA sequentially, with holiday constraints.",
-    "Web and Driver App use one confirmed shared Melissa + AI implementation pool. Native core → proof → guidance remains ordered but unallocated; full-scope integration and UAT therefore have no supportable fixed date. May remains a target for an explicitly bounded accepted manifest, not all V2 complete.",
-    "Later phase budgets are reservations rather than engineering estimates. The confirmed shared pool does not support the previous full Web/App May finish. Reorder or reduce accepted scope, record verified completed effort and allocate the remaining App work before publishing a full completion date."
+    "User-confirmed delivery sequence: 11 December Web V2 prototype + future-date assignment + fleet-filtered notifications + GA4 App/Web; 24 December Web V2 theme/aesthetics; 8 January OM and related order operations. Delivery remains fortnightly, with the explicit 24 December exception.",
+    "Keep the booked platform QA plan through 9 December and release preparation on 10–11 December. Future-date assignment is AU 92; it is separate from the active-driver/future-shift contract in the January OM scope. Notification filtering is by fleet. Existing passed/released evidence is preserved.",
+    "The 11 December prototype is a review deliverable. The 24 December theme preserves V1 workflows and uses the approved look-only migration. Its sourced estimate is approximately 24.5 agent-days; accepted progress and remaining effort must be reconciled against the new deadline. Exact implementation and independent-QA slots are unallocated, so there is a visible capacity risk.",
+    "The proposed 18–23 December OM acceptance reservation supports the planned 8 January release. Reuse the landed integration and distinguish the V1 Simulate/Review/Apply baseline from the V2 direct-update increment. Do not repeat finished implementation or infer atomic parallel backend operations from sequential acknowledgements.",
+    "Related January order work retains separate gates: Edit Order lifecycle and ERP/App consistency; existing Create/Import integration and multi-fleet acceptance; Express Dispatch eligibility/custody/recovery; and the Orders/Run Sheet list slice. Other management-list enhancements and unresolved cash/sample/new-SKU decisions are not silently added.",
+    "Individual Web prototype reviews remain provisionally 15–16 December, followed by App IA on 21–23 December and a year-end prototype-readiness target. Rewards, points and driver self-redistribution remain deferred or undecided. App build dates require shared-capacity allocation.",
+    "The old January–March theme and March/April OM dates are superseded by the new delivery plan. Their downstream April/May Route/Roster reservation is also withdrawn for reforecasting; retain the scope and dependencies without inventing a new delivery date.",
+    "Later fortnightly dates continue through 28 May. May 31 is a business target, not a release-cycle date or a promised full V2 rollout. An active critical incident can explicitly displace lower-priority planned work; every included release scope still needs acceptance and approval."
   ],
   "cycles": [
     [
-      "2026-12-11 · Conditional",
-      "Current accepted candidate",
-      "Protect actual platform QA through 9 December and preparation 10–11 December. Only accepted frozen scope can release; the booked Gap Tests cover future-date and notification cases, not all OM/P0 work."
+      "2026-12-11 · Next delivery",
+      "Web V2 prototype, future-date assignment, fleet notifications and GA4 App/Web",
+      "Confirmed delivery scope: the Web V2 prototype; assigning orders to a future date; notifications filtered by fleet; GA4 for App and Web. Preserve booked QA through 9 December, then 10–11 December preparation. Prototype delivery is separate from the production theme update."
     ],
     [
-      "2026-12-25 · Coverage unconfirmed",
-      "Holiday calendar placeholder",
-      "No staffed delivery assumed 24 December–3 January. Independent Insight, Driver Reporting and OM acceptance are proposed 14–23 December timeboxes with residuals carried forward."
+      "2026-12-24 · Planned delivery",
+      "Web V2 theme and aesthetic updates",
+      "User-set delivery date for the look-only Web V2 theme. This is the explicit exception to the 25 December cycle. Reuse the approved design system and retain existing workflows. Remaining effort, behaviour parity, rollout/rollback and QA coverage must be confirmed; the prior January–March visual reservation is superseded."
     ],
     [
-      "2027-01-08 · Candidate",
-      "Accepted December carryover",
-      "Review only completed and independently accepted scope. January driver field checks may need the later 22 January candidate. No automatic release from a relation or calendar row."
+      "2027-01-08 · Planned delivery",
+      "Order Management and related order operations",
+      "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates."
     ],
     [
-      "2027-01-22 · Forecast review",
-      "Visual controls and accepted maintenance",
-      "Review shared component progress and accepted operational carryover. Preserve the maintenance reserve and record any App work that displaces the current shared implementation sequence."
+      "2027-01-22 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-02-05 · Capacity hold",
-      "Holiday capacity assumption",
-      "No implementation or sign-off credit assumed 4–10 February. Company leave and staffing must be confirmed."
+      "2027-02-05 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-02-19 · Forecast review",
-      "Remaining visual implementation",
-      "Under zero December earned credit, the 31st staffed implementation day is 22 February. Final parity is reserved for 23 February–2 March, not automatically complete on 19 February."
+      "2027-02-19 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-03-05 · Forecast review",
-      "Visual acceptance and OM entry",
-      "Begin the bounded OM increment only after visual acceptance and the required contract decisions. Native work remains capacity-unallocated within the confirmed shared implementation pool."
+      "2027-03-05 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-03-19 · Forecast review",
-      "OM implementation progress",
-      "OM implementation reserve ends 23 March, followed by independent acceptance 24 March–1 April. Record Easter availability and remaining cases."
+      "2027-03-19 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-04-02 · Conditional handover",
-      "Route and Roster entry",
-      "Route/Roster implementation follows accepted OM scope; list sorting is not a concurrent full Web package."
+      "2027-04-02 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-04-16 · Forecast review",
-      "Route and Roster progress",
-      "Implementation reserve continues through 26 April; independent acceptance is reserved for 27 April–4 May. Exact effort and owner bookings remain open."
+      "2027-04-16 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-04-30 · Capacity hold",
-      "Acceptance and staffing review",
-      "Avoid assuming sign-off on the conservative Taiwan closure date. Confirm actual company attendance and the accepted integration manifest."
+      "2027-04-30 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-05-14 · Target review",
-      "May scope and capacity decision",
-      "Review a bounded operational increment only if integration and independent acceptance have been allocated and completed. Do not relabel this as all Web/App V2 delivered."
+      "2027-05-14 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ],
     [
-      "2027-05-31 · Business target",
-      "Full forecast requires capacity and sizing",
-      "Remaining App allocation and estimates, integration and UAT govern the full delivery date. Reforecast openly; retain source records and previous snapshots for traceability."
+      "2027-05-28 · Planned delivery",
+      "Scope to allocate",
+      "Scheduled fortnightly delivery. Allocate the next accepted increment after the 8 January OM plan using the confirmed shared Web/App capacity. Route/Roster, remaining management lists and Driver App work retain their priority and dependencies; no unsupported completion date is assigned."
     ]
   ],
   "features": [
@@ -322,7 +332,7 @@
       "id": "V1-OM-RETEST",
       "lane": "V1 AU improvements and operational maintenance",
       "priority": "P1",
-      "release": "2027-01-08 earliest candidate",
+      "release": "2027-01-08 planned OM delivery",
       "scope": "One coordinated acceptance package for already-landed OM integration: multi-user operations, independent assignment groups, locks/reconnect and Unallocated Order selection. Retain the landed read-only later-shift preview; full active-driver booking remains blocked by a different contract. Verify exact deployed scope, negative cases, ACK/order identity and revised selection treatment. No duplicate new implementation per AU report.",
       "start": "2026-12-18",
       "status": "In verification",
@@ -338,7 +348,7 @@
         "resourcePool": "Independent QA",
         "workType": "QA",
         "estimateBasis": "Proposed work reservation, not an estimated completion date. Remaining effort and owner booking are unconfirmed; unfinished cases carry forward.",
-        "readiness": "Four working-day test reservation; exact cases and owner booking need confirmation. December 11 is not an allocated full OM acceptance date.",
+        "readiness": "Proposed 18–23 December acceptance supports the user-set 8 January OM release. Exact cases, deployed scope and owner booking remain open; this is not an 11 December full OM release.",
         "scheduledVia": "",
         "reportedAt": "2026-10-22T22:19:44Z",
         "checkpoint": "2026-12-04",
@@ -395,7 +405,7 @@
       "id": "QA-GA4",
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "scope": "Execute the remaining Web GA4 checks in the booked 7 December afternoon–8 December window. Preserve earlier passes. Five tickets are QA-ready; remaining review handover, deployed scope and daily export reconciliation remain gates.",
       "start": "2026-12-07",
       "status": "In verification",
@@ -468,7 +478,7 @@
       "id": "DEC-READY",
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "scope": "4 December readiness checkpoint includes immediate triage of unresolved P0s and the current failed-import follow-up. An active critical incident explicitly displaces lower-priority booked work; it must not silently wait for a later reserved acceptance window. Review the new QA bookings and every unallocated candidate.",
       "start": "2026-12-04",
       "status": "Scheduled",
@@ -540,7 +550,7 @@
       "id": "DEC-FREEZE",
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "scope": "Freeze the tested manifest with deferred items recorded.",
       "start": "2026-12-09",
       "status": "Scheduled",
@@ -580,7 +590,7 @@
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
       "release": "2026-12-11",
-      "scope": "Review the frozen build, rollback plan and production approval.",
+      "scope": "Confirmed delivery scope: the Web V2 prototype; assigning orders to a future date; notifications filtered by fleet; GA4 for App and Web. Preserve booked QA through 9 December, then 10–11 December preparation. Prototype delivery is separate from the production theme update.",
       "start": "2026-12-10",
       "status": "Conditional",
       "surfaces": [
@@ -590,7 +600,7 @@
         "API",
         "QA"
       ],
-      "title": "December release preparation and gate",
+      "title": "11 December delivery · prototype and accepted feature scope",
       "urgency": "",
       "planning": {
         "queueRank": null,
@@ -609,19 +619,17 @@
     {
       "actual": "",
       "confidence": "Target",
-      "dependencies": [
-        "DEC-RC"
-      ],
+      "dependencies": [],
       "engineeringPriority": "Unrated",
-      "finish": "2026-12-25",
+      "finish": "2026-12-24",
       "group": "Cross-platform release readiness",
       "id": "HOLIDAY-CYCLE",
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
-      "release": "",
-      "scope": "25 December is retained only as the historical release-calendar checkpoint. No staffed release or QA capacity is assumed over 24 December–3 January; use 8 January or the next accepted staffed window. A change requires confirmed QA, support and rollback cover.",
-      "start": "2026-12-25",
-      "status": "Awaiting decision",
+      "release": "2026-12-24",
+      "scope": "User-set delivery date for the look-only Web V2 theme. This is the explicit exception to the 25 December cycle. Reuse the approved design system and retain existing workflows. Remaining effort, behaviour parity, rollout/rollback and QA coverage must be confirmed; the prior January–March visual reservation is superseded.",
+      "start": "2026-12-24",
+      "status": "Conditional",
       "surfaces": [
         "Web",
         "Android",
@@ -629,17 +637,17 @@
         "API",
         "QA"
       ],
-      "title": "Holiday release window",
+      "title": "24 December delivery · Web V2 theme",
       "urgency": "",
       "planning": {
         "queueRank": null,
         "resourcePool": "",
-        "workType": "Decision",
-        "estimateBasis": "Release-calendar placeholder, not booked capacity.",
-        "readiness": "Coverage unconfirmed; excluded from usable delivery capacity.",
+        "workType": "Release",
+        "estimateBasis": "User-set delivery date; one explicit exception to the fortnightly Friday calendar.",
+        "readiness": "Theme scope, accepted progress, remaining effort, independent acceptance and release/support/rollback coverage need confirmation.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "2026-12-25",
+        "checkpoint": "2026-12-04",
         "startSession": "AM",
         "endSession": "PM",
         "capacityUnits": 0
@@ -648,9 +656,7 @@
     {
       "actual": "",
       "confidence": "Target",
-      "dependencies": [
-        "DEC-RC"
-      ],
+      "dependencies": [],
       "engineeringPriority": "Unrated",
       "finish": "2027-01-08",
       "group": "Cross-platform release readiness",
@@ -658,7 +664,7 @@
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
       "release": "2027-01-08",
-      "scope": "8 January is the next nominal planning candidate, subject to confirmed QA/support coverage and accepted scope. Only independently accepted, frozen scope advances; January driver/field reservations may instead target 22 January. No automatic production approval.",
+      "scope": "Planned OM release: consolidated List/Map workflow, existing concurrency/lock/selection integration, eligible active-driver/future-shift handling, Edit Order/direct POD, Create/Import, manager-controlled Express Dispatch and the Orders/Run Sheet list slice. Preserve completed work. Each substream retains its unresolved contract and acceptance gates.",
       "start": "2027-01-08",
       "status": "Conditional",
       "surfaces": [
@@ -668,17 +674,17 @@
         "API",
         "QA"
       ],
-      "title": "January release window",
+      "title": "8 January delivery · OM and related order operations",
       "urgency": "",
       "planning": {
         "queueRank": null,
         "resourcePool": "",
-        "workType": "Scope",
-        "estimateBasis": "",
-        "readiness": "",
+        "workType": "Release",
+        "estimateBasis": "User-set first January delivery scope.",
+        "readiness": "Consolidate the existing OM and related order substreams; unresolved rules and acceptance remain blockers against the 8 January target.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "",
+        "checkpoint": "2026-12-15",
         "startSession": "AM",
         "endSession": "PM",
         "capacityUnits": 0
@@ -893,7 +899,7 @@
     },
     {
       "actual": "",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "dependencies": [],
       "engineeringPriority": "P2",
       "finish": "2026-12-11",
@@ -901,22 +907,22 @@
       "id": "WEB-SKIN-SWITCH",
       "lane": "Fleet Web visual migration",
       "priority": "Unrated",
-      "release": "",
-      "scope": "Review the shared design system, reusable controls/tables and compatible existing-API navigation/company changes. Preserve V1 OM, Roster and Route Planning behaviour initially. The meeting said next Friday; 11 December is provisional. This is an initial foundation review, not completion of the full 24.5-agent-day visual migration or a production release.",
+      "release": "2026-12-11 prototype delivery",
+      "scope": "Deliver the Web V2 prototype on 11 December, including the reusable design-system direction, component/table patterns and proposed compatible structure for review. The production theme/aesthetic update is separately planned for 24 December. Preserve V1 OM, Roster and Route Planning behaviour in the look-only release; functional increments are separately scoped.",
       "start": "2026-12-02",
       "status": "Planned",
       "surfaces": [
         "Web",
         "QA"
       ],
-      "title": "Initial foundation review · shared UI and compatible IA",
+      "title": "Web V2 prototype · 11 December delivery",
       "urgency": "",
       "planning": {
         "queueRank": null,
         "resourcePool": "Melissa + AI · shared implementation",
         "workType": "Review",
-        "estimateBasis": "Meeting target; current OM/reporting/hotfix work competes for the same owner. No December effort is counted as completed without acceptance.",
-        "readiness": "Initial scope and reusable foundation for review; larger API/workflow changes remain incremental.",
+        "estimateBasis": "User-confirmed prototype delivery target; the existing current-work window is retained, not proof of completed production migration.",
+        "readiness": "Reviewable prototype by 11 December. Individual operational reviews follow provisionally on 15–16 December.",
         "scheduledVia": "",
         "reportedAt": "",
         "checkpoint": "2026-12-11",
@@ -927,19 +933,19 @@
     },
     {
       "actual": "",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "dependencies": [
         "WEB-SKIN-SWITCH"
       ],
       "engineeringPriority": "P2",
-      "finish": "2027-01-22",
+      "finish": "",
       "group": "Fleet visual migration",
       "id": "WEB-SKIN-CORE",
       "lane": "Fleet Web visual migration",
       "priority": "Unrated",
-      "release": "",
-      "scope": "Extend the initial V2 foundation across the remaining shell, tables, forms, controls and modals. Reuse the shared components already prepared; this is the broader rollout, not a second implementation. Keep existing workflow, pagination, API and permission behaviour within the visual-only scope.",
-      "start": "2027-01-04",
+      "release": "2026-12-24 planned delivery",
+      "scope": "Reuse the existing V2 foundation across shell, tables, forms, controls and modals for the 24 December theme delivery. Preserve workflows, pagination, API and permission behaviour. This is the current look-only work, not a second rollout in January.",
+      "start": "",
       "status": "Planned",
       "surfaces": [
         "Web",
@@ -951,31 +957,31 @@
         "queueRank": null,
         "resourcePool": "Shared implementation",
         "workType": "Implementation",
-        "estimateBasis": "Rev 3.1 totals about 24.5 agent-days plus soak. Until accepted December progress is recorded, reserve the full amount: 31 staffed weekdays at 80% usable capacity = 24.8 agent-days. The 20% reserve absorbs maintenance, not an additional full-time product stream. Company leave and usable capacity remain unconfirmed.",
-        "readiness": "First 15 staffed weekdays of the conditional visual reservation. Reuse accepted foundation work; reduce remaining effort only with evidence.",
+        "estimateBasis": "Approved rev 3.1 look-only plan totals about 24.5 agent-days. User-set delivery target is 24 December; accepted progress and remaining effort must be reconciled. Old January–March dates are superseded. No extra parallel staff or completed effort is assumed.",
+        "readiness": "Exact remaining-work and independent-acceptance slots need allocation against 24 December. Retain existing workflow, permissions, API behaviour and rollback requirements.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "",
+        "checkpoint": "2026-12-04",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
       }
     },
     {
       "actual": "",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "dependencies": [
         "WEB-SKIN-CORE"
       ],
       "engineeringPriority": "P2",
-      "finish": "2027-02-22",
+      "finish": "",
       "group": "Fleet visual migration",
       "id": "WEB-SKIN-PAGES",
       "lane": "Fleet Web visual migration",
       "priority": "Unrated",
-      "release": "",
-      "scope": "Restyle existing list, detail, map and reporting pages while retaining today's workflows.",
-      "start": "2027-01-25",
+      "release": "2026-12-24 planned delivery",
+      "scope": "Apply the approved V2 theme to existing list, detail, map and reporting pages for the 24 December delivery, retaining current behaviour. Reconcile the remaining page inventory and accepted progress.",
+      "start": "",
       "status": "Planned",
       "surfaces": [
         "Web",
@@ -987,31 +993,31 @@
         "queueRank": null,
         "resourcePool": "Shared implementation",
         "workType": "Implementation",
-        "estimateBasis": "Rev 3.1 totals about 24.5 agent-days plus soak. Until accepted December progress is recorded, reserve the full amount: 31 staffed weekdays at 80% usable capacity = 24.8 agent-days. The 20% reserve absorbs maintenance, not an additional full-time product stream. Company leave and usable capacity remain unconfirmed.",
-        "readiness": "Remaining 16 staffed weekdays; no work credit assumed during 4–10 February. Actual accepted December progress can bring this forward.",
+        "estimateBasis": "Approved rev 3.1 look-only plan totals about 24.5 agent-days. User-set delivery target is 24 December; accepted progress and remaining effort must be reconciled. Old January–March dates are superseded. No extra parallel staff or completed effort is assumed.",
+        "readiness": "Exact remaining-work and independent-acceptance slots need allocation against 24 December. Retain existing workflow, permissions, API behaviour and rollback requirements.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "",
+        "checkpoint": "2026-12-04",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
       }
     },
     {
       "actual": "",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "dependencies": [
         "WEB-SKIN-PAGES"
       ],
       "engineeringPriority": "P2",
-      "finish": "2027-03-02",
+      "finish": "",
       "group": "Fleet visual migration",
       "id": "WEB-SKIN-PARITY",
       "lane": "Fleet Web visual migration",
       "priority": "Unrated",
-      "release": "",
-      "scope": "Prove behaviour parity and rollback after a staffed test period.",
-      "start": "2027-02-23",
+      "release": "2026-12-24 planned delivery",
+      "scope": "Verify the 24 December theme candidate for OFF/ON behaviour parity, protected controls, permissions, WebSocket behaviour and rollback. Exact independent-QA booking remains open; reuse applicable accepted evidence and do not invent another later migration.",
+      "start": "",
       "status": "Conditional",
       "surfaces": [
         "Web",
@@ -1023,14 +1029,14 @@
         "queueRank": null,
         "resourcePool": "Independent QA",
         "workType": "QA",
-        "estimateBasis": "Proposed five staffed-day soak/parity/rollback reservation after the 31-day implementation budget. One March is excluded conservatively; five days is a planning allowance, not a verified QA estimate.",
-        "readiness": "Accept actual OFF/ON visual parity, permissions, controls and rollback. 19 February was optimistic without verified December effort credit.",
+        "estimateBasis": "Approved rev 3.1 look-only plan totals about 24.5 agent-days. User-set delivery target is 24 December; accepted progress and remaining effort must be reconciled. Old January–March dates are superseded. No extra parallel staff or completed effort is assumed.",
+        "readiness": "Exact remaining-work and independent-acceptance slots need allocation against 24 December. Retain existing workflow, permissions, API behaviour and rollback requirements.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "",
+        "checkpoint": "2026-12-04",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
       }
     },
     {
@@ -1260,7 +1266,7 @@
       "lane": "Fleet Web V2",
       "priority": "P2",
       "release": "",
-      "scope": "Current direction: Users, Vehicles and Drivers newest-created first; Orders most-recently imported; Run Sheets by Shift, with status/Cancelled details open. Apply sorting to the full authorised result before pagination. Remaining acceptance/API and optional alphabetical behaviour need confirmation. Schedule only after a real Web slot is available; no parallel full implementation during Route/Roster.",
+      "scope": "Shared list contract and remaining cross-module scope. The Orders/Run Sheet slice is planned under OM-LIST-BEHAVIOUR for 8 January; other Users, Vehicles, Drivers and Roles/Permission enhancements remain undated. Preserve global authorised ordering/filtering before pagination and reuse common controls without counting the implementation twice.",
       "start": "",
       "status": "Planned",
       "surfaces": [
@@ -1274,7 +1280,7 @@
         "resourcePool": "Ready queue · capacity unassigned",
         "workType": "Decision",
         "estimateBasis": "No verified remaining-effort estimate; implementation/release unallocated.",
-        "readiness": "Confirm ordering/filter contract and an available Web slot; do not overlap the route/roster implementation lane.",
+        "readiness": "Allocate the non-OM list scope separately. The January delivery applies only to the Orders/Run Sheet slice and its accepted API contract.",
         "scheduledVia": "",
         "reportedAt": "",
         "checkpoint": "2026-12-15",
@@ -1319,20 +1325,20 @@
     },
     {
       "actual": "",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "dependencies": [
         "WEB-SKIN-PARITY",
         "OM-CONTRACT"
       ],
       "engineeringPriority": "P1, P2",
-      "finish": "2027-03-23",
+      "finish": "",
       "group": "Dispatch and route planning",
       "id": "OM-WORKFLOW",
       "lane": "Fleet Web V2",
       "priority": "Unrated",
-      "release": "",
+      "release": "2027-01-08 planned OM delivery",
       "scope": "Introduce the larger Order Management List/Map changes incrementally. Validate multi-order selection, multiple assignments, acknowledgements and conflict recovery. In the intended V2 workflow, assignments update the route directly. Retain the preview and simulation API capability, but keep the pre-assignment preview hidden from the user interface until a later product decision.",
-      "start": "2027-03-03",
+      "start": "",
       "status": "Conditional",
       "surfaces": [
         "Web",
@@ -1344,14 +1350,14 @@
         "queueRank": null,
         "resourcePool": "Shared implementation",
         "workType": "Implementation",
-        "estimateBasis": "Retained 20 staffed-day package budget, provisionally split into 15 implementation days and 5 independent acceptance days. This is a capacity reservation, not a verified remaining-effort estimate.",
-        "readiness": "Define the smallest complete List/Map workflow after contract decisions. Scope overruns move later packages; do not rebuild already-landed V1 fixes.",
+        "estimateBasis": "8 January is the user-set consolidated OM delivery target. The prior March/April reservation and unsized 20-day budget are superseded; exact remaining work and acceptance slots need allocation.",
+        "readiness": "Preserve landed V1 integration; confirm the agreed V2 direct-update increment, API/PM decisions and independent acceptance. Do not count January implementation as a second build of existing fixes.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "",
+        "checkpoint": "2026-12-15",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
       }
     },
     {
@@ -1366,7 +1372,7 @@
       "id": "DISPATCH-PAIR",
       "lane": "Fleet Web V2",
       "priority": "P1",
-      "release": "",
+      "release": "2027-01-08 planned OM delivery",
       "scope": "Support dispatcher-controlled transfer of unfinished orders, subject to driver eligibility, custody, persistence and acknowledgement contracts. Create Order retains equal P1 planning priority and can advance independently. This scope is separate from the undecided proposal for drivers to swap orders themselves. Next contract review remains 15 December.",
       "start": "",
       "status": "Blocked",
@@ -1380,8 +1386,8 @@
         "queueRank": 5,
         "resourcePool": "Web implementation + API",
         "workType": "Decision",
-        "estimateBasis": "No remaining-effort estimate or accepted eligibility/custody contract.",
-        "readiness": "Equal P1 planning priority with Create Order. API eligibility, handover and atomic rollback gate implementation.",
+        "estimateBasis": "No remaining-effort estimate or accepted eligibility/custody contract. Planned target: 8 January OM delivery; exact remaining effort and work/QA slots remain unconfirmed.",
+        "readiness": "8 January related-OM target; equal P1 with Create/Import. Eligibility, custody, acknowledgement and atomic recovery contracts still gate implementation. Driver self-redistribution is separate and undecided.",
         "scheduledVia": "",
         "reportedAt": "2026-10-29T22:07:34Z",
         "checkpoint": "2026-12-15",
@@ -1392,19 +1398,19 @@
     },
     {
       "actual": "",
-      "confidence": "Forecast",
+      "confidence": "TBD",
       "dependencies": [
         "OM-V2-ACCEPT"
       ],
       "engineeringPriority": "P2",
-      "finish": "2027-04-26",
+      "finish": "",
       "group": "Dispatch and route planning",
       "id": "ROUTE-ROSTER",
       "lane": "Fleet Web V2",
       "priority": "Unrated",
       "release": "",
       "scope": "Verify area and shift requirements, driver availability and downstream generated Run Sheets together.",
-      "start": "2027-04-02",
+      "start": "",
       "status": "Conditional",
       "surfaces": [
         "Web",
@@ -1416,14 +1422,14 @@
         "queueRank": null,
         "resourcePool": "Shared implementation",
         "workType": "Implementation",
-        "estimateBasis": "Retained 20 staffed-day package budget, provisionally split into 15 implementation days and 5 independent acceptance days. Taiwan 5–6 April excluded conservatively; actual sizing remains open.",
-        "readiness": "Begin only after accepted OM scope. No simultaneous full Web-list-sorting implementation is allocated.",
+        "estimateBasis": "Previous April/May reservation depended on the superseded March OM plan. Re-estimate and allocate after the new 8 January OM target; no replacement date or extra staffing is assumed.",
+        "readiness": "Retain the agreed Route/Roster scope and dependency on accepted OM; select a later fortnightly delivery once remaining effort and acceptance capacity are confirmed.",
         "scheduledVia": "",
         "reportedAt": "",
         "checkpoint": "",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
       }
     },
     {
@@ -1472,7 +1478,7 @@
       "id": "ORDER-PROOF",
       "lane": "Fleet Web V2",
       "priority": "P1",
-      "release": "",
+      "release": "2027-01-08 planned OM delivery",
       "scope": "Orders → Details → Edit reuses the existing Run Sheet entry. Confirm recipient name/phone/address and existing SKU quantity rules for unallocated, scheduled/pre-departure, in-transit and completed states. Precise increase/reduce/cancel eligibility, ERP ownership and overwrite survival, route/ETA changes and stale ETA, App synchronisation and audit/notification remain open. No new SKU, product-description or product-master maintenance. Completed-order editing is not agreed. Direct POD exposes authorised read-only selected-order evidence without locating its run; it does not authorise editing completed orders or change proof capture. The meeting direction uses Reschedule for a next stop close to arrival (four-minute example); the precise threshold, missing/stale ETA and backend enforcement still need confirmation. Existing whole-item post-pickup cancellation/return behaviour does not approve every partial edit.",
       "start": "",
       "status": "Planned",
@@ -1486,8 +1492,8 @@
         "queueRank": 11,
         "resourcePool": "Product / API",
         "workType": "Decision",
-        "estimateBasis": "Existing combined order work; no additional implementation package or effort estimate.",
-        "readiness": "Confirm the lifecycle matrix and persisted Web/App readback before booking full Edit Order delivery. Direct POD is selected-order read-only access.",
+        "estimateBasis": "Existing combined order work; no additional implementation package or effort estimate. Planned target: 8 January OM delivery; exact remaining effort and work/QA slots remain unconfirmed.",
+        "readiness": "Resolve lifecycle, ERP override/persistence, route/ETA and Web/App readback rules against the 8 January target. Direct POD remains authorised selected-order read-only access; open cash/sample/SKU decisions are not approved builds.",
         "scheduledVia": "",
         "reportedAt": "2026-11-24T06:09:40Z",
         "checkpoint": "2026-12-15",
@@ -1946,7 +1952,7 @@
       "lane": "QA, analytics and release readiness",
       "priority": "Unrated",
       "release": "",
-      "scope": "May remains the business target, not a promised full Web/App completion date. A bounded Web increment may be possible only with an explicitly accepted operational manifest and retained compatible V1 workflows. Full-scope integration, remaining App work, independent UAT and release approval remain unallocated within the confirmed shared-capacity plan; do not infer a May rollout from this marker.",
+      "scope": "May business target only. The last fortnightly delivery before this target is 28 May. Full Web/App delivery still requires accepted scope, remaining estimates and an allocated integration/UAT sequence.",
       "start": "2027-05-31",
       "status": "Conditional",
       "surfaces": [
@@ -2368,8 +2374,8 @@
       "id": "AU-118",
       "lane": "V1 AU improvements and operational maintenance",
       "priority": "P1",
-      "release": "",
-      "scope": "Reserve a contract/readback and integration-sizing review for the Create/Import free-text increment. Reconcile the reported API UAT with the older task record, review raw customer/address/Product Group and partial outcomes, then define the smallest complete slice. Equal P1 planning priority with Express Dispatch. Full implementation and release dates remain open; this window is not delivery of the feature.",
+      "release": "2027-01-08 planned OM delivery",
+      "scope": "Reserve a contract/readback and integration-sizing review for the Create/Import free-text increment. Reconcile the reported API UAT with the older task record, review raw customer/address/Product Group and partial outcomes, then define the smallest complete slice. Equal P1 planning priority with Express Dispatch. The user-set related-order delivery target is 8 January. The 14–18 December reservation remains a contract/readback/integration-sizing review, not feature completion.",
       "start": "2026-12-14",
       "status": "In progress",
       "surfaces": [
@@ -2382,7 +2388,7 @@
         "queueRank": 6,
         "resourcePool": "Web implementation",
         "workType": "Review",
-        "estimateBasis": "Proposed work reservation, not an estimated completion date. Remaining effort and owner booking are unconfirmed; unfinished cases carry forward.",
+        "estimateBasis": "Proposed work reservation, not an estimated completion date. Remaining effort and owner booking are unconfirmed; unfinished cases carry forward. Planned target: 8 January OM delivery; exact remaining effort and work/QA slots remain unconfirmed.",
         "readiness": "API UAT was reported, while task fields retain older To do text. Reconcile contract and real readback before assigning an implementation finish.",
         "scheduledVia": "",
         "reportedAt": "2026-11-16T04:32:19Z",
@@ -2402,7 +2408,7 @@
       "id": "AU-120",
       "lane": "V1 AU improvements and operational maintenance",
       "priority": "P1",
-      "release": "",
+      "release": "2027-01-08 planned OM delivery",
       "scope": "Dependency: Reservation, activation and overlap contract. Next review 2026-12-04.",
       "start": "",
       "status": "Blocked",
@@ -2416,7 +2422,7 @@
         "queueRank": 7,
         "resourcePool": "API / product decision",
         "workType": "Decision",
-        "estimateBasis": "No accepted full booking/activation/overlap contract.",
+        "estimateBasis": "No accepted full booking/activation/overlap contract. Planned target: 8 January OM delivery; exact remaining effort and work/QA slots remain unconfirmed.",
         "readiness": "Read-only preview belongs to the OM acceptance package; full active-driver next-shift planning remains blocked.",
         "scheduledVia": "",
         "reportedAt": "2026-11-16T04:44:44Z",
@@ -2989,7 +2995,7 @@
       "lane": "V1 AU improvements and operational maintenance",
       "priority": "P2",
       "release": "",
-      "scope": "QA / retest Next review 2026-12-07.",
+      "scope": "11 December delivery scope: notifications filtered by fleet. Preserve existing API release and Web test evidence; remaining independent acceptance and release approval govern the delivery.",
       "start": "",
       "status": "Verifying",
       "surfaces": [
@@ -3023,7 +3029,7 @@
       "lane": "V1 AU improvements and operational maintenance",
       "priority": "P2",
       "release": "",
-      "scope": "Dependency: Future date preflight and atomic batch API. Next review 2026-12-07.",
+      "scope": "11 December delivery scope: assign an order to a future date. Retain the current Save/preflight/API and independent acceptance gates. This is distinct from the active-driver/future-shift contract targeted with January OM.",
       "start": "",
       "status": "In progress",
       "surfaces": [
@@ -3518,7 +3524,7 @@
         "workType": "Scope",
         "estimateBasis": "No current remaining-effort estimate. A source report is not an independent implementation allocation.",
         "readiness": "Shared management list ordering/filter contract.",
-        "scheduledVia": "WEB-LIST-SORT",
+        "scheduledVia": "OM-LIST-BEHAVIOUR",
         "reportedAt": "2026-11-20T04:12:29Z",
         "checkpoint": "2026-12-04",
         "startSession": "AM",
@@ -7528,7 +7534,7 @@
     },
     {
       "id": "QA-AU-GAPS",
-      "title": "AU Gap Tests · future date and notifications",
+      "title": "Future-date assignment and fleet-notification QA",
       "lane": "QA, analytics and release readiness",
       "group": "Current QA plan",
       "surfaces": [
@@ -7541,9 +7547,9 @@
       "start": "2026-12-02",
       "finish": "2026-12-07",
       "confidence": "Booked",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "actual": "",
-      "scope": "32 planned gap cases cover AU 92 and AU 83 only. They do not include all OM, GPS or P0 acceptance. Use the current deployed build, account/permission fixtures and available features; record blocked cases separately.",
+      "scope": "32 planned gap cases cover AU 92 future-date assignment and AU 83 notifications, including the user-specified fleet-filtered notification scope, for the 11 December delivery. They do not book all OM or P0 acceptance. Verify the deployed contract, permission fixtures and actual feature availability; record blocked cases separately.",
       "dependencies": [],
       "planning": {
         "queueRank": null,
@@ -7574,7 +7580,7 @@
       "start": "2026-12-02",
       "finish": "2026-12-08",
       "confidence": "Booked",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "actual": "",
       "scope": "Remaining iOS checks and real-device residuals. The 2 December 14:40 engineering update reports DEV build 73 uploaded and processing; verify TestFlight availability before Save, Cancel and Apply Changes retests. Preserve verified proof/export evidence.",
       "dependencies": [],
@@ -7608,7 +7614,7 @@
       "start": "2026-12-02",
       "finish": "2026-12-08",
       "confidence": "Booked",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "actual": "",
       "scope": "Remaining Android analytics and cross-flow checks. Reuse completed evidence; the planned simultaneous platform execution still needs an observed successful run. The final 8 December afternoon slot includes three Web read-only analytics checks in this execution stream.",
       "dependencies": [],
@@ -7641,7 +7647,7 @@
       "start": "2026-12-03",
       "finish": "2026-12-09",
       "confidence": "Booked",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "actual": "",
       "scope": "Compare event identity, order and parameters with normal daily exports. The 1 December export has arrived; the iOS proof sample reconciles, while the Web reorder-event discrepancy and later exports remain open.",
       "dependencies": [],
@@ -7674,7 +7680,7 @@
       "start": "2026-12-09",
       "finish": "2026-12-09",
       "confidence": "Booked",
-      "release": "",
+      "release": "2026-12-11 planned delivery",
       "actual": "",
       "scope": "9 December morning is the remaining fix-retest allowance; afternoon consolidates Pass, Fail, Blocked and N/A and freezes the exact candidate manifest. Late fixes do not become automatically accepted.",
       "dependencies": [
@@ -7746,7 +7752,7 @@
       "start": "2027-01-04",
       "finish": "2027-01-07",
       "confidence": "Reservation",
-      "release": "2027-01-22 earliest candidate",
+      "release": "2027-01-22 planning candidate",
       "actual": "",
       "scope": "Reserve remaining physical-device/field checks for navigation/GPS continuity, stop and scan/proof integrity. Confirm exact builds, selected sound asset and prerequisites first. These checks do not promise uninterrupted or force-closed GPS coverage. Active critical incidents pre-empt earlier lower-priority work.",
       "dependencies": [],
@@ -7951,12 +7957,12 @@
       "engineeringPriority": "P1",
       "urgency": "",
       "status": "Conditional",
-      "start": "2027-03-24",
-      "finish": "2027-04-01",
-      "confidence": "Forecast",
-      "release": "",
+      "start": "",
+      "finish": "",
+      "confidence": "Target",
+      "release": "2027-01-08 planned OM delivery",
       "actual": "",
-      "scope": "Independent acceptance for the agreed OM List/Map increment, preserving unrelated assignment groups, direct assignment, permissions, recovery and route readback. Exclude AU Easter acceptance days. This is a reserved capacity window, not a pass or shipment.",
+      "scope": "Independent acceptance for the 8 January OM List/Map increment, including independent/linked/conflicting operations, selection, direct update, permissions, recovery and authoritative route readback. Exact scope and QA booking remain open; the old March/April window is superseded.",
       "dependencies": [
         "OM-WORKFLOW"
       ],
@@ -7964,14 +7970,14 @@
         "queueRank": null,
         "resourcePool": "Independent QA",
         "workType": "QA",
-        "estimateBasis": "Five staffed-day acceptance reservation within the earlier package budget; actual cases, effort and staffing remain unconfirmed.",
-        "readiness": "Run only on a complete agreed slice. Failed or incomplete acceptance moves the next package.",
+        "estimateBasis": "8 January is the user-set consolidated OM delivery target. The prior March/April reservation and unsized 20-day budget are superseded; exact remaining work and acceptance slots need allocation.",
+        "readiness": "Preserve landed V1 integration; confirm the agreed V2 direct-update increment, API/PM decisions and independent acceptance. Do not count January implementation as a second build of existing fixes.",
         "scheduledVia": "",
         "reportedAt": "",
-        "checkpoint": "",
+        "checkpoint": "2026-12-15",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
       }
     },
     {
@@ -7986,12 +7992,12 @@
       "engineeringPriority": "P1",
       "urgency": "",
       "status": "Conditional",
-      "start": "2027-04-27",
-      "finish": "2027-05-04",
-      "confidence": "Forecast",
+      "start": "",
+      "finish": "",
+      "confidence": "TBD",
       "release": "",
       "actual": "",
-      "scope": "Validate route generation, editable roster boundaries, eligibility, permissions and consistent run-sheet outputs. Reserve shared independent QA and avoid the assumed 30 April closure. Failed cases carry forward; integration cannot silently start before acceptance.",
+      "scope": "Validate route generation, editable roster boundaries, eligibility, permissions and consistent Run Sheet outputs. Exact independent QA and delivery dates need allocation after the revised OM plan; the inherited April/May reservation is superseded.",
       "dependencies": [
         "ROUTE-ROSTER"
       ],
@@ -7999,15 +8005,58 @@
         "queueRank": null,
         "resourcePool": "Independent QA",
         "workType": "QA",
-        "estimateBasis": "Five staffed-day acceptance reservation within the earlier package budget; actual cases, effort and staffing remain unconfirmed.",
-        "readiness": "Run only on a complete agreed slice. Failed or incomplete acceptance moves the next package.",
+        "estimateBasis": "Previous April/May reservation depended on the superseded March OM plan. Re-estimate and allocate after the new 8 January OM target; no replacement date or extra staffing is assumed.",
+        "readiness": "Retain the agreed Route/Roster scope and dependency on accepted OM; select a later fortnightly delivery once remaining effort and acceptance capacity are confirmed.",
         "scheduledVia": "",
         "reportedAt": "",
         "checkpoint": "",
         "startSession": "AM",
         "endSession": "PM",
-        "capacityUnits": 1
+        "capacityUnits": 0
+      }
+    },
+    {
+      "actual": "",
+      "confidence": "Target",
+      "dependencies": [
+        "OM-CONTRACT"
+      ],
+      "engineeringPriority": "P1, P2",
+      "finish": "",
+      "group": "Orders and proof",
+      "id": "OM-LIST-BEHAVIOUR",
+      "lane": "Fleet Web V2",
+      "priority": "P2",
+      "release": "2027-01-08 planned OM delivery",
+      "scope": "Orders/Run Sheet slice of the existing shared list work, included in the planned 8 January OM delivery: ordering, Shift grouping, filters, pagination scope and return-from-details behaviour. Resolve the authorised API ordering contract first. Reuse the shared implementation; Users/Vehicles/Drivers/Roles enhancements remain separate and unallocated.",
+      "start": "",
+      "status": "Planned",
+      "surfaces": [
+        "Web",
+        "API"
+      ],
+      "title": "Orders and Run Sheets · list behaviour",
+      "urgency": "",
+      "planning": {
+        "queueRank": 24,
+        "resourcePool": "Shared implementation",
+        "workType": "Decision",
+        "estimateBasis": "A scoped slice of existing list work, not a new engineering ticket or duplicate allocation. Remaining effort and exact slots are unconfirmed.",
+        "readiness": "Define the Orders/Run Sheet acceptance slice against 8 January; no assumption that every management list ships in that release.",
+        "scheduledVia": "",
+        "reportedAt": "",
+        "checkpoint": "2026-12-15",
+        "startSession": "AM",
+        "endSession": "PM",
+        "capacityUnits": 0
       }
     }
-  ]
+  ],
+  "delivery": {
+    "next": "2026-12-11",
+    "cadenceDays": 14,
+    "exceptions": {
+      "2026-12-25": "2026-12-24"
+    }
+  }
 }

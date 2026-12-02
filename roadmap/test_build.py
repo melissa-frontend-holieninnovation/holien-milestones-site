@@ -30,6 +30,25 @@ class RoadmapTest(unittest.TestCase):
         self.assertEqual(rows['APP-REDISTRIBUTION']['planning']['scheduledVia'], 'APP-IA')
         self.assertNotIn('DEC-DEFINITION', rows['ORDER-PROOF']['dependencies'])
 
+    def test_delivery_calendar_preserves_every_fortnight(self):
+        dates = build.delivery_dates(self.model)
+        self.assertEqual('2026-12-11', dates[0].isoformat())
+        self.assertEqual('2027-05-28', dates[-1].isoformat())
+        self.assertEqual(13, len(dates))
+        self.assertEqual('2026-12-24', dates[1].isoformat())
+        self.assertTrue(all(day.weekday() == 4 for i,day in enumerate(dates) if i != 1))
+        self.assertEqual([13,15]+[14]*10, [(b-a).days for a,b in zip(dates, dates[1:])])
+        self.assertNotIn('2027-05-31', [row[0][:10] for row in self.model['cycles']])
+        rows = {row['id']: row for row in self.model['features']}
+        self.assertEqual('2026-12-24', rows['HOLIDAY-CYCLE']['release'])
+        self.assertTrue(rows['V1-OM-RETEST']['release'].startswith('2027-01-08'))
+        self.assertEqual('', rows['AU-12']['release'])
+        self.assertEqual('', rows['AU-135']['release'])
+        model = copy.deepcopy(self.model)
+        model['cycles'].pop(1)
+        with self.assertRaisesRegex(ValueError, 'every fortnightly window'):
+            build.validate(model)
+
     def test_current_bookings_do_not_claim_all_au_acceptance(self):
         rows = {r['id']: r for r in self.model['features']}
         self.assertEqual('Booked', rows['QA-AU-GAPS']['confidence'])
@@ -47,7 +66,10 @@ class RoadmapTest(unittest.TestCase):
         rows = {r['id']: r for r in self.model['features']}
         for id in ('APP-CORE', 'APP-PROOF', 'APP-TUTORIAL', 'V2-INTEGRATION', 'V2-UAT', 'WEB-LIST-SORT'):
             self.assertEqual('', rows[id]['start'], id)
-        self.assertEqual('2027-03-02', rows['WEB-SKIN-PARITY']['finish'])
+        self.assertEqual('', rows['WEB-SKIN-PARITY']['finish'])
+        self.assertTrue(rows['WEB-SKIN-PARITY']['release'].startswith('2026-12-24'))
+        self.assertTrue(rows['OM-WORKFLOW']['release'].startswith('2027-01-08'))
+        self.assertEqual('', rows['OM-WORKFLOW']['start'])
         self.assertIn('OM-V2-ACCEPT', rows['ROUTE-ROSTER']['dependencies'])
         for id in ('ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'):
             self.assertEqual('', rows[id]['start'])

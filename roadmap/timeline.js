@@ -70,7 +70,7 @@ function releaseWindow(item) {
   if (item.release.startsWith('May 2027')) return 'May 2027';
   return item.release.slice(0,10);
 }
-options('release', [...new Set(features.map(releaseWindow))].sort(), 'All releases');
+options('release', [...new Set([...roadmap.cycles.map(cycle=>cycle[0].slice(0,10)),...features.map(releaseWindow)])].sort(), 'All releases');
 const portfolioChart = get('portfolio-chart');
 const chartSvg = /** @type {SVGSVGElement} */ (portfolioChart.querySelector('svg'));
 const axisLeft = Number(chartSvg.getAttribute('data-axis-left'));
@@ -365,7 +365,7 @@ function navigateToFeature(id,updateHash=true) {
 }
 function reveal() {navigateToFeature(location.hash.slice(1),false);}
 function showUndatedScope() {
-  const ids = ['DISPATCH-PAIR','AU-120','ORDER-PROOF','APP-UT','APP-CORE','APP-PROOF','APP-TUTORIAL','V2-INTEGRATION','V2-UAT','ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'];
+  const ids = ['WEB-SKIN-CORE','WEB-SKIN-PAGES','WEB-SKIN-PARITY','OM-WORKFLOW','OM-V2-ACCEPT','DISPATCH-PAIR','AU-120','ORDER-PROOF','OM-LIST-BEHAVIOUR','ROUTE-ROSTER','APP-UT','APP-CORE','APP-PROOF','APP-TUTORIAL','V2-INTEGRATION','V2-UAT','ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'];
   const items = ids.map(id=>byId.get(id)).filter(item=>item && !scheduledItem(item).start && !historical(item));
   const section = get('undated-scope');
   const body = get('undated-scope-rows');
@@ -380,12 +380,13 @@ function showUndatedScope() {
     scope.append(a);
     if (item.priority !== 'Unrated') scope.append(node('span',item.priority,'scope-priority'));
     if (plan.workType === 'Decision') scope.append(node('span','Decision','scope-priority'));
+    const delivery = node('td',item.release ? item.release.slice(0,10) : 'Not assigned','checkpoint-cell');
     const checkpoint = node('td',plan.checkpoint || 'Not booked');
     checkpoint.className = 'checkpoint-cell';
     const readiness = plan.readiness || item.scope || item.status;
     const next = node('td',readiness.length>210 ? readiness.slice(0,207).replace(/\s+\S*$/,'')+'…' : readiness);
     next.title = readiness;
-    row.append(scope,checkpoint,next);
+    row.append(scope,delivery,checkpoint,next);
     body.append(row);
   }
 }

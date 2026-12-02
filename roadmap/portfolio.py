@@ -16,6 +16,9 @@ MILESTONE_FEATURES = {
     'Roadmap delivery': 'ROADMAP-UPDATE',
     'QA and scope freeze': 'DEC-FREEZE',
     'Release candidate': 'DEC-RC',
+    'Next delivery · 11 Dec': 'DEC-RC',
+    'Delivery · 24 Dec': 'HOLIDAY-CYCLE',
+    'Delivery · 8 Jan': 'JAN-CYCLE',
     'Individual prototype reviews': 'WEB-UT',
     'App IA review': 'APP-IA',
     'Contract review': 'OM-CONTRACT',
@@ -230,7 +233,7 @@ def render(model, baseline_path=None, *, inline=False):
     description(root, 'SenditGo current roadmap. Completed and historical records are available in the feature register.')
     node(root, 'rect', width='100%', height='100%', fill='#FFFFFF')
     label(root, 24, 36, 'SenditGo · Current roadmap', 22, font_weight=700, fill='#111827')
-    label(root, 24, 58, f"{begin.strftime('%d %b %Y')} – {until.strftime('%d %b %Y')} · Bars = work windows · Release candidates are separate", 12, fill='#6B7280')
+    label(root, 24, 58, f"{begin.strftime('%d %b %Y')} – {until.strftime('%d %b %Y')} · Next deliveries: 11 Dec, 24 Dec, 8 Jan · Bars = work windows", 12, fill='#6B7280')
     label(root, 24, 77, 'Solid = booked / confirmed work · Dashed = proposed / forecast · Diamonds = checkpoints', 11, fill='#536777')
     label(root, 24, 94, 'End of a reserved test window does not imply completion.', 11, fill='#536777')
     scoped = node(root, 'g', id='current-scope')

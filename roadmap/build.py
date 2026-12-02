@@ -1,7 +1,7 @@
 """Render the single current roadmap; historical snapshots stay in archive/."""
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from graphlib import TopologicalSorter
 from html import escape
 from pathlib import Path
@@ -14,14 +14,32 @@ FIELDS = {'id', 'title', 'lane', 'group', 'surfaces', 'priority', 'engineeringPr
 PLAN_FIELDS = {'queueRank', 'resourcePool', 'workType', 'estimateBasis', 'readiness', 'scheduledVia', 'reportedAt', 'checkpoint', 'startSession', 'endSession', 'capacityUnits'}
 
 
+def delivery_dates(model):
+    day = date.fromisoformat(model['delivery']['next'])
+    end = date.fromisoformat(model['end'])
+    dates = []
+    while day <= end:
+        dates.append(date.fromisoformat(model['delivery']['exceptions'].get(day.isoformat(), day.isoformat())))
+        day += timedelta(days=model['delivery']['cadenceDays'])
+    return dates
+
+
 def validate(model):
-    keys = {'updated', 'begin', 'end', 'lanes', 'colors', 'outlook', 'cycles', 'milestones', 'markers', 'path', 'features'}
+    keys = {'updated', 'begin', 'end', 'delivery', 'lanes', 'colors', 'outlook', 'cycles', 'milestones', 'markers', 'path', 'features'}
     if set(model) != keys:
         raise ValueError('Unexpected stakeholder model fields')
     if re.search(r'https?://|www\.|(?:^|/)Users/|[\w.+-]+@[\w.-]+\.\w+|\b[a-f0-9]{32}\b', json.dumps(model), re.IGNORECASE):
         raise ValueError('External identifier in stakeholder data')
     if len(model['lanes']) != len(model['colors']):
         raise ValueError('Every lane needs a colour')
+    delivery = model['delivery']
+    if set(delivery) != {'next', 'cadenceDays', 'exceptions'} or delivery['cadenceDays'] != 14:
+        raise ValueError('Delivery cadence must be every 14 days')
+    expected = [day.isoformat() for day in delivery_dates(model)]
+    if expected != sorted(set(expected)):
+        raise ValueError('Delivery exceptions must preserve distinct ordered windows')
+    if not expected or [cycle[0][:10] for cycle in model['cycles']] != expected:
+        raise ValueError('Delivery calendar must contain every fortnightly window')
     items = model['features']
     by_id = {row['id']: row for row in items}
     if len(by_id) != len(items):
@@ -86,12 +104,18 @@ def cards(entries):
 
 def page(model, archive='archive/index.html', private='', svg='jira-milestones.svg', baseline=None):
     template = (SOURCE/'template.html').read_text()
+    dates = delivery_dates(model)
     replacements = {
         'portfolio_chart': chart(model, baseline, inline=True),
         'css': (SOURCE/'style.css').read_text(), 'js': (SOURCE/'timeline.js').read_text(),
         'cycles': cards(model['cycles']), 'outlook': cards(model['outlook']), 'milestones': cards(model['milestones']),
         'path': ''.join('<p>'+escape(s)+'</p>' for s in model['path']),
         'updated': escape(model['updated']), 'data': safe_json(model), 'private': private, 'svg': svg,
+        'next_delivery_iso': dates[0].isoformat(),
+        'next_delivery': dates[0].strftime('%a, %d %b %Y'),
+        'following_deliveries': ' · '.join(day.strftime('%d %b') for day in dates[1:4]),
+        'next_delivery_scope': escape(model['cycles'][0][1]),
+        'following_delivery_scopes': ''.join('<p><b>'+day.strftime('%d %b')+'</b> — '+escape(cycle[1])+'</p>' for day, cycle in zip(dates[1:3], model['cycles'][1:3])),
         'portfolio': '' if archive else '<a href="tickets.html">Private ticket register</a>',
         'archive': f'<a href="{archive}">Archived roadmaps</a>' if archive else '',
     }

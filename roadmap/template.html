@@ -15,6 +15,10 @@
 <div><button id="scope-jump" type="button">Current work</button><button id="fit" type="button" aria-pressed="false">Fit chart</button><div class="switch" aria-label="Timeline scale"><button type="button" id="monthly" aria-pressed="true">Monthly</button><button type="button" id="weekly" aria-pressed="false">Weekly</button></div><div id="pager" hidden><button type="button" id="previous" aria-label="Previous weeks">←</button> <span id="period"></span> <button type="button" id="next" aria-label="Next weeks">→</button></div></div>
 <div><label class="release-filter">Release <select id="release"></select></label><a id="details-link" href="#chart-title">Feature details</a><a href="{{svg}}">Full-size chart ↗</a>{{archive}}</div>
 </nav>
+<section class="delivery-summary" aria-labelledby="next-delivery-title">
+<div><span class="delivery-label">Next delivery</span><h2 id="next-delivery-title"><time datetime="{{next_delivery_iso}}">{{next_delivery}}</time></h2><p>{{next_delivery_scope}}</p></div>
+<div><strong>Every two weeks · 24 Dec exception for this cycle</strong>{{following_delivery_scopes}}<p><a href="#release-calendar">Full delivery calendar</a> · Scope requires acceptance and release approval.</p></div>
+</section>
 <form id="filters"><label>Workstream<select id="lane"></select></label><label>Platform<select id="surface"></select></label><label>Planning priority<select id="priority"></select></label><label>Engineering priority<select id="engineering"></select></label><label>Status<select id="status"></select></label><label class="search">Find a feature<input id="query" type="search" placeholder="Search current work or history"></label><button type="reset">Clear</button></form>
 <div class="bar"><button type="button" id="queue" aria-pressed="false">Delivery priority queue</button><span id="count" aria-live="polite"></span></div>
 <p class="capacity-note">Web and App share the confirmed Melissa + AI implementation capacity. App build dates and full V2 completion await scoped estimates and an allocated slot. May is a target.</p>
@@ -25,16 +29,16 @@
 <p id="chart-empty" class="empty" hidden>No current dated work matches. Open Feature details &amp; history to see matching records.</p>
 <p id="selected-milestone" role="status" hidden></p>
 <section id="undated-scope" class="undated-scope" aria-labelledby="undated-title">
-<h2 id="undated-title">Core scope awaiting dated slots</h2>
-<p>Work packages and open decisions awaiting dates. The next checkpoint is a planning or readiness review.</p>
-<div class="scope-table-wrap"><table><thead><tr><th scope="col">Scope</th><th scope="col">Next checkpoint</th><th scope="col">What is needed</th></tr></thead><tbody id="undated-scope-rows"></tbody></table></div>
+<h2 id="undated-title">Delivery targets and open work slots</h2>
+<p>Agreed delivery targets are shown below. Detailed implementation and QA slots remain to be allocated; checkpoints are planning or readiness reviews.</p>
+<div class="scope-table-wrap"><table><thead><tr><th scope="col">Scope</th><th scope="col">Planned delivery</th><th scope="col">Next checkpoint</th><th scope="col">What is needed</th></tr></thead><tbody id="undated-scope-rows"></tbody></table></div>
 </section>
 <section><details id="feature-register" class="secondary feature-register"><summary id="chart-title" tabindex="-1">Feature details &amp; history</summary>
 <p class="register-caption">Current work, open decisions and completed records. Related reports point to their scheduled package so shared work is counted once.</p>
 <div id="timeline"></div><noscript>Enable JavaScript for filtering and feature details, or open the full-size chart above.</noscript>
 </details></section>
 <section><details class="secondary"><summary id="release-title">Release outlook</summary><div class="outlook">{{outlook}}</div></details></section>
-<section><details class="secondary"><summary>Rolling biweekly release windows</summary><div class="cycle-list">{{cycles}}</div></details></section>
+<section id="release-calendar"><details class="secondary" open><summary>Delivery calendar · every two weeks</summary><p class="register-caption">Fortnightly from 11 December. The second delivery is explicitly moved to 24 December; the next is 8 January. Each delivery includes its accepted, approved scope. Later cycle dates remain visible while scope is allocated.</p><div class="cycle-list">{{cycles}}</div></details></section>
 <section><details class="secondary"><summary>Decision and release milestones</summary><div class="milestones">{{milestones}}</div></details></section>
 <section><details class="secondary"><summary>Path to release</summary><div class="notes">{{path}}</div></details></section>
 <footer>SenditGo · Current roadmap {{portfolio}}</footer>
