@@ -1,1 +1,1047 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="4497" role="img" aria-labelledby="chart-title" font-family="Arial,sans-serif" fill="#17374b"><title id="chart-title">SenditGo delivery roadmap</title><rect width="100%" height="100%" fill="white"/><text x="12.0" y="26" font-size="19">HOLIEN milestones · SenditGo delivery roadmap</text><rect x="0" y="49" width="1340" height="23" fill="#e8f1f7"/><text x="12.0" y="65" font-size="14">Official Website</text><text x="412.0" y="65" font-size="10">Dec</text><text x="568.0" y="65" font-size="10">Jan</text><text x="724.0" y="65" font-size="10">Feb</text><text x="865.0" y="65" font-size="10">Mar</text><text x="1021.0" y="65" font-size="10">Apr</text><text x="1172.0" y="65" font-size="10">May</text><a href="index.html#SITE-DEV"><title>Website design and accessibility review</title><text x="12.0" y="91" font-size="12">Website design and accessibility review</text><rect x="415.0" y="82" width="5.0" height="10" rx="3" fill="#0072bb"/></a><a href="index.html#SITE-COPY"><title>Website claims, design and content approval</title><text x="12.0" y="111" font-size="12">Website claims, design and content approval</text><rect x="420.1" y="102" width="45.3" height="10" rx="3" fill="#0072bb"/></a><a href="index.html#SITE-PRIVACY"><title>Website privacy notice</title><text x="12.0" y="131" font-size="12">Website privacy notice</text><rect x="420.1" y="122" width="45.3" height="10" rx="3" fill="#0072bb"/></a><a href="index.html#SITE-ENQUIRY"><title>Website enquiry delivery</title><text x="12.0" y="151" font-size="12">Website enquiry delivery</text><text x="412.0" y="151" font-size="10">Unscheduled</text></a><a href="index.html#SITE-DISCOVERY"><title>Search indexing, performance and analytics</title><text x="12.0" y="171" font-size="12">Search indexing, performance and analytics</text><rect x="420.1" y="162" width="80.5" height="10" rx="3" fill="#0072bb"/></a><a href="index.html#SITE-LAUNCH"><title>Website launch approval and verification</title><text x="12.0" y="191" font-size="12">Website launch approval and verification</text><text x="412.0" y="191" font-size="10">Unscheduled</text></a><rect x="0" y="211" width="1340" height="23" fill="#e8f1f7"/><text x="12.0" y="227" font-size="14">Fleet Web visual migration</text><text x="412.0" y="227" font-size="10">Dec</text><text x="568.0" y="227" font-size="10">Jan</text><text x="724.0" y="227" font-size="10">Feb</text><text x="865.0" y="227" font-size="10">Mar</text><text x="1021.0" y="227" font-size="10">Apr</text><text x="1172.0" y="227" font-size="10">May</text><a href="index.html#WEB-SKIN-SWITCH"><title>Visual switch and behaviour baselines</title><text x="12.0" y="253" font-size="12">Visual switch and behaviour baselines</text><rect x="475.4" y="244" width="50.3" height="10" rx="3" fill="#3563b0"/></a><a href="index.html#WEB-SKIN-CORE"><title>Shell, tokens and shared controls</title><text x="12.0" y="273" font-size="12">Shell, tokens and shared controls</text><rect x="581.1" y="264" width="80.5" height="10" rx="3" fill="#3563b0"/></a><a href="index.html#WEB-SKIN-PAGES"><title>Existing page presentation</title><text x="12.0" y="293" font-size="12">Existing page presentation</text><rect x="661.6" y="284" width="75.5" height="10" rx="3" fill="#3563b0"/></a><a href="index.html#WEB-SKIN-PARITY"><title>Visual migration acceptance and rollback</title><text x="12.0" y="313" font-size="12">Visual migration acceptance and rollback</text><rect x="772.4" y="304" width="45.3" height="10" rx="3" fill="#3563b0"/></a><rect x="0" y="333" width="1340" height="23" fill="#e8f1f7"/><text x="12.0" y="349" font-size="14">Fleet Web V2</text><text x="412.0" y="349" font-size="10">Dec</text><text x="568.0" y="349" font-size="10">Jan</text><text x="724.0" y="349" font-size="10">Feb</text><text x="865.0" y="349" font-size="10">Mar</text><text x="1021.0" y="349" font-size="10">Apr</text><text x="1172.0" y="349" font-size="10">May</text><a href="index.html#ROADMAP-UPDATE"><title>Rolling roadmap delivery</title><text x="12.0" y="375" font-size="12">Rolling roadmap delivery</text><rect x="440.2" y="366" width="5.0" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#WEB-UT"><title>Fleet Web prototype usability testing</title><text x="12.0" y="395" font-size="12">Fleet Web prototype usability testing</text><rect x="475.4" y="386" width="5.0" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#DEC-DEFINITION"><title>Web and App prototype decision gate</title><text x="12.0" y="415" font-size="12">Web and App prototype decision gate</text><rect x="550.9" y="406" width="15.1" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#WEB-IA"><title>Fleet Web navigation and information architecture</title><text x="12.0" y="435" font-size="12">Fleet Web navigation and information architecture</text><text x="412.0" y="435" font-size="10">Unscheduled</text></a><a href="index.html#WEB-CONTINUOUS"><title>Continuous lists</title><text x="12.0" y="455" font-size="12">Continuous lists</text><text x="412.0" y="455" font-size="10">Unscheduled</text></a><a href="index.html#WEB-LIST-SORT"><title>Management list sorting and filtering</title><text x="12.0" y="475" font-size="12">Management list sorting and filtering</text><rect x="968.7" y="466" width="60.4" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#OM-CONTRACT"><title>Dispatch and order contract decisions</title><text x="12.0" y="495" font-size="12">Dispatch and order contract decisions</text><rect x="440.2" y="486" width="85.6" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#OM-WORKFLOW"><title>Order Management List and Map</title><text x="12.0" y="515" font-size="12">Order Management List and Map</text><rect x="827.7" y="506" width="130.9" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#DISPATCH-PAIR"><title>Express Dispatch and driver redistribution</title><text x="12.0" y="535" font-size="12">Express Dispatch and driver redistribution</text><text x="412.0" y="535" font-size="10">Unscheduled</text></a><a href="index.html#ROUTE-ROSTER"><title>Route Planning and Roster Management</title><text x="12.0" y="555" font-size="12">Route Planning and Roster Management</text><rect x="968.7" y="546" width="130.9" height="10" rx="3" fill="#1466ae"/></a><a href="index.html#RUNSHEETS"><title>Run Sheet views and consistent order actions</title><text x="12.0" y="575" font-size="12">Run Sheet views and consistent order actions</text><text x="412.0" y="575" font-size="10">Unscheduled</text></a><a href="index.html#ORDER-PROOF"><title>Order Details and direct proof of delivery</title><text x="12.0" y="595" font-size="12">Order Details and direct proof of delivery</text><text x="412.0" y="595" font-size="10">Unscheduled</text></a><a href="index.html#ROLE-TEMPLATES"><title>Predefined role templates and permissions</title><text x="12.0" y="615" font-size="12">Predefined role templates and permissions</text><text x="412.0" y="615" font-size="10">Unscheduled</text></a><a href="index.html#W02"><title>Fleet Management</title><text x="12.0" y="635" font-size="12">Fleet Management</text><text x="412.0" y="635" font-size="10">Unscheduled</text></a><a href="index.html#W05"><title>Assisted driver registration</title><text x="12.0" y="655" font-size="12">Assisted driver registration</text><text x="412.0" y="655" font-size="10">Unscheduled</text></a><a href="index.html#W18"><title>Guided practice for dispatchers</title><text x="12.0" y="675" font-size="12">Guided practice for dispatchers</text><text x="412.0" y="675" font-size="10">Unscheduled</text></a><a href="index.html#W14"><title>Return Orders and Cancel Orders</title><text x="12.0" y="695" font-size="12">Return Orders and Cancel Orders</text><text x="412.0" y="695" font-size="10">Unscheduled</text></a><rect x="0" y="715" width="1340" height="23" fill="#e8f1f7"/><text x="12.0" y="731" font-size="14">Driver App V2</text><text x="412.0" y="731" font-size="10">Dec</text><text x="568.0" y="731" font-size="10">Jan</text><text x="724.0" y="731" font-size="10">Feb</text><text x="865.0" y="731" font-size="10">Mar</text><text x="1021.0" y="731" font-size="10">Apr</text><text x="1172.0" y="731" font-size="10">May</text><a href="index.html#APP-IA"><title>Driver App information architecture session</title><text x="12.0" y="757" font-size="12">Driver App information architecture session</text><rect x="440.2" y="748" width="25.2" height="10" rx="3" fill="#24647f"/></a><a href="index.html#APP-UT"><title>Driver App prototype usability testing</title><text x="12.0" y="777" font-size="12">Driver App prototype usability testing</text><rect x="510.7" y="768" width="15.1" height="10" rx="3" fill="#24647f"/></a><a href="index.html#APP-CORE"><title>Core driver journey</title><text x="12.0" y="797" font-size="12">Core driver journey</text><rect x="581.1" y="788" width="236.5" height="10" rx="3" fill="#24647f"/></a><a href="index.html#APP-START"><title>Driver start reminders and GO activation</title><text x="12.0" y="817" font-size="12">Driver start reminders and GO activation</text><text x="412.0" y="817" font-size="10">Unscheduled</text></a><a href="index.html#APP-RECOVERY"><title>Continue at another eligible stop on the same run</title><text x="12.0" y="837" font-size="12">Continue at another eligible stop on the same run</text><text x="412.0" y="837" font-size="10">Unscheduled</text></a><a href="index.html#APP-HANDOVER"><title>Order redistribution and driver handover research</title><text x="12.0" y="857" font-size="12">Order redistribution and driver handover research</text><rect x="480.5" y="848" width="45.3" height="10" rx="3" fill="#24647f"/></a><a href="index.html#APP-NAV"><title>Navigation recovery, address changes and GPS visibility</title><text x="12.0" y="877" font-size="12">Navigation recovery, address changes and GPS visibility</text><text x="412.0" y="877" font-size="10">Unscheduled</text></a><a href="index.html#APP-PROOF"><title>Scanning and proof recovery</title><text x="12.0" y="897" font-size="12">Scanning and proof recovery</text><rect x="827.7" y="888" width="130.9" height="10" rx="3" fill="#24647f"/></a><a href="index.html#APP-HISTORY"><title>Delivery History and notifications</title><text x="12.0" y="917" font-size="12">Delivery History and notifications</text><text x="412.0" y="917" font-size="10">Unscheduled</text></a><a href="index.html#APP-TUTORIAL"><title>Driver tutorial and guided practice</title><text x="12.0" y="937" font-size="12">Driver tutorial and guided practice</text><rect x="968.7" y="928" width="60.4" height="10" rx="3" fill="#24647f"/></a><a href="index.html#APP-REWARDS"><title>Driver reward rules and redemption</title><text x="12.0" y="957" font-size="12">Driver reward rules and redemption</text><text x="412.0" y="957" font-size="10">Unscheduled</text></a><a href="index.html#M01"><title>Sign-in, OTP and recovery</title><text x="12.0" y="977" font-size="12">Sign-in, OTP and recovery</text><text x="412.0" y="977" font-size="10">Unscheduled</text></a><a href="index.html#M02"><title>Registration and document capture</title><text x="12.0" y="997" font-size="12">Registration and document capture</text><text x="412.0" y="997" font-size="10">Unscheduled</text></a><a href="index.html#M03"><title>Approval, audit and amendments</title><text x="12.0" y="1017" font-size="12">Approval, audit and amendments</text><text x="412.0" y="1017" font-size="10">Unscheduled</text></a><a href="index.html#M11"><title>Roster, calendar and shifts</title><text x="12.0" y="1037" font-size="12">Roster, calendar and shifts</text><text x="412.0" y="1037" font-size="10">Unscheduled</text></a><a href="index.html#M12"><title>Leave requests and cancellation</title><text x="12.0" y="1057" font-size="12">Leave requests and cancellation</text><text x="412.0" y="1057" font-size="10">Unscheduled</text></a><a href="index.html#M15"><title>Account, vehicle and compliance</title><text x="12.0" y="1077" font-size="12">Account, vehicle and compliance</text><text x="412.0" y="1077" font-size="10">Unscheduled</text></a><rect x="0" y="1097" width="1340" height="23" fill="#e8f1f7"/><text x="12.0" y="1113" font-size="14">V1 AU improvements and operational maintenance</text><text x="412.0" y="1113" font-size="10">Dec</text><text x="568.0" y="1113" font-size="10">Jan</text><text x="724.0" y="1113" font-size="10">Feb</text><text x="865.0" y="1113" font-size="10">Mar</text><text x="1021.0" y="1113" font-size="10">Apr</text><text x="1172.0" y="1113" font-size="10">May</text><a href="index.html#V1-NOV27"><title>Fleet Web November release</title><text x="12.0" y="1139" font-size="12">Fleet Web November release</text><text x="412.0" y="1139" font-size="10">Outside planning window</text></a><a href="index.html#V1-OM-RETEST"><title>Order assignment and lock retest</title><text x="12.0" y="1159" font-size="12">Order assignment and lock retest</text><rect x="415.0" y="1150" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#V1-REPORT-REVIEW"><title>Driver reporting compatibility review</title><text x="12.0" y="1179" font-size="12">Driver reporting compatibility review</text><rect x="415.0" y="1170" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-12"><title>ETA與延誤率</title><text x="12.0" y="1199" font-size="12">ETA與延誤率</text><rect x="415.0" y="1190" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-79"><title>Roster postcode coverage</title><text x="12.0" y="1219" font-size="12">Roster postcode coverage</text><text x="412.0" y="1219" font-size="10">Unscheduled</text></a><a href="index.html#AU-135"><title>Delivery location and exception reporting</title><text x="12.0" y="1239" font-size="12">Delivery location and exception reporting</text><rect x="415.0" y="1230" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-82"><title>Order Management UX調整</title><text x="12.0" y="1259" font-size="12">Order Management UX調整</text><rect x="415.0" y="1250" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-93"><title>網站可指派任務給未完成前一個Run Sheet的司機</title><text x="12.0" y="1279" font-size="12">網站可指派任務給未完成前一個Run Sheet的司機</text><text x="412.0" y="1279" font-size="10">Unscheduled</text></a><a href="index.html#AU-102"><title>UX- OM_ 多名司機指派訂單</title><text x="12.0" y="1299" font-size="12">UX- OM_ 多名司機指派訂單</text><rect x="415.0" y="1290" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-109"><title>App- 簽收畫面異常</title><text x="12.0" y="1319" font-size="12">App- 簽收畫面異常</text><text x="412.0" y="1319" font-size="10">Unscheduled</text></a><a href="index.html#AU-110"><title>跳站配送</title><text x="12.0" y="1339" font-size="12">跳站配送</text><text x="412.0" y="1339" font-size="10">Unscheduled</text></a><a href="index.html#AU-111"><title>小米手機的導航資訊loading</title><text x="12.0" y="1359" font-size="12">小米手機的導航資訊loading</text><rect x="415.0" y="1350" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-112"><title>班表編輯</title><text x="12.0" y="1379" font-size="12">班表編輯</text><rect x="415.0" y="1370" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-117"><title>Order Management - 批次指派</title><text x="12.0" y="1399" font-size="12">Order Management - 批次指派</text><rect x="415.0" y="1390" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-118"><title>Create Order</title><text x="12.0" y="1419" font-size="12">Create Order</text><rect x="415.0" y="1410" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-120"><title>Manual Arrange Order Switch</title><text x="12.0" y="1439" font-size="12">Manual Arrange Order Switch</text><text x="412.0" y="1439" font-size="10">Unscheduled</text></a><a href="index.html#AU-126"><title>App- Pending Data upload failed</title><text x="12.0" y="1459" font-size="12">App- Pending Data upload failed</text><rect x="415.0" y="1450" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-127"><title>Order Management Locked and unable to edit</title><text x="12.0" y="1479" font-size="12">Order Management Locked and unable to edit</text><rect x="415.0" y="1470" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-130"><title>Android scan details and order navigation</title><text x="12.0" y="1499" font-size="12">Android scan details and order navigation</text><rect x="415.0" y="1490" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-133"><title>User unable to login</title><text x="12.0" y="1519" font-size="12">User unable to login</text><rect x="415.0" y="1510" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-139"><title>演算法的訂單排序由遠至近，與先前定義相反</title><text x="12.0" y="1539" font-size="12">演算法的訂單排序由遠至近，與先前定義相反</text><text x="412.0" y="1539" font-size="10">Unscheduled</text></a><a href="index.html#AU-141"><title>Order Management assignment error</title><text x="12.0" y="1559" font-size="12">Order Management assignment error</text><rect x="415.0" y="1550" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-143"><title>Run sheet editing and assignment locks</title><text x="12.0" y="1579" font-size="12">Run sheet editing and assignment locks</text><rect x="415.0" y="1570" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-146"><title>Exception Report -2</title><text x="12.0" y="1599" font-size="12">Exception Report -2</text><text x="412.0" y="1599" font-size="10">Unscheduled</text></a><a href="index.html#AU-148"><title>使用者無法Log in網站</title><text x="12.0" y="1619" font-size="12">使用者無法Log in網站</text><rect x="415.0" y="1610" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-151"><title>Website - Edit Order Detail</title><text x="12.0" y="1639" font-size="12">Website - Edit Order Detail</text><text x="412.0" y="1639" font-size="10">Unscheduled</text></a><a href="index.html#AU-5"><title>TMS記錄收費站位置</title><text x="12.0" y="1659" font-size="12">TMS記錄收費站位置</text><text x="412.0" y="1659" font-size="10">Unscheduled</text></a><a href="index.html#AU-36"><title>網站 - 使用到一半被登出</title><text x="12.0" y="1679" font-size="12">網站 - 使用到一半被登出</text><rect x="425.1" y="1670" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-41"><title>RA訂單並未顯示客人地址</title><text x="12.0" y="1699" font-size="12">RA訂單並未顯示客人地址</text><rect x="425.1" y="1690" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-42"><title>手動輸入零件料號時無輔助資訊</title><text x="12.0" y="1719" font-size="12">手動輸入零件料號時無輔助資訊</text><text x="412.0" y="1719" font-size="10">Unscheduled</text></a><a href="index.html#AU-67"><title>App- 收費站的呈現介面</title><text x="12.0" y="1739" font-size="12">App- 收費站的呈現介面</text><text x="412.0" y="1739" font-size="10">Unscheduled</text></a><a href="index.html#AU-77"><title>Roster Map的新增配送範圍</title><text x="12.0" y="1759" font-size="12">Roster Map的新增配送範圍</text><text x="412.0" y="1759" font-size="10">Unscheduled</text></a><a href="index.html#AU-83"><title>Notification沒有做好分類</title><text x="12.0" y="1779" font-size="12">Notification沒有做好分類</text><rect x="425.1" y="1770" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-92"><title>[功能確認] Reschedule 指派日期的功能是否完成</title><text x="12.0" y="1799" font-size="12">[功能確認] Reschedule 指派日期的功能是否完成</text><text x="412.0" y="1799" font-size="10">Unscheduled</text></a><a href="index.html#AU-115"><title>已完成的班表並未同步到網站</title><text x="12.0" y="1819" font-size="12">已完成的班表並未同步到網站</text><rect x="425.1" y="1810" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-116"><title>Runsheet / Order邏輯不一致</title><text x="12.0" y="1839" font-size="12">Runsheet / Order邏輯不一致</text><text x="412.0" y="1839" font-size="10">Unscheduled</text></a><a href="index.html#AU-122"><title>Driver Shift 卡在AM1</title><text x="12.0" y="1859" font-size="12">Driver Shift 卡在AM1</text><text x="412.0" y="1859" font-size="10">Outside planning window</text></a><a href="index.html#AU-123"><title>App- UI掃描未正常觸發</title><text x="12.0" y="1879" font-size="12">App- UI掃描未正常觸發</text><rect x="425.1" y="1870" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-124"><title>Plan Time計算邏輯/ Shift Overrun</title><text x="12.0" y="1899" font-size="12">Plan Time計算邏輯/ Shift Overrun</text><rect x="425.1" y="1890" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-125"><title>Unallocated Order - 多訂單選取/指派</title><text x="12.0" y="1919" font-size="12">Unallocated Order - 多訂單選取/指派</text><rect x="425.1" y="1910" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-128"><title>網頁建立司機帳戶無法選擇集貨倉</title><text x="12.0" y="1939" font-size="12">網頁建立司機帳戶無法選擇集貨倉</text><rect x="425.1" y="1930" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-129"><title>Run Sheet頁面篩選司機異常</title><text x="12.0" y="1959" font-size="12">Run Sheet頁面篩選司機異常</text><text x="412.0" y="1959" font-size="10">Unscheduled</text></a><a href="index.html#AU-131"><title>測試需求：RA訂單似乎沒有正確掃描</title><text x="12.0" y="1979" font-size="12">測試需求：RA訂單似乎沒有正確掃描</text><rect x="425.1" y="1970" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-134"><title>Redaction of sensitive Driver information needed</title><text x="12.0" y="1999" font-size="12">Redaction of sensitive Driver information needed</text><text x="412.0" y="1999" font-size="10">Unscheduled</text></a><a href="index.html#AU-137"><title>Product scan outcome feedback</title><text x="12.0" y="2019" font-size="12">Product scan outcome feedback</text><text x="412.0" y="2019" font-size="10">Unscheduled</text></a><a href="index.html#AU-140"><title>GPS定位資訊尚未即時 (需確認log)</title><text x="12.0" y="2039" font-size="12">GPS定位資訊尚未即時 (需確認log)</text><rect x="425.1" y="2030" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-142"><title>RunSheet 訂單在order被全數移除後須自動刪除</title><text x="12.0" y="2059" font-size="12">RunSheet 訂單在order被全數移除後須自動刪除</text><rect x="425.1" y="2050" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-144"><title>Runsheet介面優化 (Issue includes sorting and filtering)</title><text x="12.0" y="2079" font-size="12">Runsheet介面優化 (Issue includes sorting and filtering)</text><text x="412.0" y="2079" font-size="10">Unscheduled</text></a><a href="index.html#AU-145"><title>司機GPS路線追蹤</title><text x="12.0" y="2099" font-size="12">司機GPS路線追蹤</text><rect x="425.1" y="2090" width="75.5" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-147"><title>User’s names should be in alphabetical order for better legibility</title><text x="12.0" y="2119" font-size="12">User’s names should be in alphabetical order for bette…</text><text x="412.0" y="2119" font-size="10">Unscheduled</text></a><a href="index.html#AU-149"><title>App - Contact Branch SOM/ Customer Service via App</title><text x="12.0" y="2139" font-size="12">App - Contact Branch SOM/ Customer Service via App</text><rect x="415.0" y="2130" width="40.3" height="10" rx="3" fill="#237768"/></a><a href="index.html#AU-150"><title>Ad hoc support driver</title><text x="12.0" y="2159" font-size="12">Ad hoc support driver</text><text x="412.0" y="2159" font-size="10">Unscheduled</text></a><a href="index.html#AU-152"><title>App- Scan the product barcode with Error outcome</title><text x="12.0" y="2179" font-size="12">App- Scan the product barcode with Error outcome</text><text x="412.0" y="2179" font-size="10">Unscheduled</text></a><a href="index.html#AU-158"><title>Order Timestamp seems off</title><text x="12.0" y="2199" font-size="12">Order Timestamp seems off</text><text x="412.0" y="2199" font-size="10">Unscheduled</text></a><a href="index.html#AU-1"><title>APP最後一站若是要還回RA訂單物料的狀況，會忘記進行POD</title><text x="12.0" y="2219" font-size="12">APP最後一站若是要還回RA訂單物料的狀況，會忘記進行POD</text><text x="412.0" y="2219" font-size="10">Unscheduled</text></a><a href="index.html#AU-2"><title>區經理調整訂單後庫房端資訊落差之現況說明</title><text x="12.0" y="2239" font-size="12">區經理調整訂單後庫房端資訊落差之現況說明</text><text x="412.0" y="2239" font-size="10">Unscheduled</text></a><a href="index.html#AU-3"><title>訂單的介面沒有呈現Run Sheet ID</title><text x="12.0" y="2259" font-size="12">訂單的介面沒有呈現Run Sheet ID</text><text x="412.0" y="2259" font-size="10">Unscheduled</text></a><a href="index.html#AU-4"><title>TMS是否可以用不同地圖導航</title><text x="12.0" y="2279" font-size="12">TMS是否可以用不同地圖導航</text><text x="412.0" y="2279" font-size="10">Unscheduled</text></a><a href="index.html#AU-6"><title>司機手機無法解鎖</title><text x="12.0" y="2299" font-size="12">司機手機無法解鎖</text><text x="412.0" y="2299" font-size="10">Unscheduled</text></a><a href="index.html#AU-7"><title>手動輸入的介面</title><text x="12.0" y="2319" font-size="12">手動輸入的介面</text><text x="412.0" y="2319" font-size="10">Unscheduled</text></a><a href="index.html#AU-8"><title>過年使用TMS反饋</title><text x="12.0" y="2339" font-size="12">過年使用TMS反饋</text><text x="412.0" y="2339" font-size="10">Unscheduled</text></a><a href="index.html#AU-9"><title>Navigation guidance</title><text x="12.0" y="2359" font-size="12">Navigation guidance</text><text x="412.0" y="2359" font-size="10">Unscheduled</text></a><a href="index.html#AU-11"><title>TMS網站功能異常</title><text x="12.0" y="2379" font-size="12">TMS網站功能異常</text><text x="412.0" y="2379" font-size="10">Unscheduled</text></a><a href="index.html#AU-13"><title>RA的匯入是否可以正向表列</title><text x="12.0" y="2399" font-size="12">RA的匯入是否可以正向表列</text><text x="412.0" y="2399" font-size="10">Unscheduled</text></a><a href="index.html#AU-14"><title>訂單與App呈現異常</title><text x="12.0" y="2419" font-size="12">訂單與App呈現異常</text><text x="412.0" y="2419" font-size="10">Unscheduled</text></a><a href="index.html#AU-15"><title>UI Improvement- Overtime reminder</title><text x="12.0" y="2439" font-size="12">UI Improvement- Overtime reminder</text><text x="412.0" y="2439" font-size="10">Unscheduled</text></a><a href="index.html#AU-16"><title>AI建議推薦訂單分配</title><text x="12.0" y="2459" font-size="12">AI建議推薦訂單分配</text><text x="412.0" y="2459" font-size="10">Unscheduled</text></a><a href="index.html#AU-17"><title>網站 - Delivery → Order Management → 功能許願</title><text x="12.0" y="2479" font-size="12">網站 - Delivery → Order Management → 功能許願</text><text x="412.0" y="2479" font-size="10">Unscheduled</text></a><a href="index.html#AU-18"><title>Pickup-only run sheet calculation</title><text x="12.0" y="2499" font-size="12">Pickup-only run sheet calculation</text><text x="412.0" y="2499" font-size="10">Unscheduled</text></a><a href="index.html#AU-19"><title>網站 - Roster星期排序未照順序</title><text x="12.0" y="2519" font-size="12">網站 - Roster星期排序未照順序</text><text x="412.0" y="2519" font-size="10">Unscheduled</text></a><a href="index.html#AU-20"><title>演算法 - AM2班表異常</title><text x="12.0" y="2539" font-size="12">演算法 - AM2班表異常</text><text x="412.0" y="2539" font-size="10">Unscheduled</text></a><a href="index.html#AU-21"><title>App- Rego/ Insurance Info missing</title><text x="12.0" y="2559" font-size="12">App- Rego/ Insurance Info missing</text><text x="412.0" y="2559" font-size="10">Unscheduled</text></a><a href="index.html#AU-22"><title>網站 - 已封鎖的司機依然在班表上視為可用人力</title><text x="12.0" y="2579" font-size="12">網站 - 已封鎖的司機依然在班表上視為可用人力</text><text x="412.0" y="2579" font-size="10">Unscheduled</text></a><a href="index.html#AU-23"><title>網站 - Assigned to idle driver failed</title><text x="12.0" y="2599" font-size="12">網站 - Assigned to idle driver failed</text><text x="412.0" y="2599" font-size="10">Unscheduled</text></a><a href="index.html#AU-24"><title>網站 + 演算法 - 班表的設定與Runsheet 不符合</title><text x="12.0" y="2619" font-size="12">網站 + 演算法 - 班表的設定與Runsheet 不符合</text><text x="412.0" y="2619" font-size="10">Unscheduled</text></a><a href="index.html#AU-25"><title>演算法 - AM班表時間延後測試</title><text x="12.0" y="2639" font-size="12">演算法 - AM班表時間延後測試</text><text x="412.0" y="2639" font-size="10">Unscheduled</text></a><a href="index.html#AU-26"><title>平行計算多車隊班表的可能性</title><text x="12.0" y="2659" font-size="12">平行計算多車隊班表的可能性</text><text x="412.0" y="2659" font-size="10">Unscheduled</text></a><a href="index.html#AU-27"><title>TMS Post Code 來源為Aus Post</title><text x="12.0" y="2679" font-size="12">TMS Post Code 來源為Aus Post</text><text x="412.0" y="2679" font-size="10">Unscheduled</text></a><a href="index.html#AU-29"><title>網站 - Carrier approve driver - UX</title><text x="12.0" y="2699" font-size="12">網站 - Carrier approve driver - UX</text><text x="412.0" y="2699" font-size="10">Unscheduled</text></a><a href="index.html#AU-30"><title>Delivery Runsheet Interface</title><text x="12.0" y="2719" font-size="12">Delivery Runsheet Interface</text><text x="412.0" y="2719" font-size="10">Unscheduled</text></a><a href="index.html#AU-31"><title>網站 - 註冊流程</title><text x="12.0" y="2739" font-size="12">網站 - 註冊流程</text><text x="412.0" y="2739" font-size="10">Unscheduled</text></a><a href="index.html#AU-32"><title>切換車隊時無完全切換</title><text x="12.0" y="2759" font-size="12">切換車隊時無完全切換</text><text x="412.0" y="2759" font-size="10">Unscheduled</text></a><a href="index.html#AU-33"><title>演算法排班 + Order Management 異常</title><text x="12.0" y="2779" font-size="12">演算法排班 + Order Management 異常</text><text x="412.0" y="2779" font-size="10">Unscheduled</text></a><a href="index.html#AU-34"><title>網站Plan time異常</title><text x="12.0" y="2799" font-size="12">網站Plan time異常</text><text x="412.0" y="2799" font-size="10">Unscheduled</text></a><a href="index.html#AU-35"><title>網站 - 車隊的Filter跑掉</title><text x="12.0" y="2819" font-size="12">網站 - 車隊的Filter跑掉</text><text x="412.0" y="2819" font-size="10">Unscheduled</text></a><a href="index.html#AU-37"><title>國定假日的日曆</title><text x="12.0" y="2839" font-size="12">國定假日的日曆</text><text x="412.0" y="2839" font-size="10">Unscheduled</text></a><a href="index.html#AU-38"><title>網站上的定位有異常</title><text x="12.0" y="2859" font-size="12">網站上的定位有異常</text><text x="412.0" y="2859" font-size="10">Unscheduled</text></a><a href="index.html#AU-39"><title>POD時間異常</title><text x="12.0" y="2879" font-size="12">POD時間異常</text><text x="412.0" y="2879" font-size="10">Unscheduled</text></a><a href="index.html#AU-40"><title>POD photo and signature upload</title><text x="12.0" y="2899" font-size="12">POD photo and signature upload</text><text x="412.0" y="2899" font-size="10">Unscheduled</text></a><a href="index.html#AU-43"><title>App- 跳站抵達</title><text x="12.0" y="2919" font-size="12">App- 跳站抵達</text><text x="412.0" y="2919" font-size="10">Unscheduled</text></a><a href="index.html#AU-44"><title>GPS Tracking still weird</title><text x="12.0" y="2939" font-size="12">GPS Tracking still weird</text><text x="412.0" y="2939" font-size="10">Unscheduled</text></a><a href="index.html#AU-45"><title>Action畫面停留久了會異常</title><text x="12.0" y="2959" font-size="12">Action畫面停留久了會異常</text><text x="412.0" y="2959" font-size="10">Unscheduled</text></a><a href="index.html#AU-46"><title>Save changes in Order Management</title><text x="12.0" y="2979" font-size="12">Save changes in Order Management</text><text x="412.0" y="2979" font-size="10">Unscheduled</text></a><a href="index.html#AU-47"><title>已排出的RunSheet沒有在Order Management上呈現</title><text x="12.0" y="2999" font-size="12">已排出的RunSheet沒有在Order Management上呈現</text><text x="412.0" y="2999" font-size="10">Unscheduled</text></a><a href="index.html#AU-48"><title>司機無法完成Runsheet</title><text x="12.0" y="3019" font-size="12">司機無法完成Runsheet</text><text x="412.0" y="3019" font-size="10">Unscheduled</text></a><a href="index.html#AU-49"><title>班表設定須返回集貨倉但並無排入路線</title><text x="12.0" y="3039" font-size="12">班表設定須返回集貨倉但並無排入路線</text><text x="412.0" y="3039" font-size="10">Unscheduled</text></a><a href="index.html#AU-50"><title>RA並沒有排入班表 (確認原因)</title><text x="12.0" y="3059" font-size="12">RA並沒有排入班表 (確認原因)</text><text x="412.0" y="3059" font-size="10">Unscheduled</text></a><a href="index.html#AU-51"><title>班次重複計算</title><text x="12.0" y="3079" font-size="12">班次重複計算</text><text x="412.0" y="3079" font-size="10">Unscheduled</text></a><a href="index.html#AU-52"><title>Delivery的排序邏輯</title><text x="12.0" y="3099" font-size="12">Delivery的排序邏輯</text><text x="412.0" y="3099" font-size="10">Unscheduled</text></a><a href="index.html#AU-53"><title>Order Disappear after reschedule</title><text x="12.0" y="3119" font-size="12">Order Disappear after reschedule</text><text x="412.0" y="3119" font-size="10">Unscheduled</text></a><a href="index.html#AU-54"><title>管理者的操作習慣</title><text x="12.0" y="3139" font-size="12">管理者的操作習慣</text><text x="412.0" y="3139" font-size="10">Unscheduled</text></a><a href="index.html#AU-55"><title>Order synchronisation with ERP</title><text x="12.0" y="3159" font-size="12">Order synchronisation with ERP</text><text x="412.0" y="3159" font-size="10">Unscheduled</text></a><a href="index.html#AU-56"><title>Deleted order notifications</title><text x="12.0" y="3179" font-size="12">Deleted order notifications</text><text x="412.0" y="3179" font-size="10">Unscheduled</text></a><a href="index.html#AU-57"><title>Idle Driver並未出現在Order Management</title><text x="12.0" y="3199" font-size="12">Idle Driver並未出現在Order Management</text><text x="412.0" y="3199" font-size="10">Unscheduled</text></a><a href="index.html#AU-58"><title>Open the Action map at the selected fleet</title><text x="12.0" y="3219" font-size="12">Open the Action map at the selected fleet</text><text x="412.0" y="3219" font-size="10">Unscheduled</text></a><a href="index.html#AU-59"><title>未開始的Runsheet狀態為Complete</title><text x="12.0" y="3239" font-size="12">未開始的Runsheet狀態為Complete</text><text x="412.0" y="3239" font-size="10">Unscheduled</text></a><a href="index.html#AU-61"><title>Shift scheduling rules</title><text x="12.0" y="3259" font-size="12">Shift scheduling rules</text><text x="412.0" y="3259" font-size="10">Unscheduled</text></a><a href="index.html#AU-62"><title>司機已完成但網站上runsheet還是In Transit</title><text x="12.0" y="3279" font-size="12">司機已完成但網站上runsheet還是In Transit</text><text x="412.0" y="3279" font-size="10">Unscheduled</text></a><a href="index.html#AU-63"><title>User account creation</title><text x="12.0" y="3299" font-size="12">User account creation</text><text x="412.0" y="3299" font-size="10">Outside planning window</text></a><a href="index.html#AU-64"><title>(不是Bug) Recalculate 後Outlook信件異常</title><text x="12.0" y="3319" font-size="12">(不是Bug) Recalculate 後Outlook信件異常</text><text x="412.0" y="3319" font-size="10">Unscheduled</text></a><a href="index.html#AU-65"><title>(UI Improve) Unallocated Order</title><text x="12.0" y="3339" font-size="12">(UI Improve) Unallocated Order</text><text x="412.0" y="3339" font-size="10">Unscheduled</text></a><a href="index.html#AU-68"><title>Fleet boundaries for user permissions</title><text x="12.0" y="3359" font-size="12">Fleet boundaries for user permissions</text><text x="412.0" y="3359" font-size="10">Unscheduled</text></a><a href="index.html#AU-69"><title>手動完成的runsheet沒有更新狀態</title><text x="12.0" y="3379" font-size="12">手動完成的runsheet沒有更新狀態</text><text x="412.0" y="3379" font-size="10">Unscheduled</text></a><a href="index.html#AU-70"><title>Map browser compatibility</title><text x="12.0" y="3399" font-size="12">Map browser compatibility</text><text x="412.0" y="3399" font-size="10">Unscheduled</text></a><a href="index.html#AU-71"><title>Adjust routes on the map</title><text x="12.0" y="3419" font-size="12">Adjust routes on the map</text><text x="412.0" y="3419" font-size="10">Unscheduled</text></a><a href="index.html#AU-72"><title>Driver run completion on Web and App</title><text x="12.0" y="3439" font-size="12">Driver run completion on Web and App</text><text x="412.0" y="3439" font-size="10">Unscheduled</text></a><a href="index.html#AU-73"><title>Driver navigation recovery</title><text x="12.0" y="3459" font-size="12">Driver navigation recovery</text><text x="412.0" y="3459" font-size="10">Unscheduled</text></a><a href="index.html#AU-74"><title>Driver vehicle information</title><text x="12.0" y="3479" font-size="12">Driver vehicle information</text><text x="412.0" y="3479" font-size="10">Outside planning window</text></a><a href="index.html#AU-75"><title>iOS navigation setup</title><text x="12.0" y="3499" font-size="12">iOS navigation setup</text><text x="412.0" y="3499" font-size="10">Unscheduled</text></a><a href="index.html#AU-76"><title>Validate product and invoice barcodes</title><text x="12.0" y="3519" font-size="12">Validate product and invoice barcodes</text><text x="412.0" y="3519" font-size="10">Unscheduled</text></a><a href="index.html#AU-78"><title>地址於地圖上呈現錯誤</title><text x="12.0" y="3539" font-size="12">地址於地圖上呈現錯誤</text><text x="412.0" y="3539" font-size="10">Outside planning window</text></a><a href="index.html#AU-80"><title>Order import synchronisation</title><text x="12.0" y="3559" font-size="12">Order import synchronisation</text><text x="412.0" y="3559" font-size="10">Outside planning window</text></a><a href="index.html#AU-81"><title>Orders visibility across fleets</title><text x="12.0" y="3579" font-size="12">Orders visibility across fleets</text><text x="412.0" y="3579" font-size="10">Unscheduled</text></a><a href="index.html#AU-84"><title>Change Shift之後App無即時更新</title><text x="12.0" y="3599" font-size="12">Change Shift之後App無即時更新</text><text x="412.0" y="3599" font-size="10">Unscheduled</text></a><a href="index.html#AU-86"><title>區經理手動完成司機Runsheet內的訂單-1</title><text x="12.0" y="3619" font-size="12">區經理手動完成司機Runsheet內的訂單-1</text><text x="412.0" y="3619" font-size="10">Outside planning window</text></a><a href="index.html#AU-87"><title>區經理手動完成司機Runsheet內的訂單-2</title><text x="12.0" y="3639" font-size="12">區經理手動完成司機Runsheet內的訂單-2</text><text x="412.0" y="3639" font-size="10">Unscheduled</text></a><a href="index.html#AU-88"><title>訂單狀態在不同帳號看到的資訊不同</title><text x="12.0" y="3659" font-size="12">訂單狀態在不同帳號看到的資訊不同</text><text x="412.0" y="3659" font-size="10">Unscheduled</text></a><a href="index.html#AU-89"><title>UX Dark Mode Route Color Optimization</title><text x="12.0" y="3679" font-size="12">UX Dark Mode Route Color Optimization</text><text x="412.0" y="3679" font-size="10">Unscheduled</text></a><a href="index.html#AU-90"><title>Action RS &amp; OM RS Should Match</title><text x="12.0" y="3699" font-size="12">Action RS &amp; OM RS Should Match</text><text x="412.0" y="3699" font-size="10">Unscheduled</text></a><a href="index.html#AU-91"><title>班表排班沒有依照Roster設定</title><text x="12.0" y="3719" font-size="12">班表排班沒有依照Roster設定</text><text x="412.0" y="3719" font-size="10">Unscheduled</text></a><a href="index.html#AU-94"><title>班表功能異常</title><text x="12.0" y="3739" font-size="12">班表功能異常</text><text x="412.0" y="3739" font-size="10">Unscheduled</text></a><a href="index.html#AU-95"><title>App閃退</title><text x="12.0" y="3759" font-size="12">App閃退</text><text x="412.0" y="3759" font-size="10">Unscheduled</text></a><a href="index.html#AU-96"><title>Delete RunSheet UI</title><text x="12.0" y="3779" font-size="12">Delete RunSheet UI</text><text x="412.0" y="3779" font-size="10">Unscheduled</text></a><a href="index.html#AU-97"><title>RunSheet 與App的狀態同步</title><text x="12.0" y="3799" font-size="12">RunSheet 與App的狀態同步</text><text x="412.0" y="3799" font-size="10">Unscheduled</text></a><a href="index.html#AU-98"><title>App的簽收畫面異常</title><text x="12.0" y="3819" font-size="12">App的簽收畫面異常</text><text x="412.0" y="3819" font-size="10">Unscheduled</text></a><a href="index.html#AU-99"><title>GPS地圖的real time 資訊異常</title><text x="12.0" y="3839" font-size="12">GPS地圖的real time 資訊異常</text><text x="412.0" y="3839" font-size="10">Unscheduled</text></a><a href="index.html#AU-100"><title>Unallocated Order with Idle Driver</title><text x="12.0" y="3859" font-size="12">Unallocated Order with Idle Driver</text><text x="412.0" y="3859" font-size="10">Unscheduled</text></a><a href="index.html#AU-101"><title>Order Management Issue</title><text x="12.0" y="3879" font-size="12">Order Management Issue</text><text x="412.0" y="3879" font-size="10">Unscheduled</text></a><a href="index.html#AU-103"><title>OM_ 無法寫入Idle司機的班次</title><text x="12.0" y="3899" font-size="12">OM_ 無法寫入Idle司機的班次</text><text x="412.0" y="3899" font-size="10">Unscheduled</text></a><a href="index.html#AU-104"><title>UI_ Delete or Cancel Runsheet</title><text x="12.0" y="3919" font-size="12">UI_ Delete or Cancel Runsheet</text><text x="412.0" y="3919" font-size="10">Unscheduled</text></a><a href="index.html#AU-105"><title>App的簽收畫面異常-2</title><text x="12.0" y="3939" font-size="12">App的簽收畫面異常-2</text><text x="412.0" y="3939" font-size="10">Unscheduled</text></a><a href="index.html#AU-106"><title>已被刪除的runsheet出現在Action</title><text x="12.0" y="3959" font-size="12">已被刪除的runsheet出現在Action</text><text x="412.0" y="3959" font-size="10">Unscheduled</text></a><a href="index.html#AU-107"><title>App- Edit Stop</title><text x="12.0" y="3979" font-size="12">App- Edit Stop</text><text x="412.0" y="3979" font-size="10">Unscheduled</text></a><a href="index.html#AU-113"><title>班表延遲派送給司機</title><text x="12.0" y="3999" font-size="12">班表延遲派送給司機</text><text x="412.0" y="3999" font-size="10">Unscheduled</text></a><a href="index.html#AU-121"><title>Order Management- Connection Issue</title><text x="12.0" y="4019" font-size="12">Order Management- Connection Issue</text><text x="412.0" y="4019" font-size="10">Unscheduled</text></a><a href="index.html#AU-132"><title>Order Management - 同時段不應有不同班表可以指派</title><text x="12.0" y="4039" font-size="12">Order Management - 同時段不應有不同班表可以指派</text><text x="412.0" y="4039" font-size="10">Unscheduled</text></a><a href="index.html#AU-138"><title>Address errors during order import</title><text x="12.0" y="4059" font-size="12">Address errors during order import</text><text x="412.0" y="4059" font-size="10">Unscheduled</text></a><a href="index.html#AU-153"><title>使用者可設定收費站的Include or Exclude</title><text x="12.0" y="4079" font-size="12">使用者可設定收費站的Include or Exclude</text><text x="412.0" y="4079" font-size="10">Unscheduled</text></a><a href="index.html#AU-154"><title>Reschedule orders and cancel a run sheet</title><text x="12.0" y="4099" font-size="12">Reschedule orders and cancel a run sheet</text><text x="412.0" y="4099" font-size="10">Outside planning window</text></a><a href="index.html#AU-156"><title>Driver sign-in after shift changes</title><text x="12.0" y="4119" font-size="12">Driver sign-in after shift changes</text><text x="412.0" y="4119" font-size="10">Unscheduled</text></a><a href="index.html#AU-157"><title>Ad hoc support driver - Edit the driver information (SOM)</title><text x="12.0" y="4139" font-size="12">Ad hoc support driver - Edit the driver information (S…</text><text x="412.0" y="4139" font-size="10">Unscheduled</text></a><a href="index.html#AU-159"><title>“Available Drivers” was mistakenly added to “deactivate driver”</title><text x="12.0" y="4159" font-size="12">“Available Drivers” was mistakenly added to “deactivat…</text><text x="412.0" y="4159" font-size="10">Unscheduled</text></a><a href="index.html#AU-160"><title>Orders that failed to import should be displayed on the “Order” page.</title><text x="12.0" y="4179" font-size="12">Orders that failed to import should be displayed on th…</text><text x="412.0" y="4179" font-size="10">Unscheduled</text></a><a href="index.html#F03"><title>Driver device and version reporting</title><text x="12.0" y="4199" font-size="12">Driver device and version reporting</text><text x="412.0" y="4199" font-size="10">Unscheduled</text></a><rect x="0" y="4219" width="1340" height="23" fill="#e8f1f7"/><text x="12.0" y="4235" font-size="14">QA, analytics and release readiness</text><text x="412.0" y="4235" font-size="10">Dec</text><text x="568.0" y="4235" font-size="10">Jan</text><text x="724.0" y="4235" font-size="10">Feb</text><text x="865.0" y="4235" font-size="10">Mar</text><text x="1021.0" y="4235" font-size="10">Apr</text><text x="1172.0" y="4235" font-size="10">May</text><a href="index.html#QA-GA4"><title>Web and App analytics validation</title><text x="12.0" y="4261" font-size="12">Web and App analytics validation</text><rect x="415.0" y="4252" width="40.3" height="10" rx="3" fill="#775089"/></a><a href="index.html#QA-REGRESSION"><title>Web regression and real-device App regression</title><text x="12.0" y="4281" font-size="12">Web regression and real-device App regression</text><rect x="415.0" y="4272" width="40.3" height="10" rx="3" fill="#775089"/></a><a href="index.html#DEC-READY"><title>Engineering readiness checkpoint</title><text x="12.0" y="4301" font-size="12">Engineering readiness checkpoint</text><rect x="425.1" y="4292" width="5.0" height="10" rx="3" fill="#775089"/></a><a href="index.html#DEC-FREEZE"><title>Independent QA and scope freeze</title><text x="12.0" y="4321" font-size="12">Independent QA and scope freeze</text><rect x="450.3" y="4312" width="5.0" height="10" rx="3" fill="#775089"/></a><a href="index.html#DEC-RC"><title>December release candidate</title><text x="12.0" y="4341" font-size="12">December release candidate</text><rect x="460.3" y="4332" width="5.0" height="10" rx="3" fill="#775089"/></a><a href="index.html#HOLIDAY-CYCLE"><title>Holiday release window</title><text x="12.0" y="4361" font-size="12">Holiday release window</text><rect x="530.8" y="4352" width="5.0" height="10" rx="3" fill="#775089"/></a><a href="index.html#JAN-CYCLE"><title>January release window</title><text x="12.0" y="4381" font-size="12">January release window</text><rect x="601.3" y="4372" width="5.0" height="10" rx="3" fill="#775089"/></a><a href="index.html#V2-INTEGRATION"><title>Web, API and driver integration</title><text x="12.0" y="4401" font-size="12">Web, API and driver integration</text><rect x="1109.6" y="4392" width="55.4" height="10" rx="3" fill="#775089"/></a><a href="index.html#V2-UAT"><title>Independent UAT and scope freeze</title><text x="12.0" y="4421" font-size="12">Independent UAT and scope freeze</text><rect x="1180.0" y="4412" width="60.4" height="10" rx="3" fill="#775089"/></a><a href="index.html#V2-RELEASE"><title>May V2 release target</title><text x="12.0" y="4441" font-size="12">May V2 release target</text><rect x="1250.5" y="4432" width="60.4" height="10" rx="3" fill="#775089"/></a><a href="index.html#MANUALS"><title>Bilingual Web and driver guidance</title><text x="12.0" y="4461" font-size="12">Bilingual Web and driver guidance</text><text x="412.0" y="4461" font-size="10">Unscheduled</text></a></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="3536" role="group" aria-label="HOLIEN portfolio milestones and SenditGo roadmap" font-family="ui-sans-serif, Inter, Helvetica, Arial, sans-serif" height="3231" viewBox="0 0 3536 3231"><title>HOLIEN portfolio milestones · frozen baseline and rolling SenditGo roadmap</title><rect width="100%" height="100%" fill="#FFFFFF" /><svg width="2837" height="1260" viewBox="0 0 2837 1260" font-family="ui-sans-serif, Inter, Helvetica, Arial, sans-serif" id="portfolio-baseline">
+<rect width="100%" height="100%" fill="#FFFFFF" />
+<text x="24" y="36" font-size="22" font-weight="700" fill="#111827">Holien milestones · v1.5</text>
+<text x="24" y="58" font-size="12" fill="#6B7280">Archived scheduleflow (OEM/SO-PO) · mocks · UI/API · ticket Status Reviewing/Testing · Magento UI/API bars have no ticket yet</text>
+<text x="2813" y="36" font-size="11" fill="#9CA3AF" text-anchor="end">SoT: Notion · week as unit · v1.5</text>
+<rect x="1774" y="128" width="33" height="1052" fill="#F3F4F6" />
+<text x="1790.5" y="176" font-size="9" fill="#9CA3AF" text-anchor="middle">行憲</text>
+<rect x="1851" y="128" width="33" height="1052" fill="#F3F4F6" />
+<text x="1867.5" y="176" font-size="9" fill="#9CA3AF" text-anchor="middle">元旦</text>
+<rect x="2225" y="128" width="77" height="1052" fill="#F3F4F6" />
+<text x="2263.5" y="176" font-size="9" fill="#9CA3AF" text-anchor="middle">春節</text>
+<rect x="2478" y="128" width="33" height="1052" fill="#F3F4F6" />
+<text x="2494.5" y="176" font-size="9" fill="#9CA3AF" text-anchor="middle">228</text>
+<rect x="168" y="128" width="2645" height="56" fill="#F8FAFC" />
+<line x1="168" y1="128" x2="168" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="176" y="150" font-size="12" font-weight="600" fill="#374151">Aug 2026</text>
+<line x1="509" y1="128" x2="509" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="517" y="150" font-size="12" font-weight="600" fill="#374151">Sep 2026</text>
+<line x1="839" y1="128" x2="839" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="847" y="150" font-size="12" font-weight="600" fill="#374151">Oct 2026</text>
+<line x1="1180" y1="128" x2="1180" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="1188" y="150" font-size="12" font-weight="600" fill="#374151">Nov 2026</text>
+<line x1="1510" y1="128" x2="1510" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="1518" y="150" font-size="12" font-weight="600" fill="#374151">Dec 2026</text>
+<line x1="1851" y1="128" x2="1851" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="1859" y="150" font-size="12" font-weight="600" fill="#374151">Jan 2027</text>
+<line x1="2192" y1="128" x2="2192" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="2200" y="150" font-size="12" font-weight="600" fill="#374151">Feb 2027</text>
+<line x1="2500" y1="128" x2="2500" y2="1180" stroke="#E5E7EB" stroke-width="1" />
+<text x="2508" y="150" font-size="12" font-weight="600" fill="#374151">Mar 2027</text>
+<line x1="531" y1="128" x2="531" y2="1180" stroke="#F97316" stroke-width="2" />
+<circle cx="531" cy="136" r="5" fill="#F97316" />
+<text x="539" y="140" font-size="10" font-weight="600" fill="#EA580C">Snapshot · 3 Sep 2026</text>
+<rect x="0" y="184" width="2837" height="44" fill="#F9FAFB" />
+<rect x="0" y="184" width="8" height="44" fill="#111827" />
+<text x="20" y="210.0" font-size="12" font-weight="700" fill="#111827">◆ Releases</text>
+<line x1="0" y1="228" x2="2837" y2="228" stroke="#E5E7EB" stroke-width="1" />
+<rect x="0" y="228" width="2837" height="290" fill="#DCECFF" />
+<rect x="0" y="228" width="8" height="290" fill="#007FFF" />
+<text x="20" y="377.0" font-size="12" font-weight="700" fill="#007FFF">Carrier</text>
+<line x1="0" y1="518" x2="2837" y2="518" stroke="#E5E7EB" stroke-width="1" />
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Roster public holidays · web&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/12–08/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/12&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/12–08/14&quot;], [&quot;UI&quot;, &quot;08/19–08/21&quot;], [&quot;API&quot;, &quot;08/19–08/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–08/25&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Roster public holidays · web · 08/12–08/25">
+<title>Roster public holidays · web
+08/12–08/25
+Planning · 08/12
+UX userflows + mocks · 08/12–08/14
+UI · 08/19–08/21
+API · 08/19–08/21
+Status Reviewing / Testing · 08/24–08/25</title><rect class="hit" x="287" y="238" width="158" height="32" rx="8" fill="transparent" />
+<rect class="work" x="289" y="240" width="154" height="28" rx="8" fill="#007FFF" />
+<text x="299" y="258" font-size="11" font-weight="600" fill="#FFFFFF">Roster public holida…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Plan unlock code&quot;, &quot;ver&quot;: &quot;09/01&quot;, &quot;span&quot;: &quot;08/26–09/02&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/26&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/26–08/28&quot;], [&quot;UI&quot;, &quot;08/27–08/28&quot;], [&quot;API&quot;, &quot;08/27–08/28&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/31–09/01&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Plan unlock code · 08/26–09/02">
+<title>Plan unlock code
+08/26–09/02
+Planning · 08/26
+UX userflows + mocks · 08/26–08/28
+UI · 08/27–08/28
+API · 08/27–08/28
+Status Reviewing / Testing · 08/31–09/01</title><rect class="hit" x="441" y="238" width="92" height="32" rx="8" fill="transparent" />
+<rect class="work" x="443" y="240" width="88" height="28" rx="8" fill="#007FFF" />
+<text x="453" y="258" font-size="11" font-weight="600" fill="#FFFFFF">Plan unlock…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Action Required fields&quot;, &quot;ver&quot;: &quot;09/15&quot;, &quot;span&quot;: &quot;09/07–09/16&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/07&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/07&quot;], [&quot;UI&quot;, &quot;09/07–09/09&quot;], [&quot;API&quot;, &quot;09/07–09/09&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/14–09/15&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Action Required fields · 09/07–09/16">
+<title>Action Required fields
+09/07–09/16
+Planning · 09/07
+UX userflows + mocks · 09/07
+UI · 09/07–09/09
+API · 09/07–09/09
+Status Reviewing / Testing · 09/14–09/15</title><rect class="hit" x="573" y="238" width="114" height="32" rx="8" fill="transparent" />
+<rect class="work" x="575" y="240" width="110" height="28" rx="8" fill="#007FFF" />
+<text x="585" y="258" font-size="11" font-weight="600" fill="#FFFFFF">Action Require…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Fleet logo upload · web&quot;, &quot;ver&quot;: &quot;10/06&quot;, &quot;span&quot;: &quot;09/21–10/07&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/21&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/21–09/23&quot;], [&quot;UI&quot;, &quot;09/28–09/30&quot;], [&quot;API&quot;, &quot;09/28–09/30&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/05–10/06&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Fleet logo upload · web · 09/21–10/07">
+<title>Fleet logo upload · web
+09/21–10/07
+Planning · 09/21
+UX userflows + mocks · 09/21–09/23
+UI · 09/28–09/30
+API · 09/28–09/30
+Status Reviewing / Testing · 10/05–10/06</title><rect class="hit" x="727" y="238" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="729" y="240" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="739" y="258" font-size="11" font-weight="600" fill="#FFFFFF">Fleet logo upload · web</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Macquarie polish&quot;, &quot;ver&quot;: &quot;10/27&quot;, &quot;span&quot;: &quot;10/12–10/28&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/12&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/12–10/14&quot;], [&quot;UI&quot;, &quot;10/19–10/21&quot;], [&quot;API&quot;, &quot;10/19–10/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/26–10/27&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Macquarie polish · 10/12–10/28">
+<title>Macquarie polish
+10/12–10/28
+Planning · 10/12
+UX userflows + mocks · 10/12–10/14
+UI · 10/19–10/21
+API · 10/19–10/21
+Status Reviewing / Testing · 10/26–10/27</title><rect class="hit" x="958" y="238" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="960" y="240" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="970" y="258" font-size="11" font-weight="600" fill="#FFFFFF">Macquarie polish</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Own or company vehicle&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/18–09/02&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/18&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/18–08/20&quot;], [&quot;UI&quot;, &quot;08/19–08/20&quot;], [&quot;API&quot;, &quot;08/19–08/20&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–09/01&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Own or company vehicle · 08/18–09/02">
+<title>Own or company vehicle
+08/18–09/02
+Planning · 08/18
+UX userflows + mocks · 08/18–08/20
+UI · 08/19–08/20
+API · 08/19–08/20
+Status Reviewing / Testing · 08/24–09/01</title><rect class="hit" x="353" y="272" width="180" height="32" rx="8" fill="transparent" />
+<rect class="work" x="355" y="274" width="176" height="28" rx="8" fill="#007FFF" />
+<text x="365" y="292" font-size="11" font-weight="600" fill="#FFFFFF">Own or company vehicle</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Algo / route optimization&quot;, &quot;ver&quot;: &quot;09/22&quot;, &quot;span&quot;: &quot;09/07–09/23&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/07&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/07–09/09&quot;], [&quot;UI&quot;, &quot;09/14–09/16&quot;], [&quot;API&quot;, &quot;09/14–09/16&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/21–09/22&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Algo / route optimization · 09/07–09/23">
+<title>Algo / route optimization
+09/07–09/23
+Planning · 09/07
+UX userflows + mocks · 09/07–09/09
+UI · 09/14–09/16
+API · 09/14–09/16
+Status Reviewing / Testing · 09/21–09/22</title><rect class="hit" x="573" y="272" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="575" y="274" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="585" y="292" font-size="11" font-weight="600" fill="#FFFFFF">Algo / route optimization</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Driver reporting · app&quot;, &quot;ver&quot;: &quot;10/20&quot;, &quot;span&quot;: &quot;10/05–10/21&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/05&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/05–10/07&quot;], [&quot;UI&quot;, &quot;10/12–10/14&quot;], [&quot;API&quot;, &quot;10/12–10/14&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/19–10/20&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Driver reporting · app · 10/05–10/21">
+<title>Driver reporting · app
+10/05–10/21
+Planning · 10/05
+UX userflows + mocks · 10/05–10/07
+UI · 10/12–10/14
+API · 10/12–10/14
+Status Reviewing / Testing · 10/19–10/20</title><rect class="hit" x="881" y="272" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="883" y="274" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="893" y="292" font-size="11" font-weight="600" fill="#FFFFFF">Driver reporting · app</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;OM Simulate groupId · web&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/19–08/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/19&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/19–08/21&quot;], [&quot;UI&quot;, &quot;08/20–08/21&quot;], [&quot;API&quot;, &quot;08/20–08/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–08/25&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="OM Simulate groupId · web · 08/19–08/25">
+<title>OM Simulate groupId · web
+08/19–08/25
+Planning · 08/19
+UX userflows + mocks · 08/19–08/21
+UI · 08/20–08/21
+API · 08/20–08/21
+Status Reviewing / Testing · 08/24–08/25</title><rect class="hit" x="364" y="306" width="81" height="32" rx="8" fill="transparent" />
+<rect class="work" x="366" y="308" width="77" height="28" rx="8" fill="#007FFF" />
+<text x="376" y="326" font-size="11" font-weight="600" fill="#FFFFFF">OM Simula…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Driver scan UX&quot;, &quot;ver&quot;: &quot;09/15&quot;, &quot;span&quot;: &quot;08/26–09/16&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/26&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/26–08/28&quot;], [&quot;UI&quot;, &quot;09/07–09/09&quot;], [&quot;API&quot;, &quot;09/07–09/09&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/14–09/15&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Driver scan UX · 08/26–09/16">
+<title>Driver scan UX
+08/26–09/16
+Planning · 08/26
+UX userflows + mocks · 08/26–08/28
+UI · 09/07–09/09
+API · 09/07–09/09
+Status Reviewing / Testing · 09/14–09/15</title><rect class="hit" x="441" y="306" width="246" height="32" rx="8" fill="transparent" />
+<rect class="work" x="443" y="308" width="242" height="28" rx="8" fill="#007FFF" />
+<text x="453" y="326" font-size="11" font-weight="600" fill="#FFFFFF">Driver scan UX</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Roster attribute&quot;, &quot;ver&quot;: &quot;10/06&quot;, &quot;span&quot;: &quot;09/21–10/07&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/21&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/21–09/23&quot;], [&quot;UI&quot;, &quot;09/28–09/30&quot;], [&quot;API&quot;, &quot;09/28–09/30&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/05–10/06&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Roster attribute · 09/21–10/07">
+<title>Roster attribute
+09/21–10/07
+Planning · 09/21
+UX userflows + mocks · 09/21–09/23
+UI · 09/28–09/30
+API · 09/28–09/30
+Status Reviewing / Testing · 10/05–10/06</title><rect class="hit" x="727" y="306" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="729" y="308" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="739" y="326" font-size="11" font-weight="600" fill="#FFFFFF">Roster attribute</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;S3 file-token cutover&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/19–08/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/19&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/19–08/21&quot;], [&quot;UI&quot;, &quot;08/20–08/21&quot;], [&quot;API&quot;, &quot;08/20–08/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–08/25&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="S3 file-token cutover · 08/19–08/25">
+<title>S3 file-token cutover
+08/19–08/25
+Planning · 08/19
+UX userflows + mocks · 08/19–08/21
+UI · 08/20–08/21
+API · 08/20–08/21
+Status Reviewing / Testing · 08/24–08/25</title><rect class="hit" x="364" y="340" width="81" height="32" rx="8" fill="transparent" />
+<rect class="work" x="366" y="342" width="77" height="28" rx="8" fill="#007FFF" />
+<text x="376" y="360" font-size="11" font-weight="600" fill="#FFFFFF">S3 file-t…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Vehicle register WEB&quot;, &quot;ver&quot;: &quot;09/08&quot;, &quot;span&quot;: &quot;08/31–09/09&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/31&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/31&quot;], [&quot;UI&quot;, &quot;08/31–09/02&quot;], [&quot;API&quot;, &quot;08/31–09/02&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/07–09/08&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Vehicle register WEB · 08/31–09/09">
+<title>Vehicle register WEB
+08/31–09/09
+Planning · 08/31
+UX userflows + mocks · 08/31
+UI · 08/31–09/02
+API · 08/31–09/02
+Status Reviewing / Testing · 09/07–09/08</title><rect class="hit" x="496" y="340" width="114" height="32" rx="8" fill="transparent" />
+<rect class="work" x="498" y="342" width="110" height="28" rx="8" fill="#007FFF" />
+<text x="508" y="360" font-size="11" font-weight="600" fill="#FFFFFF">Vehicle regist…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Delivery run sheet&quot;, &quot;ver&quot;: &quot;09/29&quot;, &quot;span&quot;: &quot;09/14–09/30&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/14&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/14–09/16&quot;], [&quot;UI&quot;, &quot;09/21–09/23&quot;], [&quot;API&quot;, &quot;09/21–09/23&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/28–09/29&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Delivery run sheet · 09/14–09/30">
+<title>Delivery run sheet
+09/14–09/30
+Planning · 09/14
+UX userflows + mocks · 09/14–09/16
+UI · 09/21–09/23
+API · 09/21–09/23
+Status Reviewing / Testing · 09/28–09/29</title><rect class="hit" x="650" y="340" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="652" y="342" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="662" y="360" font-size="11" font-weight="600" fill="#FFFFFF">Delivery run sheet</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;WEB Insight · Customer Review&quot;, &quot;ver&quot;: &quot;10/20&quot;, &quot;span&quot;: &quot;10/05–10/21&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/05&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/05–10/07&quot;], [&quot;UI&quot;, &quot;10/12–10/14&quot;], [&quot;API&quot;, &quot;10/12–10/14&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/19–10/20&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="WEB Insight · Customer Review · 10/05–10/21">
+<title>WEB Insight · Customer Review
+10/05–10/21
+Planning · 10/05
+UX userflows + mocks · 10/05–10/07
+UI · 10/12–10/14
+API · 10/12–10/14
+Status Reviewing / Testing · 10/19–10/20</title><rect class="hit" x="881" y="340" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="883" y="342" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="893" y="360" font-size="11" font-weight="600" fill="#FFFFFF">WEB Insight · Customer R…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Notification · web+app&quot;, &quot;ver&quot;: &quot;09/08&quot;, &quot;span&quot;: &quot;09/02–09/09&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/02&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/02–09/04&quot;], [&quot;UI&quot;, &quot;09/03–09/04&quot;], [&quot;API&quot;, &quot;09/03–09/04&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/07–09/08&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Notification · web+app · 09/02–09/09">
+<title>Notification · web+app
+09/02–09/09
+Planning · 09/02
+UX userflows + mocks · 09/02–09/04
+UI · 09/03–09/04
+API · 09/03–09/04
+Status Reviewing / Testing · 09/07–09/08</title><rect class="hit" x="518" y="374" width="92" height="32" rx="8" fill="transparent" />
+<rect class="work" x="520" y="376" width="88" height="28" rx="8" fill="#007FFF" />
+<text x="530" y="394" font-size="11" font-weight="600" fill="#FFFFFF">Notificatio…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Vehicle insurance dashboard&quot;, &quot;ver&quot;: &quot;09/29&quot;, &quot;span&quot;: &quot;09/14–09/30&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/14&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/14–09/16&quot;], [&quot;UI&quot;, &quot;09/21–09/23&quot;], [&quot;API&quot;, &quot;09/21–09/23&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/28–09/29&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Vehicle insurance dashboard · 09/14–09/30">
+<title>Vehicle insurance dashboard
+09/14–09/30
+Planning · 09/14
+UX userflows + mocks · 09/14–09/16
+UI · 09/21–09/23
+API · 09/21–09/23
+Status Reviewing / Testing · 09/28–09/29</title><rect class="hit" x="650" y="374" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="652" y="376" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="662" y="394" font-size="11" font-weight="600" fill="#FFFFFF">Vehicle insurance dashbo…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;GA4 Partial Complete&quot;, &quot;ver&quot;: &quot;09/22&quot;, &quot;span&quot;: &quot;09/07–09/23&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/07&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/07–09/09&quot;], [&quot;UI&quot;, &quot;09/14–09/16&quot;], [&quot;API&quot;, &quot;09/14–09/16&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/21–09/22&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="GA4 Partial Complete · 09/07–09/23">
+<title>GA4 Partial Complete
+09/07–09/23
+Planning · 09/07
+UX userflows + mocks · 09/07–09/09
+UI · 09/14–09/16
+API · 09/14–09/16
+Status Reviewing / Testing · 09/21–09/22</title><rect class="hit" x="573" y="408" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="575" y="410" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="585" y="428" font-size="11" font-weight="600" fill="#FFFFFF">GA4 Partial Complete</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;QR auto-print · paperless&quot;, &quot;ver&quot;: &quot;09/22&quot;, &quot;span&quot;: &quot;09/07–09/23&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/07&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/07–09/09&quot;], [&quot;UI&quot;, &quot;09/14–09/16&quot;], [&quot;API&quot;, &quot;09/14–09/16&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/21–09/22&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="QR auto-print · paperless · 09/07–09/23">
+<title>QR auto-print · paperless
+09/07–09/23
+Planning · 09/07
+UX userflows + mocks · 09/07–09/09
+UI · 09/14–09/16
+API · 09/14–09/16
+Status Reviewing / Testing · 09/21–09/22</title><rect class="hit" x="573" y="442" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="575" y="444" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="585" y="462" font-size="11" font-weight="600" fill="#FFFFFF">QR auto-print · paperless</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Report comment gate · app&quot;, &quot;ver&quot;: &quot;09/22&quot;, &quot;span&quot;: &quot;09/07–09/23&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/07&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/07–09/09&quot;], [&quot;UI&quot;, &quot;09/14–09/16&quot;], [&quot;API&quot;, &quot;09/14–09/16&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/21–09/22&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Report comment gate · app · 09/07–09/23">
+<title>Report comment gate · app
+09/07–09/23
+Planning · 09/07
+UX userflows + mocks · 09/07–09/09
+UI · 09/14–09/16
+API · 09/14–09/16
+Status Reviewing / Testing · 09/21–09/22</title><rect class="hit" x="573" y="476" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="575" y="478" width="187" height="28" rx="8" fill="#007FFF" />
+<text x="585" y="496" font-size="11" font-weight="600" fill="#FFFFFF">Report comment gate · app</text>
+</g>
+</a>
+<rect x="0" y="518" width="2837" height="86" fill="#E8F4FF" />
+<rect x="0" y="518" width="8" height="86" fill="#1A8CFF" />
+<text x="20" y="565.0" font-size="12" font-weight="700" fill="#1A8CFF">Consignee</text>
+<line x1="0" y1="604" x2="2837" y2="604" stroke="#E5E7EB" stroke-width="1" />
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Login · WEB&quot;, &quot;ver&quot;: &quot;09/15&quot;, &quot;span&quot;: &quot;08/26–09/16&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/26–08/28&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/27–09/01&quot;], [&quot;UI&quot;, &quot;09/09–09/11&quot;], [&quot;API&quot;, &quot;09/03–09/04&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/07–09/15&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Login · WEB · 08/26–09/16">
+<title>Login · WEB
+08/26–09/16
+Planning · 08/26–08/28
+UX userflows + mocks · 08/27–09/01
+UI · 09/09–09/11
+API · 09/03–09/04
+Status Reviewing / Testing · 09/07–09/15</title><rect class="hit" x="441" y="528" width="246" height="32" rx="8" fill="transparent" />
+<rect class="work" x="443" y="530" width="242" height="28" rx="8" fill="#1A8CFF" />
+<text x="453" y="548" font-size="11" font-weight="600" fill="#FFFFFF">Login · WEB</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Receiver MVP · WEB&quot;, &quot;ver&quot;: &quot;10/20&quot;, &quot;span&quot;: &quot;09/16–10/21&quot;, &quot;rows&quot;: [], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Receiver MVP · WEB · 09/16–10/21">
+<title>Receiver MVP · WEB
+09/16–10/21</title><rect class="hit" x="672" y="562" width="400" height="32" rx="8" fill="transparent" />
+<rect class="work" x="674" y="564" width="396" height="28" rx="8" fill="#1A8CFF" />
+<text x="684" y="582" font-size="11" font-weight="600" fill="#FFFFFF">Receiver MVP · WEB</text>
+</g>
+</a>
+<rect x="0" y="604" width="2837" height="154" fill="#D6E4FF" />
+<rect x="0" y="604" width="8" height="154" fill="#003DF2" />
+<text x="20" y="685.0" font-size="12" font-weight="700" fill="#003DF2">Official website</text>
+<line x1="0" y1="758" x2="2837" y2="758" stroke="#E5E7EB" stroke-width="1" />
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Portal login&quot;, &quot;ver&quot;: &quot;09/22&quot;, &quot;span&quot;: &quot;09/16–09/23&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/16&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/16–09/18&quot;], [&quot;UI&quot;, &quot;09/17–09/18&quot;], [&quot;API&quot;, &quot;09/17–09/18&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/21–09/22&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Portal login · 09/16–09/23">
+<title>Portal login
+09/16–09/23
+Planning · 09/16
+UX userflows + mocks · 09/16–09/18
+UI · 09/17–09/18
+API · 09/17–09/18
+Status Reviewing / Testing · 09/21–09/22</title><rect class="hit" x="672" y="614" width="92" height="32" rx="8" fill="transparent" />
+<rect class="work" x="674" y="616" width="88" height="28" rx="8" fill="#003DF2" />
+<text x="684" y="634" font-size="11" font-weight="600" fill="#FFFFFF">Portal login</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Orders list tabs&quot;, &quot;ver&quot;: &quot;10/13&quot;, &quot;span&quot;: &quot;09/28–10/14&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/28&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/28–09/30&quot;], [&quot;UI&quot;, &quot;10/05–10/07&quot;], [&quot;API&quot;, &quot;10/05–10/07&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/12–10/13&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Orders list tabs · 09/28–10/14">
+<title>Orders list tabs
+09/28–10/14
+Planning · 09/28
+UX userflows + mocks · 09/28–09/30
+UI · 10/05–10/07
+API · 10/05–10/07
+Status Reviewing / Testing · 10/12–10/13</title><rect class="hit" x="804" y="614" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="806" y="616" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="816" y="634" font-size="11" font-weight="600" fill="#FFFFFF">Orders list tabs</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Claim to my orders&quot;, &quot;ver&quot;: &quot;11/03&quot;, &quot;span&quot;: &quot;10/19–11/04&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/19&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/19–10/21&quot;], [&quot;UI&quot;, &quot;10/26–10/28&quot;], [&quot;API&quot;, &quot;10/26–10/28&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/02–11/03&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Claim to my orders · 10/19–11/04">
+<title>Claim to my orders
+10/19–11/04
+Planning · 10/19
+UX userflows + mocks · 10/19–10/21
+UI · 10/26–10/28
+API · 10/26–10/28
+Status Reviewing / Testing · 11/02–11/03</title><rect class="hit" x="1035" y="614" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1037" y="616" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="1047" y="634" font-size="11" font-weight="600" fill="#FFFFFF">Claim to my orders</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Role presets&quot;, &quot;ver&quot;: &quot;11/24&quot;, &quot;span&quot;: &quot;11/09–11/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;11/09&quot;], [&quot;UX userflows + mocks&quot;, &quot;11/09–11/11&quot;], [&quot;UI&quot;, &quot;11/16–11/18&quot;], [&quot;API&quot;, &quot;11/16–11/18&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/23–11/24&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Role presets · 11/09–11/25">
+<title>Role presets
+11/09–11/25
+Planning · 11/09
+UX userflows + mocks · 11/09–11/11
+UI · 11/16–11/18
+API · 11/16–11/18
+Status Reviewing / Testing · 11/23–11/24</title><rect class="hit" x="1266" y="614" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1268" y="616" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="1278" y="634" font-size="11" font-weight="600" fill="#FFFFFF">Role presets</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Official /track · lookup T1 not-found&quot;, &quot;ver&quot;: &quot;10/20&quot;, &quot;span&quot;: &quot;09/16–10/21&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/16&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/16–09/23&quot;], [&quot;UI&quot;, &quot;09/28–10/14&quot;], [&quot;API&quot;, &quot;09/28–10/14&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/19–10/20&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Official /track · lookup T1 not-found · 09/16–10/21">
+<title>Official /track · lookup T1 not-found
+09/16–10/21
+Planning · 09/16
+UX userflows + mocks · 09/16–09/23
+UI · 09/28–10/14
+API · 09/28–10/14
+Status Reviewing / Testing · 10/19–10/20</title><rect class="hit" x="672" y="648" width="400" height="32" rx="8" fill="transparent" />
+<rect class="work" x="674" y="650" width="396" height="28" rx="8" fill="#003DF2" />
+<text x="684" y="668" font-size="11" font-weight="600" fill="#FFFFFF">Official /track · lookup T1 not-found</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Order detail shared view&quot;, &quot;ver&quot;: &quot;11/10&quot;, &quot;span&quot;: &quot;10/26–11/11&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/26&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/26–10/28&quot;], [&quot;UI&quot;, &quot;11/02–11/04&quot;], [&quot;API&quot;, &quot;11/02–11/04&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/09–11/10&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Order detail shared view · 10/26–11/11">
+<title>Order detail shared view
+10/26–11/11
+Planning · 10/26
+UX userflows + mocks · 10/26–10/28
+UI · 11/02–11/04
+API · 11/02–11/04
+Status Reviewing / Testing · 11/09–11/10</title><rect class="hit" x="1112" y="648" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1114" y="650" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="1124" y="668" font-size="11" font-weight="600" fill="#FFFFFF">Order detail shared view</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Custom role builder&quot;, &quot;ver&quot;: &quot;12/01&quot;, &quot;span&quot;: &quot;11/16–12/02&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;11/16&quot;], [&quot;UX userflows + mocks&quot;, &quot;11/16–11/18&quot;], [&quot;UI&quot;, &quot;11/23–11/25&quot;], [&quot;API&quot;, &quot;11/23–11/25&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/30–12/01&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Custom role builder · 11/16–12/02">
+<title>Custom role builder
+11/16–12/02
+Planning · 11/16
+UX userflows + mocks · 11/16–11/18
+UI · 11/23–11/25
+API · 11/23–11/25
+Status Reviewing / Testing · 11/30–12/01</title><rect class="hit" x="1343" y="648" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1345" y="650" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="1355" y="668" font-size="11" font-weight="600" fill="#FFFFFF">Custom role builder</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Create order&quot;, &quot;ver&quot;: &quot;10/27&quot;, &quot;span&quot;: &quot;10/12–10/28&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/12&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/12–10/14&quot;], [&quot;UI&quot;, &quot;10/19–10/21&quot;], [&quot;API&quot;, &quot;10/19–10/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/26–10/27&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Create order · 10/12–10/28">
+<title>Create order
+10/12–10/28
+Planning · 10/12
+UX userflows + mocks · 10/12–10/14
+UI · 10/19–10/21
+API · 10/19–10/21
+Status Reviewing / Testing · 10/26–10/27</title><rect class="hit" x="958" y="682" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="960" y="684" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="970" y="702" font-size="11" font-weight="600" fill="#FFFFFF">Create order</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Billing&quot;, &quot;ver&quot;: &quot;11/17&quot;, &quot;span&quot;: &quot;11/02–11/18&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;11/02&quot;], [&quot;UX userflows + mocks&quot;, &quot;11/02–11/04&quot;], [&quot;UI&quot;, &quot;11/09–11/11&quot;], [&quot;API&quot;, &quot;11/09–11/11&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/16–11/17&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Billing · 11/02–11/18">
+<title>Billing
+11/02–11/18
+Planning · 11/02
+UX userflows + mocks · 11/02–11/04
+UI · 11/09–11/11
+API · 11/09–11/11
+Status Reviewing / Testing · 11/16–11/17</title><rect class="hit" x="1189" y="682" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1191" y="684" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="1201" y="702" font-size="11" font-weight="600" fill="#FFFFFF">Billing</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Import orders CSV&quot;, &quot;ver&quot;: &quot;11/03&quot;, &quot;span&quot;: &quot;10/19–11/04&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/19&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/19–10/21&quot;], [&quot;UI&quot;, &quot;10/26–10/28&quot;], [&quot;API&quot;, &quot;10/26–10/28&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/02–11/03&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Import orders CSV · 10/19–11/04">
+<title>Import orders CSV
+10/19–11/04
+Planning · 10/19
+UX userflows + mocks · 10/19–10/21
+UI · 10/26–10/28
+API · 10/26–10/28
+Status Reviewing / Testing · 11/02–11/03</title><rect class="hit" x="1035" y="716" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1037" y="718" width="187" height="28" rx="8" fill="#003DF2" />
+<text x="1047" y="736" font-size="11" font-weight="600" fill="#FFFFFF">Import orders CSV</text>
+</g>
+</a>
+<rect x="0" y="758" width="2837" height="154" fill="#F3EEFA" />
+<rect x="0" y="758" width="8" height="154" fill="#6A4FA3" />
+<text x="20" y="839.0" font-size="12" font-weight="700" fill="#6A4FA3">SenditSell</text>
+<line x1="0" y1="912" x2="2837" y2="912" stroke="#E5E7EB" stroke-width="1" />
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Sales + purchase&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/18–08/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/18&quot;], [&quot;Review userflows&quot;, &quot;08/18–08/20&quot;], [&quot;UI&quot;, &quot;08/19–08/20&quot;], [&quot;API&quot;, &quot;08/19–08/20&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–08/25&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Sales + purchase · 08/18–08/25">
+<title>Sales + purchase
+08/18–08/25
+Planning · 08/18
+Review userflows · 08/18–08/20
+UI · 08/19–08/20
+API · 08/19–08/20
+Status Reviewing / Testing · 08/24–08/25</title><rect class="hit" x="353" y="768" width="92" height="32" rx="8" fill="transparent" />
+<rect class="work" x="355" y="770" width="88" height="28" rx="8" fill="#6A4FA3" />
+<text x="365" y="788" font-size="11" font-weight="600" fill="#FFFFFF">Sales + pur…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Master data move · 主檔遷移&quot;, &quot;ver&quot;: &quot;09/08&quot;, &quot;span&quot;: &quot;08/27–09/09&quot;, &quot;rows&quot;: [[&quot;API&quot;, &quot;08/27–09/09&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Master data move · 主檔遷移 · 08/27–09/09">
+<title>Master data move · 主檔遷移
+08/27–09/09
+API · 08/27–09/09</title><rect class="hit" x="452" y="768" width="158" height="32" rx="8" fill="transparent" />
+<rect class="work" x="454" y="770" width="154" height="28" rx="8" fill="#6A4FA3" />
+<text x="464" y="788" font-size="11" font-weight="600" fill="#FFFFFF">Master data move · 主…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Product master fields&quot;, &quot;ver&quot;: &quot;09/29&quot;, &quot;span&quot;: &quot;09/14–09/30&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;09/14–09/16&quot;], [&quot;Review fields plan&quot;, &quot;09/14–09/16&quot;], [&quot;UX mocks&quot;, &quot;09/14–09/16&quot;], [&quot;UI&quot;, &quot;09/21–09/23&quot;], [&quot;API&quot;, &quot;09/09–09/16&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/28–09/30&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Product master fields · 09/14–09/30">
+<title>Product master fields
+09/14–09/30
+Review userflows · 09/14–09/16
+Review fields plan · 09/14–09/16
+UX mocks · 09/14–09/16
+UI · 09/21–09/23
+API · 09/09–09/16
+Status Reviewing / Testing · 09/28–09/30</title><rect class="hit" x="650" y="768" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="652" y="770" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="662" y="788" font-size="11" font-weight="600" fill="#FFFFFF">Product master fields</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Pricing &amp; costing&quot;, &quot;ver&quot;: &quot;11/03&quot;, &quot;span&quot;: &quot;10/07–11/04&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;10/05–10/07&quot;], [&quot;Review fields plan&quot;, &quot;10/05–10/07&quot;], [&quot;UX mocks&quot;, &quot;10/05–10/07&quot;], [&quot;UI&quot;, &quot;11/02–11/04&quot;], [&quot;API&quot;, &quot;10/19–10/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/02–11/04&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Pricing &amp; costing · 10/07–11/04">
+<title>Pricing &amp; costing
+10/07–11/04
+Review userflows · 10/05–10/07
+Review fields plan · 10/05–10/07
+UX mocks · 10/05–10/07
+UI · 11/02–11/04
+API · 10/19–10/21
+Status Reviewing / Testing · 11/02–11/04</title><rect class="hit" x="903" y="768" width="323" height="32" rx="8" fill="transparent" />
+<rect class="work" x="905" y="770" width="319" height="28" rx="8" fill="#6A4FA3" />
+<text x="915" y="788" font-size="11" font-weight="600" fill="#FFFFFF">Pricing &amp; costing</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Shipping notice + execution&quot;, &quot;ver&quot;: &quot;12/01&quot;, &quot;span&quot;: &quot;11/16–12/02&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;11/16–11/18&quot;], [&quot;Review fields plan&quot;, &quot;11/16–11/18&quot;], [&quot;UX mocks&quot;, &quot;11/16–11/18&quot;], [&quot;UI&quot;, &quot;11/23–11/25&quot;], [&quot;API&quot;, &quot;11/23–11/25&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/30–12/02&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Shipping notice + execution · 11/16–12/02">
+<title>Shipping notice + execution
+11/16–12/02
+Review userflows · 11/16–11/18
+Review fields plan · 11/16–11/18
+UX mocks · 11/16–11/18
+UI · 11/23–11/25
+API · 11/23–11/25
+Status Reviewing / Testing · 11/30–12/02</title><rect class="hit" x="1343" y="768" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1345" y="770" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="1355" y="788" font-size="11" font-weight="600" fill="#FFFFFF">Shipping notice + execut…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Order status + exceptions&quot;, &quot;ver&quot;: &quot;12/22&quot;, &quot;span&quot;: &quot;12/07–12/23&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;12/07–12/09&quot;], [&quot;Review fields plan&quot;, &quot;12/07–12/09&quot;], [&quot;UX mocks&quot;, &quot;12/07–12/09&quot;], [&quot;UI&quot;, &quot;12/14–12/16&quot;], [&quot;API&quot;, &quot;12/14–12/16&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;12/21–12/23&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Order status + exceptions · 12/07–12/23">
+<title>Order status + exceptions
+12/07–12/23
+Review userflows · 12/07–12/09
+Review fields plan · 12/07–12/09
+UX mocks · 12/07–12/09
+UI · 12/14–12/16
+API · 12/14–12/16
+Status Reviewing / Testing · 12/21–12/23</title><rect class="hit" x="1574" y="768" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1576" y="770" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="1586" y="788" font-size="11" font-weight="600" fill="#FFFFFF">Order status + exceptions</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;SO to PO review&quot;, &quot;ver&quot;: &quot;09/01&quot;, &quot;span&quot;: &quot;08/31–09/02&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;08/31–09/02&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="SO to PO review · 08/31–09/02">
+<title>SO to PO review
+08/31–09/02
+Review userflows · 08/31–09/02</title><rect class="hit" x="496" y="802" width="40" height="32" rx="8" fill="transparent" />
+<rect class="work" x="498" y="804" width="36" height="28" rx="8" fill="#6A4FA3" />
+<text x="508" y="822" font-size="11" font-weight="600" fill="#FFFFFF">SO to…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Kit and combo&quot;, &quot;ver&quot;: &quot;10/06&quot;, &quot;span&quot;: &quot;09/21–10/07&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;09/21–09/23&quot;], [&quot;Review fields plan&quot;, &quot;09/21–09/23&quot;], [&quot;UX mocks&quot;, &quot;09/21–09/23&quot;], [&quot;UI&quot;, &quot;09/28–09/30&quot;], [&quot;API&quot;, &quot;09/28–09/30&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/05–10/07&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Kit and combo · 09/21–10/07">
+<title>Kit and combo
+09/21–10/07
+Review userflows · 09/21–09/23
+Review fields plan · 09/21–09/23
+UX mocks · 09/21–09/23
+UI · 09/28–09/30
+API · 09/28–09/30
+Status Reviewing / Testing · 10/05–10/07</title><rect class="hit" x="727" y="802" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="729" y="804" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="739" y="822" font-size="11" font-weight="600" fill="#FFFFFF">Kit and combo</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Sales orders + claims&quot;, &quot;ver&quot;: &quot;11/10&quot;, &quot;span&quot;: &quot;10/12–11/11&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;10/12–10/14&quot;], [&quot;Review fields plan&quot;, &quot;10/12–10/14&quot;], [&quot;UX mocks&quot;, &quot;10/12–10/14&quot;], [&quot;UI&quot;, &quot;10/26–10/28&quot;], [&quot;API&quot;, &quot;10/26–10/28&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/09–11/11&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Sales orders + claims · 10/12–11/11">
+<title>Sales orders + claims
+10/12–11/11
+Review userflows · 10/12–10/14
+Review fields plan · 10/12–10/14
+UX mocks · 10/12–10/14
+UI · 10/26–10/28
+API · 10/26–10/28
+Status Reviewing / Testing · 11/09–11/11</title><rect class="hit" x="958" y="802" width="345" height="32" rx="8" fill="transparent" />
+<rect class="work" x="960" y="804" width="341" height="28" rx="8" fill="#6A4FA3" />
+<text x="970" y="822" font-size="11" font-weight="600" fill="#FFFFFF">Sales orders + claims</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;System FX + permissions&quot;, &quot;ver&quot;: &quot;12/08&quot;, &quot;span&quot;: &quot;11/23–12/09&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;11/23–11/25&quot;], [&quot;Review fields plan&quot;, &quot;11/23–11/25&quot;], [&quot;UX mocks&quot;, &quot;11/23–11/25&quot;], [&quot;UI&quot;, &quot;11/30–12/02&quot;], [&quot;API&quot;, &quot;11/30–12/02&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;12/07–12/09&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="System FX + permissions · 11/23–12/09">
+<title>System FX + permissions
+11/23–12/09
+Review userflows · 11/23–11/25
+Review fields plan · 11/23–11/25
+UX mocks · 11/23–11/25
+UI · 11/30–12/02
+API · 11/30–12/02
+Status Reviewing / Testing · 12/07–12/09</title><rect class="hit" x="1420" y="802" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1422" y="804" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="1432" y="822" font-size="11" font-weight="600" fill="#FFFFFF">System FX + permissions</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Ops reports&quot;, &quot;ver&quot;: &quot;12/29&quot;, &quot;span&quot;: &quot;12/14–12/30&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;12/14–12/16&quot;], [&quot;Review fields plan&quot;, &quot;12/14–12/16&quot;], [&quot;UX mocks&quot;, &quot;12/14–12/16&quot;], [&quot;UI&quot;, &quot;12/21–12/23&quot;], [&quot;API&quot;, &quot;12/21–12/23&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;12/28–12/30&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Ops reports · 12/14–12/30">
+<title>Ops reports
+12/14–12/30
+Review userflows · 12/14–12/16
+Review fields plan · 12/14–12/16
+UX mocks · 12/14–12/16
+UI · 12/21–12/23
+API · 12/21–12/23
+Status Reviewing / Testing · 12/28–12/30</title><rect class="hit" x="1651" y="802" width="125" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1653" y="804" width="121" height="28" rx="8" fill="#6A4FA3" />
+<text x="1663" y="822" font-size="11" font-weight="600" fill="#FFFFFF">Ops reports</text>
+<rect class="hit" x="1805" y="802" width="40" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1807" y="804" width="36" height="28" rx="8" fill="#6A4FA3" />
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Pricing engine UX&quot;, &quot;ver&quot;: &quot;09/08&quot;, &quot;span&quot;: &quot;09/02–09/09&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;09/07–09/09&quot;], [&quot;UX mocks&quot;, &quot;09/07–09/09&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Pricing engine UX · 09/02–09/09">
+<title>Pricing engine UX
+09/02–09/09
+Review userflows · 09/07–09/09
+UX mocks · 09/07–09/09</title><rect class="hit" x="518" y="836" width="92" height="32" rx="8" fill="transparent" />
+<rect class="work" x="520" y="838" width="88" height="28" rx="8" fill="#6A4FA3" />
+<text x="530" y="856" font-size="11" font-weight="600" fill="#FFFFFF">Pricing eng…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Product category&quot;, &quot;ver&quot;: &quot;10/13&quot;, &quot;span&quot;: &quot;09/28–10/14&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;09/28–09/30&quot;], [&quot;Review fields plan&quot;, &quot;09/28–09/30&quot;], [&quot;UX mocks&quot;, &quot;09/28–09/30&quot;], [&quot;UI&quot;, &quot;10/05–10/07&quot;], [&quot;API&quot;, &quot;10/05–10/07&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/12–10/14&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Product category · 09/28–10/14">
+<title>Product category
+09/28–10/14
+Review userflows · 09/28–09/30
+Review fields plan · 09/28–09/30
+UX mocks · 09/28–09/30
+UI · 10/05–10/07
+API · 10/05–10/07
+Status Reviewing / Testing · 10/12–10/14</title><rect class="hit" x="804" y="836" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="806" y="838" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="816" y="856" font-size="11" font-weight="600" fill="#FFFFFF">Product category</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Purchase orders&quot;, &quot;ver&quot;: &quot;11/17&quot;, &quot;span&quot;: &quot;10/19–11/18&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;10/19–10/21&quot;], [&quot;Review fields plan&quot;, &quot;10/19–10/21&quot;], [&quot;UX mocks&quot;, &quot;10/19–10/21&quot;], [&quot;UI&quot;, &quot;11/09–11/11&quot;], [&quot;API&quot;, &quot;11/09–11/11&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/16–11/18&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Purchase orders · 10/19–11/18">
+<title>Purchase orders
+10/19–11/18
+Review userflows · 10/19–10/21
+Review fields plan · 10/19–10/21
+UX mocks · 10/19–10/21
+UI · 11/09–11/11
+API · 11/09–11/11
+Status Reviewing / Testing · 11/16–11/18</title><rect class="hit" x="1035" y="836" width="345" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1037" y="838" width="341" height="28" rx="8" fill="#6A4FA3" />
+<text x="1047" y="856" font-size="11" font-weight="600" fill="#FFFFFF">Purchase orders</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Accounting AR AP GL&quot;, &quot;ver&quot;: &quot;12/15&quot;, &quot;span&quot;: &quot;11/30–12/16&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;11/30–12/02&quot;], [&quot;Review fields plan&quot;, &quot;11/30–12/02&quot;], [&quot;UX mocks&quot;, &quot;11/30–12/02&quot;], [&quot;UI&quot;, &quot;12/07–12/09&quot;], [&quot;API&quot;, &quot;12/07–12/09&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;12/14–12/16&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Accounting AR AP GL · 11/30–12/16">
+<title>Accounting AR AP GL
+11/30–12/16
+Review userflows · 11/30–12/02
+Review fields plan · 11/30–12/02
+UX mocks · 11/30–12/02
+UI · 12/07–12/09
+API · 12/07–12/09
+Status Reviewing / Testing · 12/14–12/16</title><rect class="hit" x="1497" y="836" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1499" y="838" width="187" height="28" rx="8" fill="#6A4FA3" />
+<text x="1509" y="856" font-size="11" font-weight="600" fill="#FFFFFF">Accounting AR AP GL</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Order Control Center · 訂單控管中心&quot;, &quot;ver&quot;: &quot;11/24&quot;, &quot;span&quot;: &quot;11/02–11/25&quot;, &quot;rows&quot;: [[&quot;Review userflows&quot;, &quot;11/02–11/04&quot;], [&quot;Review fields plan&quot;, &quot;11/02–11/04&quot;], [&quot;UX mocks&quot;, &quot;11/02–11/04&quot;], [&quot;UI&quot;, &quot;11/16–11/18&quot;], [&quot;API&quot;, &quot;11/16–11/18&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/23–11/25&quot;]], &quot;sell&quot;: true}" tabindex="0" role="img" aria-label="Order Control Center · 訂單控管中心 · 11/02–11/25">
+<title>Order Control Center · 訂單控管中心
+11/02–11/25
+Review userflows · 11/02–11/04
+Review fields plan · 11/02–11/04
+UX mocks · 11/02–11/04
+UI · 11/16–11/18
+API · 11/16–11/18
+Status Reviewing / Testing · 11/23–11/25</title><rect class="hit" x="1189" y="870" width="268" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1191" y="872" width="264" height="28" rx="8" fill="#6A4FA3" />
+<text x="1201" y="890" font-size="11" font-weight="600" fill="#FFFFFF">Order Control Center · 訂單控管中心</text>
+</g>
+</a>
+<rect x="0" y="912" width="2837" height="154" fill="#FFEDD5" />
+<rect x="0" y="912" width="8" height="154" fill="#E74725" />
+<text x="20" y="993.0" font-size="12" font-weight="700" fill="#E74725">Sterling</text>
+<line x1="0" y1="1066" x2="2837" y2="1066" stroke="#E5E7EB" stroke-width="1" />
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Checkout redesign&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/11–08/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/11&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/11–08/13&quot;], [&quot;UI&quot;, &quot;08/18–08/20&quot;], [&quot;API&quot;, &quot;08/18–08/20&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–08/25&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Checkout redesign · 08/11–08/25">
+<title>Checkout redesign
+08/11–08/25
+Planning · 08/11
+UX userflows + mocks · 08/11–08/13
+UI · 08/18–08/20
+API · 08/18–08/20
+Status Reviewing / Testing · 08/24–08/25</title><rect class="hit" x="276" y="922" width="169" height="32" rx="8" fill="transparent" />
+<rect class="work" x="278" y="924" width="165" height="28" rx="8" fill="#E74725" />
+<text x="288" y="942" font-size="11" font-weight="600" fill="#FFFFFF">Checkout redesign</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Shop banner&quot;, &quot;ver&quot;: &quot;09/08&quot;, &quot;span&quot;: &quot;08/26–09/09&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/26&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/26–08/28&quot;], [&quot;UI&quot;, &quot;09/02–09/04&quot;], [&quot;API&quot;, &quot;09/02–09/04&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/08–09/09&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Shop banner · 08/26–09/09">
+<title>Shop banner
+08/26–09/09
+Planning · 08/26
+UX userflows + mocks · 08/26–08/28
+UI · 09/02–09/04
+API · 09/02–09/04
+Status Reviewing / Testing · 09/08–09/09</title><rect class="hit" x="441" y="922" width="169" height="32" rx="8" fill="transparent" />
+<rect class="work" x="443" y="924" width="165" height="28" rx="8" fill="#E74725" />
+<text x="453" y="942" font-size="11" font-weight="600" fill="#FFFFFF">Shop banner</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;GA4 / store sales tracking&quot;, &quot;ver&quot;: &quot;09/29&quot;, &quot;span&quot;: &quot;09/14–09/30&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/14&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/14–09/16&quot;], [&quot;UI&quot;, &quot;09/21–09/23&quot;], [&quot;API&quot;, &quot;09/21–09/23&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/28–09/29&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="GA4 / store sales tracking · 09/14–09/30">
+<title>GA4 / store sales tracking
+09/14–09/30
+Planning · 09/14
+UX userflows + mocks · 09/14–09/16
+UI · 09/21–09/23
+API · 09/21–09/23
+Status Reviewing / Testing · 09/28–09/29</title><rect class="hit" x="650" y="922" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="652" y="924" width="187" height="28" rx="8" fill="#E74725" />
+<text x="662" y="942" font-size="11" font-weight="600" fill="#FFFFFF">GA4 / store sales tracki…</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Vehicle rego lookup&quot;, &quot;ver&quot;: &quot;10/20&quot;, &quot;span&quot;: &quot;10/05–10/21&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/05&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/05–10/07&quot;], [&quot;UI&quot;, &quot;10/12–10/14&quot;], [&quot;API&quot;, &quot;10/12–10/14&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/19–10/20&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Vehicle rego lookup · 10/05–10/21">
+<title>Vehicle rego lookup
+10/05–10/21
+Planning · 10/05
+UX userflows + mocks · 10/05–10/07
+UI · 10/12–10/14
+API · 10/12–10/14
+Status Reviewing / Testing · 10/19–10/20</title><rect class="hit" x="881" y="922" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="883" y="924" width="187" height="28" rx="8" fill="#E74725" />
+<text x="893" y="942" font-size="11" font-weight="600" fill="#FFFFFF">Vehicle rego lookup</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Pay on account&quot;, &quot;ver&quot;: &quot;11/10&quot;, &quot;span&quot;: &quot;10/26–11/11&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/26&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/26–10/28&quot;], [&quot;UI&quot;, &quot;11/02–11/04&quot;], [&quot;API&quot;, &quot;11/02–11/04&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;11/09–11/10&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Pay on account · 10/26–11/11">
+<title>Pay on account
+10/26–11/11
+Planning · 10/26
+UX userflows + mocks · 10/26–10/28
+UI · 11/02–11/04
+API · 11/02–11/04
+Status Reviewing / Testing · 11/09–11/10</title><rect class="hit" x="1112" y="922" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1114" y="924" width="187" height="28" rx="8" fill="#E74725" />
+<text x="1124" y="942" font-size="11" font-weight="600" fill="#FFFFFF">Pay on account</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Adobe security&quot;, &quot;ver&quot;: &quot;11/03&quot;, &quot;span&quot;: &quot;08/19–11/03&quot;, &quot;rows&quot;: [], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Adobe security · 08/19–11/03">
+<title>Adobe security
+08/19–11/03</title><rect class="hit" x="364" y="956" width="851" height="32" rx="8" fill="transparent" />
+<rect class="work" x="366" y="958" width="847" height="28" rx="8" fill="#E74725" />
+<text x="376" y="976" font-size="11" font-weight="600" fill="#FFFFFF">Adobe security</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Track with SenditGo&quot;, &quot;ver&quot;: &quot;09/15&quot;, &quot;span&quot;: &quot;08/26–09/16&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/26&quot;], [&quot;UX userflows + mocks&quot;, &quot;08/26–09/01&quot;], [&quot;UI&quot;, &quot;09/02–09/08&quot;], [&quot;API&quot;, &quot;09/02–09/08&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/15–09/16&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Track with SenditGo · 08/26–09/16">
+<title>Track with SenditGo
+08/26–09/16
+Planning · 08/26
+UX userflows + mocks · 08/26–09/01
+UI · 09/02–09/08
+API · 09/02–09/08
+Status Reviewing / Testing · 09/15–09/16</title><rect class="hit" x="441" y="990" width="246" height="32" rx="8" fill="transparent" />
+<rect class="work" x="443" y="992" width="242" height="28" rx="8" fill="#E74725" />
+<text x="453" y="1010" font-size="11" font-weight="600" fill="#FFFFFF">Track with SenditGo</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Trade price match&quot;, &quot;ver&quot;: &quot;10/13&quot;, &quot;span&quot;: &quot;09/28–10/14&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/28&quot;], [&quot;UX userflows + mocks&quot;, &quot;09/28–09/30&quot;], [&quot;UI&quot;, &quot;10/05–10/07&quot;], [&quot;API&quot;, &quot;10/05–10/07&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/12–10/13&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Trade price match · 09/28–10/14">
+<title>Trade price match
+09/28–10/14
+Planning · 09/28
+UX userflows + mocks · 09/28–09/30
+UI · 10/05–10/07
+API · 10/05–10/07
+Status Reviewing / Testing · 10/12–10/13</title><rect class="hit" x="804" y="990" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="806" y="992" width="187" height="28" rx="8" fill="#E74725" />
+<text x="816" y="1010" font-size="11" font-weight="600" fill="#FFFFFF">Trade price match</text>
+</g>
+</a>
+<a class="feat-link" target="_blank" rel="noopener">
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Find My Garage&quot;, &quot;ver&quot;: &quot;10/27&quot;, &quot;span&quot;: &quot;10/12–10/28&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;10/12&quot;], [&quot;UX userflows + mocks&quot;, &quot;10/12–10/14&quot;], [&quot;UI&quot;, &quot;10/19–10/21&quot;], [&quot;API&quot;, &quot;10/19–10/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/26–10/27&quot;]], &quot;sell&quot;: false}" tabindex="0" role="img" aria-label="Find My Garage · 10/12–10/28">
+<title>Find My Garage
+10/12–10/28
+Planning · 10/12
+UX userflows + mocks · 10/12–10/14
+UI · 10/19–10/21
+API · 10/19–10/21
+Status Reviewing / Testing · 10/26–10/27</title><rect class="hit" x="958" y="1024" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="960" y="1026" width="187" height="28" rx="8" fill="#E74725" />
+<text x="970" y="1044" font-size="11" font-weight="600" fill="#FFFFFF">Find My Garage</text>
+</g>
+</a>
+<rect x="0" y="1066" width="2837" height="52" fill="#FFF1EC" />
+<rect x="0" y="1066" width="8" height="52" fill="#F05A3A" />
+<text x="20" y="1096.0" font-size="12" font-weight="700" fill="#F05A3A">Sterling UI</text>
+<line x1="0" y1="1118" x2="2837" y2="1118" stroke="#E5E7EB" stroke-width="1" />
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Homepage weight + SEO&quot;, &quot;ver&quot;: &quot;10/13&quot;, &quot;span&quot;: &quot;09/28–10/14&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/28&quot;], [&quot;UI&quot;, &quot;10/05–10/07&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/12–10/13&quot;]], &quot;sell&quot;: false}" data-url="" tabindex="0" role="img" aria-label="Homepage weight + SEO · 09/28–10/14">
+<title>Homepage weight + SEO
+09/28–10/14
+Planning · 09/28
+UI · 10/05–10/07
+Status Reviewing / Testing · 10/12–10/13</title><rect class="hit" x="804" y="1076" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="806" y="1078" width="187" height="28" rx="8" fill="#F05A3A" />
+<text x="816" y="1096" font-size="11" font-weight="600" fill="#FFFFFF">Homepage weight + SEO</text>
+</g>
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Theme hygiene&quot;, &quot;ver&quot;: &quot;12/01&quot;, &quot;span&quot;: &quot;11/16–12/02&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;11/16&quot;], [&quot;UI&quot;, &quot;11/23–11/25&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;12/01–12/02&quot;]], &quot;sell&quot;: false}" data-url="" tabindex="0" role="img" aria-label="Theme hygiene · 11/16–12/02">
+<title>Theme hygiene
+11/16–12/02
+Planning · 11/16
+UI · 11/23–11/25
+Status Reviewing / Testing · 12/01–12/02</title><rect class="hit" x="1343" y="1076" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="1345" y="1078" width="187" height="28" rx="8" fill="#F05A3A" />
+<text x="1355" y="1096" font-size="11" font-weight="600" fill="#FFFFFF">Theme hygiene</text>
+</g>
+<rect x="0" y="1118" width="2837" height="52" fill="#FFE8E1" />
+<rect x="0" y="1118" width="8" height="52" fill="#C43C1F" />
+<text x="20" y="1148.0" font-size="12" font-weight="700" fill="#C43C1F">Sterling API</text>
+<line x1="0" y1="1170" x2="2837" y2="1170" stroke="#E5E7EB" stroke-width="1" />
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Credential rotate&quot;, &quot;ver&quot;: &quot;08/25&quot;, &quot;span&quot;: &quot;08/19–08/25&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/19&quot;], [&quot;API&quot;, &quot;08/19–08/21&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;08/24–08/25&quot;]], &quot;sell&quot;: false}" data-url="" tabindex="0" role="img" aria-label="Credential rotate · 08/19–08/25">
+<title>Credential rotate
+08/19–08/25
+Planning · 08/19
+API · 08/19–08/21
+Status Reviewing / Testing · 08/24–08/25</title><rect class="hit" x="364" y="1128" width="81" height="32" rx="8" fill="transparent" />
+<rect class="work" x="366" y="1130" width="77" height="28" rx="8" fill="#C43C1F" />
+<text x="376" y="1148" font-size="11" font-weight="600" fill="#FFFFFF">Credentia…</text>
+</g>
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Admin trust&quot;, &quot;ver&quot;: &quot;09/08&quot;, &quot;span&quot;: &quot;08/26–09/09&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;08/26&quot;], [&quot;API&quot;, &quot;09/02–09/04&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;09/08–09/09&quot;]], &quot;sell&quot;: false}" data-url="" tabindex="0" role="img" aria-label="Admin trust · 08/26–09/09">
+<title>Admin trust
+08/26–09/09
+Planning · 08/26
+API · 09/02–09/04
+Status Reviewing / Testing · 09/08–09/09</title><rect class="hit" x="441" y="1128" width="169" height="32" rx="8" fill="transparent" />
+<rect class="work" x="443" y="1130" width="165" height="28" rx="8" fill="#C43C1F" />
+<text x="453" y="1148" font-size="11" font-weight="600" fill="#FFFFFF">Admin trust</text>
+</g>
+<g class="feat" data-tip="{&quot;name&quot;: &quot;Homepage SEO config&quot;, &quot;ver&quot;: &quot;10/13&quot;, &quot;span&quot;: &quot;09/28–10/14&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;09/28&quot;], [&quot;API&quot;, &quot;10/05–10/07&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;10/12–10/13&quot;]], &quot;sell&quot;: false}" data-url="" tabindex="0" role="img" aria-label="Homepage SEO config · 09/28–10/14">
+<title>Homepage SEO config
+09/28–10/14
+Planning · 09/28
+API · 10/05–10/07
+Status Reviewing / Testing · 10/12–10/13</title><rect class="hit" x="804" y="1128" width="191" height="32" rx="8" fill="transparent" />
+<rect class="work" x="806" y="1130" width="187" height="28" rx="8" fill="#C43C1F" />
+<text x="816" y="1148" font-size="11" font-weight="600" fill="#FFFFFF">Homepage SEO config</text>
+</g>
+<g class="feat" data-tip="{&quot;name&quot;: &quot;NetSuite rewrite&quot;, &quot;ver&quot;: &quot;02/02&quot;, &quot;span&quot;: &quot;01/19–02/03&quot;, &quot;rows&quot;: [[&quot;Planning&quot;, &quot;01/19&quot;], [&quot;API&quot;, &quot;01/26–01/28&quot;], [&quot;Status Reviewing / Testing&quot;, &quot;02/02–02/03&quot;]], &quot;sell&quot;: false}" data-url="" tabindex="0" role="img" aria-label="NetSuite rewrite · 01/19–02/03">
+<title>NetSuite rewrite
+01/19–02/03
+Planning · 01/19
+API · 01/26–01/28
+Status Reviewing / Testing · 02/02–02/03</title><rect class="hit" x="2047" y="1128" width="180" height="32" rx="8" fill="transparent" />
+<rect class="work" x="2049" y="1130" width="176" height="28" rx="8" fill="#C43C1F" />
+<text x="2059" y="1148" font-size="11" font-weight="600" fill="#FFFFFF">NetSuite rewrite</text>
+</g>
+<line x1="432" y1="206.0" x2="432" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="432,199.0 439,206.0 432,213.0 425,206.0" fill="#F43F5E" />
+<text x="432" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">08/25</text>
+<line x1="520" y1="206.0" x2="520" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="520,199.0 527,206.0 520,213.0 513,206.0" fill="#F43F5E" />
+<text x="520" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">09/01</text>
+<line x1="597" y1="206.0" x2="597" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="597,199.0 604,206.0 597,213.0 590,206.0" fill="#F43F5E" />
+<text x="597" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">09/08</text>
+<line x1="674" y1="206.0" x2="674" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="674,199.0 681,206.0 674,213.0 667,206.0" fill="#F43F5E" />
+<text x="674" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">09/15</text>
+<line x1="751" y1="206.0" x2="751" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="751,199.0 758,206.0 751,213.0 744,206.0" fill="#F43F5E" />
+<text x="751" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">09/22</text>
+<line x1="828" y1="206.0" x2="828" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="828,199.0 835,206.0 828,213.0 821,206.0" fill="#F43F5E" />
+<text x="828" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">09/29</text>
+<line x1="905" y1="206.0" x2="905" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="905,199.0 912,206.0 905,213.0 898,206.0" fill="#F43F5E" />
+<text x="905" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">10/06</text>
+<line x1="982" y1="206.0" x2="982" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="982,199.0 989,206.0 982,213.0 975,206.0" fill="#F43F5E" />
+<text x="982" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">10/13</text>
+<line x1="1059" y1="206.0" x2="1059" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1059,199.0 1066,206.0 1059,213.0 1052,206.0" fill="#F43F5E" />
+<text x="1059" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">10/20</text>
+<line x1="1136" y1="206.0" x2="1136" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1136,199.0 1143,206.0 1136,213.0 1129,206.0" fill="#F43F5E" />
+<text x="1136" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">10/27</text>
+<line x1="1213" y1="206.0" x2="1213" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1213,199.0 1220,206.0 1213,213.0 1206,206.0" fill="#F43F5E" />
+<text x="1213" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">11/03</text>
+<line x1="1290" y1="206.0" x2="1290" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1290,199.0 1297,206.0 1290,213.0 1283,206.0" fill="#F43F5E" />
+<text x="1290" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">11/10</text>
+<line x1="1367" y1="206.0" x2="1367" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1367,199.0 1374,206.0 1367,213.0 1360,206.0" fill="#F43F5E" />
+<text x="1367" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">11/17</text>
+<line x1="1444" y1="206.0" x2="1444" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1444,199.0 1451,206.0 1444,213.0 1437,206.0" fill="#F43F5E" />
+<text x="1444" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">11/24</text>
+<line x1="1521" y1="206.0" x2="1521" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1521,199.0 1528,206.0 1521,213.0 1514,206.0" fill="#F43F5E" />
+<text x="1521" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">12/01</text>
+<line x1="1598" y1="206.0" x2="1598" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1598,199.0 1605,206.0 1598,213.0 1591,206.0" fill="#F43F5E" />
+<text x="1598" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">12/08</text>
+<line x1="1675" y1="206.0" x2="1675" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1675,199.0 1682,206.0 1675,213.0 1668,206.0" fill="#F43F5E" />
+<text x="1675" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">12/15</text>
+<line x1="1752" y1="206.0" x2="1752" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1752,199.0 1759,206.0 1752,213.0 1745,206.0" fill="#F43F5E" />
+<text x="1752" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">12/22</text>
+<line x1="1829" y1="206.0" x2="1829" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1829,199.0 1836,206.0 1829,213.0 1822,206.0" fill="#F43F5E" />
+<text x="1829" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">12/29</text>
+<line x1="1906" y1="206.0" x2="1906" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1906,199.0 1913,206.0 1906,213.0 1899,206.0" fill="#F43F5E" />
+<text x="1906" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">01/05</text>
+<line x1="1983" y1="206.0" x2="1983" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="1983,199.0 1990,206.0 1983,213.0 1976,206.0" fill="#F43F5E" />
+<text x="1983" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">01/12</text>
+<line x1="2060" y1="206.0" x2="2060" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2060,199.0 2067,206.0 2060,213.0 2053,206.0" fill="#F43F5E" />
+<text x="2060" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">01/19</text>
+<line x1="2137" y1="206.0" x2="2137" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2137,199.0 2144,206.0 2137,213.0 2130,206.0" fill="#F43F5E" />
+<text x="2137" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">01/26</text>
+<line x1="2214" y1="206.0" x2="2214" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2214,199.0 2221,206.0 2214,213.0 2207,206.0" fill="#F43F5E" />
+<text x="2214" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">02/02</text>
+<line x1="2291" y1="206.0" x2="2291" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2291,199.0 2298,206.0 2291,213.0 2284,206.0" fill="#F43F5E" />
+<text x="2291" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">02/09</text>
+<line x1="2368" y1="206.0" x2="2368" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2368,199.0 2375,206.0 2368,213.0 2361,206.0" fill="#F43F5E" />
+<text x="2368" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">02/16</text>
+<line x1="2445" y1="206.0" x2="2445" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2445,199.0 2452,206.0 2445,213.0 2438,206.0" fill="#F43F5E" />
+<text x="2445" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">02/23</text>
+<line x1="2522" y1="206.0" x2="2522" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2522,199.0 2529,206.0 2522,213.0 2515,206.0" fill="#F43F5E" />
+<text x="2522" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">03/02</text>
+<line x1="2599" y1="206.0" x2="2599" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2599,199.0 2606,206.0 2599,213.0 2592,206.0" fill="#F43F5E" />
+<text x="2599" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">03/09</text>
+<line x1="2676" y1="206.0" x2="2676" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2676,199.0 2683,206.0 2676,213.0 2669,206.0" fill="#F43F5E" />
+<text x="2676" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">03/16</text>
+<line x1="2753" y1="206.0" x2="2753" y2="1180" stroke="#F43F5E" stroke-width="1" stroke-dasharray="0" opacity="0.85" />
+<polygon points="2753,199.0 2760,206.0 2753,213.0 2746,206.0" fill="#F43F5E" />
+<text x="2753" y="194.0" font-size="10" font-weight="700" fill="#BE123C" text-anchor="middle">03/23</text>
+<text x="24" y="1202" font-size="11" font-weight="700" fill="#111827">Archived product timeline</text>
+<text x="24" y="1220" font-size="11" fill="#4B5563" />
+<rect x="24" y="1230" width="14" height="14" rx="3" fill="#007FFF" />
+<text x="44" y="1241" font-size="11" fill="#111827">Carrier</text>
+<rect x="194" y="1230" width="14" height="14" rx="3" fill="#1A8CFF" />
+<text x="214" y="1241" font-size="11" fill="#111827">Consignee</text>
+<rect x="364" y="1230" width="14" height="14" rx="3" fill="#003DF2" />
+<text x="384" y="1241" font-size="11" fill="#111827">Official website</text>
+<rect x="534" y="1230" width="14" height="14" rx="3" fill="#6A4FA3" />
+<text x="554" y="1241" font-size="11" fill="#111827">SenditSell</text>
+<rect x="704" y="1230" width="14" height="14" rx="3" fill="#E74725" />
+<text x="724" y="1241" font-size="11" fill="#111827">Sterling</text>
+<rect x="874" y="1230" width="14" height="14" rx="3" fill="#F05A3A" />
+<text x="894" y="1241" font-size="11" fill="#111827">Sterling UI</text>
+<rect x="1044" y="1230" width="14" height="14" rx="3" fill="#C43C1F" />
+<text x="1064" y="1241" font-size="11" fill="#111827">Sterling API</text>
+</svg><line x1="2841" x2="2841" y1="128" y2="174" stroke="#CBD5E1" /><text x="2849" y="150" font-size="12" font-weight="600" fill="#374151">Apr 2027</text><line x1="3171" x2="3171" y1="128" y2="174" stroke="#CBD5E1" /><text x="3179" y="150" font-size="12" font-weight="600" fill="#374151">May 2027</text><g id="current-scope"><text x="24" y="1290" font-size="22" font-weight="700" fill="#111827">SenditGo · current delivery scope</text><rect x="168" y="1305" width="3344" height="48" fill="#F8FAFC" /><line x1="168" x2="168" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="176" y="1327" font-size="12" font-weight="600" fill="#374151">Aug 2026</text><line x1="509" x2="509" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="517" y="1327" font-size="12" font-weight="600" fill="#374151">Sep 2026</text><line x1="839" x2="839" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="847" y="1327" font-size="12" font-weight="600" fill="#374151">Oct 2026</text><line x1="1180" x2="1180" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="1188" y="1327" font-size="12" font-weight="600" fill="#374151">Nov 2026</text><line x1="1510" x2="1510" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="1518" y="1327" font-size="12" font-weight="600" fill="#374151">Dec 2026</text><line x1="1851" x2="1851" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="1859" y="1327" font-size="12" font-weight="600" fill="#374151">Jan 2027</text><line x1="2192" x2="2192" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="2200" y="1327" font-size="12" font-weight="600" fill="#374151">Feb 2027</text><line x1="2500" x2="2500" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="2508" y="1327" font-size="12" font-weight="600" fill="#374151">Mar 2027</text><line x1="2841" x2="2841" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="2849" y="1327" font-size="12" font-weight="600" fill="#374151">Apr 2027</text><line x1="3171" x2="3171" y1="1305" y2="1351" stroke="#CBD5E1" /><text x="3179" y="1327" font-size="12" font-weight="600" fill="#374151">May 2027</text><g class="portfolio-weeks" display="none"><line x1="190" x2="190" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="194" y="1347" font-size="9" fill="#475569">03 Aug</text><line x1="267" x2="267" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="271" y="1347" font-size="9" fill="#475569">10 Aug</text><line x1="344" x2="344" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="348" y="1347" font-size="9" fill="#475569">17 Aug</text><line x1="421" x2="421" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="425" y="1347" font-size="9" fill="#475569">24 Aug</text><line x1="498" x2="498" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="502" y="1347" font-size="9" fill="#475569">31 Aug</text><line x1="575" x2="575" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="579" y="1347" font-size="9" fill="#475569">07 Sep</text><line x1="652" x2="652" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="656" y="1347" font-size="9" fill="#475569">14 Sep</text><line x1="729" x2="729" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="733" y="1347" font-size="9" fill="#475569">21 Sep</text><line x1="806" x2="806" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="810" y="1347" font-size="9" fill="#475569">28 Sep</text><line x1="883" x2="883" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="887" y="1347" font-size="9" fill="#475569">05 Oct</text><line x1="960" x2="960" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="964" y="1347" font-size="9" fill="#475569">12 Oct</text><line x1="1037" x2="1037" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1041" y="1347" font-size="9" fill="#475569">19 Oct</text><line x1="1114" x2="1114" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1118" y="1347" font-size="9" fill="#475569">26 Oct</text><line x1="1191" x2="1191" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1195" y="1347" font-size="9" fill="#475569">02 Nov</text><line x1="1268" x2="1268" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1272" y="1347" font-size="9" fill="#475569">09 Nov</text><line x1="1345" x2="1345" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1349" y="1347" font-size="9" fill="#475569">16 Nov</text><line x1="1422" x2="1422" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1426" y="1347" font-size="9" fill="#475569">23 Nov</text><line x1="1499" x2="1499" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1503" y="1347" font-size="9" fill="#475569">30 Nov</text><line x1="1576" x2="1576" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1580" y="1347" font-size="9" fill="#475569">07 Dec</text><line x1="1653" x2="1653" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1657" y="1347" font-size="9" fill="#475569">14 Dec</text><line x1="1730" x2="1730" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1734" y="1347" font-size="9" fill="#475569">21 Dec</text><line x1="1807" x2="1807" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1811" y="1347" font-size="9" fill="#475569">28 Dec</text><line x1="1884" x2="1884" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1888" y="1347" font-size="9" fill="#475569">04 Jan</text><line x1="1961" x2="1961" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="1965" y="1347" font-size="9" fill="#475569">11 Jan</text><line x1="2038" x2="2038" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2042" y="1347" font-size="9" fill="#475569">18 Jan</text><line x1="2115" x2="2115" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2119" y="1347" font-size="9" fill="#475569">25 Jan</text><line x1="2192" x2="2192" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2196" y="1347" font-size="9" fill="#475569">01 Feb</text><line x1="2269" x2="2269" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2273" y="1347" font-size="9" fill="#475569">08 Feb</text><line x1="2346" x2="2346" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2350" y="1347" font-size="9" fill="#475569">15 Feb</text><line x1="2423" x2="2423" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2427" y="1347" font-size="9" fill="#475569">22 Feb</text><line x1="2500" x2="2500" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2504" y="1347" font-size="9" fill="#475569">01 Mar</text><line x1="2577" x2="2577" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2581" y="1347" font-size="9" fill="#475569">08 Mar</text><line x1="2654" x2="2654" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2658" y="1347" font-size="9" fill="#475569">15 Mar</text><line x1="2731" x2="2731" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2735" y="1347" font-size="9" fill="#475569">22 Mar</text><line x1="2808" x2="2808" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2812" y="1347" font-size="9" fill="#475569">29 Mar</text><line x1="2885" x2="2885" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2889" y="1347" font-size="9" fill="#475569">05 Apr</text><line x1="2962" x2="2962" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="2966" y="1347" font-size="9" fill="#475569">12 Apr</text><line x1="3039" x2="3039" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3043" y="1347" font-size="9" fill="#475569">19 Apr</text><line x1="3116" x2="3116" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3120" y="1347" font-size="9" fill="#475569">26 Apr</text><line x1="3193" x2="3193" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3197" y="1347" font-size="9" fill="#475569">03 May</text><line x1="3270" x2="3270" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3274" y="1347" font-size="9" fill="#475569">10 May</text><line x1="3347" x2="3347" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3351" y="1347" font-size="9" fill="#475569">17 May</text><line x1="3424" x2="3424" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3428" y="1347" font-size="9" fill="#475569">24 May</text><line x1="3501" x2="3501" y1="1333" y2="1352" stroke="#CBD5E1" /><text x="3505" y="1347" font-size="9" fill="#475569">31 May</text></g><rect x="0" y="1353" width="3536" height="62" fill="#F9FAFB" /><text x="20" y="1389" font-size="12" font-weight="700" fill="#111827">◆ Milestones</text><a href="index.html#DEC-READY" aria-label="2026-12-04 · Readiness review"><title>2026-12-04 · Readiness review
+Check candidate scope, owners and test capacity.</title><polygon points="1543,1370 1549,1376 1543,1382 1537,1376" fill="#BE123C" /><text x="1543" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">12/04</text></a><a href="index.html#ROADMAP-UPDATE" aria-label="2026-12-07 · Roadmap delivery"><title>2026-12-07 · Roadmap delivery
+Review the rolling schedule and open decisions.</title><polygon points="1576,1396 1582,1402 1576,1408 1570,1402" fill="#BE123C" /><text x="1576" y="1393" font-size="9" text-anchor="middle" fill="#9F1239">12/07</text></a><a href="index.html#DEC-FREEZE" aria-label="2026-12-09 · QA and scope freeze"><title>2026-12-09 · QA and scope freeze
+Freeze the independently tested manifest.</title><polygon points="1598,1370 1604,1376 1598,1382 1592,1376" fill="#BE123C" /><text x="1598" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">12/09</text></a><a href="index.html#DEC-RC" aria-label="2026-12-11 · Release candidate"><title>2026-12-11 · Release candidate
+Release requires approval and a tested rollback.</title><polygon points="1620,1396 1626,1402 1620,1408 1614,1402" fill="#BE123C" /><text x="1620" y="1393" font-size="9" text-anchor="middle" fill="#9F1239">12/11</text></a><a href="index.html#WEB-UT" aria-label="2026-12-14 · Fleet Web usability"><title>2026-12-14 · Fleet Web usability
+Revised target for dispatcher prototype testing.</title><polygon points="1653,1370 1659,1376 1653,1382 1647,1376" fill="#BE123C" /><text x="1653" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">12/14</text></a><a href="index.html#OM-CONTRACT" aria-label="2026-12-15 · Contract review"><title>2026-12-15 · Contract review
+Proposed review of order editing, eligible stops and handover.</title><polygon points="1664,1396 1670,1402 1664,1408 1658,1402" fill="#BE123C" /><text x="1664" y="1393" font-size="9" text-anchor="middle" fill="#9F1239">12/15</text></a><a href="index.html#APP-UT" aria-label="2026-12-21 · Driver prototype tests"><title>2026-12-21 · Driver prototype tests
+Forecast session window. Participant confirmation is open.</title><polygon points="1730,1370 1736,1376 1730,1382 1724,1376" fill="#BE123C" /><text x="1730" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">12/21</text></a><a href="index.html#HOLIDAY-CYCLE" aria-label="2026-12-25 · Holiday window"><title>2026-12-25 · Holiday window
+Release depends on confirmed QA and support coverage.</title><polygon points="1774,1370 1780,1376 1774,1382 1768,1376" fill="#BE123C" /><text x="1774" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">12/25</text></a><a href="index.html#DEC-DEFINITION" aria-label="2026-12-31 · Product definition"><title>2026-12-31 · Product definition
+Close Web and App validation and record outstanding decisions.</title><polygon points="1840,1370 1846,1376 1840,1382 1834,1376" fill="#BE123C" /><text x="1840" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">12/31</text></a><a href="index.html#JAN-CYCLE" aria-label="2027-01-08 · January window"><title>2027-01-08 · January window
+Next planning window for a held or unready increment.</title><polygon points="1928,1370 1934,1376 1928,1382 1922,1376" fill="#BE123C" /><text x="1928" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">01/08</text></a><a href="index.html#WEB-SKIN-PARITY" aria-label="2027-02-19 · Visual parity"><title>2027-02-19 · Visual parity
+Forecast acceptance of the reversible visual migration.</title><polygon points="2390,1370 2396,1376 2390,1382 2384,1376" fill="#BE123C" /><text x="2390" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">02/19</text></a><a href="index.html#OM-WORKFLOW" aria-label="2027-03-19 · Dispatch and driver pilot"><title>2027-03-19 · Dispatch and driver pilot
+Forecast package review after assignment and proof recovery checks.</title><polygon points="2698,1370 2704,1376 2698,1382 2692,1376" fill="#BE123C" /><text x="2698" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">03/19</text></a><a href="index.html#ROUTE-ROSTER" aria-label="2027-04-16 · Route and roster"><title>2027-04-16 · Route and roster
+Forecast end-to-end acceptance and integration entry.</title><polygon points="3006,1370 3012,1376 3006,1382 3000,1376" fill="#BE123C" /><text x="3006" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">04/16</text></a><a href="index.html#V2-UAT" aria-label="2027-05-14 · Independent UAT"><title>2027-05-14 · Independent UAT
+Forecast freeze before staged release approval.</title><polygon points="3314,1370 3320,1376 3314,1382 3308,1376" fill="#BE123C" /><text x="3314" y="1367" font-size="9" text-anchor="middle" fill="#9F1239">05/14</text></a><a href="index.html#V2-RELEASE" aria-label="2027-05-17 · V2 release target"><title>2027-05-17 · V2 release target
+17–28 May forecast for phased rollout and verification.</title><polygon points="3347,1396 3353,1402 3347,1408 3341,1402" fill="#BE123C" /><text x="3347" y="1393" font-size="9" text-anchor="middle" fill="#9F1239">05/17</text></a><g data-portfolio-lane="Official Website"><rect x="0" y="1415" width="3536" height="152" fill="#FFFFFF" /><rect x="0" y="1415" width="3536" height="152" fill="#0072bb" opacity=".085" /><rect x="0" y="1415" width="8" height="152" fill="#0072bb" /><line x1="168" x2="168" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="509" x2="509" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="839" x2="839" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="1180" x2="1180" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="1510" x2="1510" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="1851" x2="1851" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="2192" x2="2192" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="2500" x2="2500" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="2841" x2="2841" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><line x1="3171" x2="3171" y1="1415" y2="1567" stroke="#CBD5E1" opacity=".65" /><text x="20" y="1495.0" font-size="12" font-weight="700" fill="#0072bb">Official Website</text><a href="index.html#SITE-DEV" data-feature-id="SITE-DEV" data-date-x="1521" data-start="2026-12-02" aria-label="Website design and accessibility review · 2026-12-02 – 2026-12-02 · Confirmed · DEV reviewed"><title>Website design and accessibility review · 2026-12-02 – 2026-12-02 · Confirmed · DEV reviewed
+Review desktop, tablet and mobile layouts, media controls and enquiry entry.</title><rect x="1521" y="1423" width="11" height="28" rx="5" fill="#0072bb" /><text x="1539" y="1441" font-size="11" textLength="242" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Website design and accessibility review</text></a><a href="index.html#SITE-PRIVACY" data-feature-id="SITE-PRIVACY" data-date-x="1532" data-start="2026-12-03" aria-label="Website privacy notice · 2026-12-03 – 2026-12-11 · Forecast · Awaiting decision"><title>Website privacy notice · 2026-12-03 – 2026-12-11 · Forecast · Awaiting decision
+Confirm that the notice matches enquiry handling, retention and analytics. Next decision 2026-12-11.</title><rect x="1532" y="1457" width="99" height="28" rx="8" fill="#0072bb" /><text x="1638" y="1475" font-size="11" textLength="136" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Website privacy notice</text></a><a href="index.html#SITE-COPY" data-feature-id="SITE-COPY" data-date-x="1532" data-start="2026-12-03" aria-label="Website claims, design and content approval · 2026-12-03 – 2026-12-11 · Forecast · Awaiting decision"><title>Website claims, design and content approval · 2026-12-03 – 2026-12-11 · Forecast · Awaiting decision
+Approve final wording, brand contrast and supporting measures. Next decision 2026-12-11.</title><rect x="1532" y="1491" width="99" height="28" rx="8" fill="#0072bb" /><text x="1638" y="1509" font-size="11" textLength="267" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Website claims, design and content approval</text></a><a href="index.html#SITE-DISCOVERY" data-feature-id="SITE-DISCOVERY" data-date-x="1532" data-start="2026-12-03" aria-label="Search indexing, performance and analytics · 2026-12-03 – 2026-12-18 · Forecast · Planned"><title>Search indexing, performance and analytics · 2026-12-03 – 2026-12-18 · Forecast · Planned
+Verify canonical redirects, crawlability, performance and site analytics.</title><rect x="1532" y="1525" width="176" height="28" rx="8" fill="#0072bb" /><text x="1715" y="1543" font-size="11" textLength="260" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Search indexing, performance and analytics</text></a></g><g data-portfolio-lane="Fleet Web visual migration"><rect x="0" y="1567" width="3536" height="84" fill="#FFFFFF" /><rect x="0" y="1567" width="3536" height="84" fill="#3563b0" opacity=".085" /><rect x="0" y="1567" width="8" height="84" fill="#3563b0" /><line x1="168" x2="168" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="509" x2="509" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="839" x2="839" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="1180" x2="1180" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="1510" x2="1510" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="1851" x2="1851" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="2192" x2="2192" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="2500" x2="2500" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="2841" x2="2841" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><line x1="3171" x2="3171" y1="1567" y2="1651" stroke="#CBD5E1" opacity=".65" /><text x="20" y="1605.0" font-size="12" font-weight="700" fill="#3563b0">Fleet Web visual</text><text x="20" y="1621.0" font-size="12" font-weight="700" fill="#3563b0">migration</text><a href="index.html#WEB-SKIN-SWITCH" data-feature-id="WEB-SKIN-SWITCH" data-date-x="1653" data-start="2026-12-14" aria-label="Visual switch and behaviour baselines · 2026-12-14 – 2026-12-23 · Forecast · Planned"><title>Visual switch and behaviour baselines · 2026-12-14 – 2026-12-23 · Forecast · Planned
+Provide a reversible visual switch and baseline the current experience. Existing routes, pagination, permissions, APIs and business rules stay in place across the visual migration.</title><rect x="1653" y="1575" width="110" height="28" rx="8" fill="#3563b0" /><text x="1770" y="1593" font-size="11" textLength="229" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Visual switch and behaviour baselines</text></a><a href="index.html#WEB-SKIN-CORE" data-feature-id="WEB-SKIN-CORE" data-date-x="1884" data-start="2027-01-04" aria-label="Shell, tokens and shared controls · 2027-01-04 – 2027-01-19 · Forecast · Planned"><title>Shell, tokens and shared controls · 2027-01-04 – 2027-01-19 · Forecast · Planned
+Apply the new visual system to the shell, tables, forms, controls and modals.</title><rect x="1884" y="1609" width="176" height="28" rx="8" fill="#3563b0" /><text x="2067" y="1627" font-size="11" textLength="205" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Shell, tokens and shared controls</text></a><a href="index.html#WEB-SKIN-PAGES" data-feature-id="WEB-SKIN-PAGES" data-date-x="2060" data-start="2027-01-20" aria-label="Existing page presentation · 2027-01-20 – 2027-02-03 · Forecast · Planned"><title>Existing page presentation · 2027-01-20 – 2027-02-03 · Forecast · Planned
+Restyle existing list, detail, map and reporting pages while retaining today's workflows.</title><rect x="2060" y="1575" width="165" height="28" rx="8" fill="#3563b0" /><text x="2232" y="1593" font-size="11" textLength="161" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Existing page presentation</text></a><a href="index.html#WEB-SKIN-PARITY" data-feature-id="WEB-SKIN-PARITY" data-date-x="2302" data-start="2027-02-11" aria-label="Visual migration acceptance and rollback · 2027-02-11 – 2027-02-19 · Forecast · Conditional"><title>Visual migration acceptance and rollback · 2027-02-11 – 2027-02-19 · Forecast · Conditional
+Prove behaviour parity and rollback after a staffed test period.</title><rect x="2302" y="1609" width="99" height="28" rx="8" fill="#3563b0" /><text x="2408" y="1627" font-size="11" textLength="248" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Visual migration acceptance and rollback</text></a></g><g data-portfolio-lane="Fleet Web V2"><rect x="0" y="1651" width="3536" height="118" fill="#FFFFFF" /><rect x="0" y="1651" width="3536" height="118" fill="#1466ae" opacity=".085" /><rect x="0" y="1651" width="8" height="118" fill="#1466ae" /><line x1="168" x2="168" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="509" x2="509" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="839" x2="839" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="1180" x2="1180" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="1510" x2="1510" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="1851" x2="1851" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="2192" x2="2192" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="2500" x2="2500" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="2841" x2="2841" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><line x1="3171" x2="3171" y1="1651" y2="1769" stroke="#CBD5E1" opacity=".65" /><text x="20" y="1714.0" font-size="12" font-weight="700" fill="#1466ae">Fleet Web V2</text><a href="index.html#ROADMAP-UPDATE" data-feature-id="ROADMAP-UPDATE" data-date-x="1576" data-start="2026-12-07" aria-label="Rolling roadmap delivery · 2026-12-07 – 2026-12-07 · Target · Scheduled"><title>Rolling roadmap delivery · 2026-12-07 – 2026-12-07 · Target · Scheduled
+Publish the linked internal plan and the stakeholder view.</title><rect x="1576" y="1659" width="11" height="28" rx="5" fill="#1466ae" /><text x="1594" y="1677" font-size="11" textLength="149" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Rolling roadmap delivery</text></a><a href="index.html#OM-CONTRACT" data-feature-id="OM-CONTRACT" data-date-x="1576" data-start="2026-12-07" aria-label="Dispatch and order contract decisions · 2026-12-07 – 2026-12-23 · Forecast · Awaiting decision"><title>Dispatch and order contract decisions · 2026-12-07 – 2026-12-23 · Forecast · Awaiting decision
+Review dispatch ownership, locking, acknowledgement, order entry and persistence rules. Next decision 2026-12-15.</title><rect x="1576" y="1693" width="187" height="28" rx="8" fill="#1466ae" /><text x="1770" y="1711" font-size="11" textLength="229" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Dispatch and order contract decisions</text></a><a href="index.html#WEB-UT" data-feature-id="WEB-UT" data-date-x="1653" data-start="2026-12-14" aria-label="Fleet Web prototype usability testing · 2026-12-14 – 2026-12-14 · Target · Scheduled"><title>Fleet Web prototype usability testing · 2026-12-14 – 2026-12-14 · Target · Scheduled
+Test dispatcher List/Map, route planning, roster, orders and permissions tasks.</title><rect x="1653" y="1727" width="11" height="28" rx="5" fill="#1466ae" /><text x="1671" y="1745" font-size="11" textLength="229" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Fleet Web prototype usability testing</text></a><a href="index.html#DEC-DEFINITION" data-feature-id="DEC-DEFINITION" data-date-x="1818" data-start="2026-12-29" aria-label="Web and App prototype decision gate · 2026-12-29 – 2026-12-31 · Target · Scheduled"><title>Web and App prototype decision gate · 2026-12-29 – 2026-12-31 · Target · Scheduled
+Review evidence, record decisions and remove unresolved scope from the release baseline.</title><rect x="1818" y="1659" width="33" height="28" rx="8" fill="#1466ae" /><text x="1858" y="1677" font-size="11" textLength="217" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Web and App prototype decision gate</text></a><a href="index.html#OM-WORKFLOW" data-feature-id="OM-WORKFLOW" data-date-x="2423" data-start="2027-02-22" aria-label="Order Management List and Map · 2027-02-22 – 2027-03-19 · Forecast · Conditional"><title>Order Management List and Map · 2027-02-22 – 2027-03-19 · Forecast · Conditional
+Validate selection, simulation, apply, assignment, acknowledgements and conflict recovery as one dispatcher workflow.</title><rect x="2423" y="1659" width="286" height="28" rx="8" fill="#1466ae" /><text x="2432" y="1677" font-size="11" textLength="180" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">Order Management List and Map</text></a><a href="index.html#ROUTE-ROSTER" data-feature-id="ROUTE-ROSTER" data-date-x="2731" data-start="2027-03-22" aria-label="Route Planning and Roster Management · 2027-03-22 – 2027-04-16 · Forecast · Conditional"><title>Route Planning and Roster Management · 2027-03-22 – 2027-04-16 · Forecast · Conditional
+Verify area and shift requirements, driver availability and downstream generated Run Sheets together.</title><rect x="2731" y="1659" width="286" height="28" rx="8" fill="#1466ae" /><text x="2740" y="1677" font-size="11" textLength="223" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">Route Planning and Roster Management</text></a><a href="index.html#WEB-LIST-SORT" data-feature-id="WEB-LIST-SORT" data-date-x="2731" data-start="2027-03-22" aria-label="Management list sorting and filtering · 2027-03-22 – 2027-04-02 · Forecast · Planned"><title>Management list sorting and filtering · 2027-03-22 – 2027-04-02 · Forecast · Planned
+Show the newest created users, vehicles and drivers first, with meaningful sort and filter controls.</title><rect x="2731" y="1693" width="132" height="28" rx="8" fill="#1466ae" /><text x="2870" y="1711" font-size="11" textLength="229" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Management list sorting and filtering</text></a></g><g data-portfolio-lane="Driver App V2"><rect x="0" y="1769" width="3536" height="152" fill="#FFFFFF" /><rect x="0" y="1769" width="3536" height="152" fill="#24647f" opacity=".085" /><rect x="0" y="1769" width="8" height="152" fill="#24647f" /><line x1="168" x2="168" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="509" x2="509" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="839" x2="839" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="1180" x2="1180" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="1510" x2="1510" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="1851" x2="1851" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="2192" x2="2192" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="2500" x2="2500" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="2841" x2="2841" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><line x1="3171" x2="3171" y1="1769" y2="1921" stroke="#CBD5E1" opacity=".65" /><text x="20" y="1849.0" font-size="12" font-weight="700" fill="#24647f">Driver App V2</text><a href="index.html#APP-IA" data-feature-id="APP-IA" data-date-x="1576" data-start="2026-12-07" aria-label="Driver App information architecture session · 2026-12-07 – 2026-12-11 · Forecast · Awaiting decision"><title>Driver App information architecture session · 2026-12-07 – 2026-12-11 · Forecast · Awaiting decision
+Review Home, GO, navigation, exceptions, delivery history and earlier-stop recovery with drivers. Next decision 2026-12-04.</title><rect x="1576" y="1777" width="55" height="28" rx="8" fill="#24647f" /><text x="1638" y="1795" font-size="11" textLength="267" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Driver App information architecture session</text></a><a href="index.html#APP-HANDOVER" data-feature-id="APP-HANDOVER" data-date-x="1664" data-start="2026-12-15" aria-label="Order redistribution and driver handover research · 2026-12-15 – 2026-12-23 · Forecast · Planned"><title>Order redistribution and driver handover research · 2026-12-15 – 2026-12-23 · Forecast · Planned
+Test how a dispatcher transfers unfinished orders and both drivers see the accepted plan.</title><rect x="1664" y="1811" width="99" height="28" rx="8" fill="#24647f" /><text x="1770" y="1829" font-size="11" textLength="291" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order redistribution and driver handover resea…</text></a><a href="index.html#APP-UT" data-feature-id="APP-UT" data-date-x="1730" data-start="2026-12-21" aria-label="Driver App prototype usability testing · 2026-12-21 – 2026-12-23 · Forecast · Awaiting decision"><title>Driver App prototype usability testing · 2026-12-21 – 2026-12-23 · Forecast · Awaiting decision
+Test the core journey, interrupted routes, proof recovery and guidance on both platforms. Next decision 2026-12-14.</title><rect x="1730" y="1845" width="33" height="28" rx="8" fill="#24647f" /><text x="1770" y="1863" font-size="11" textLength="236" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Driver App prototype usability testing</text></a><a href="index.html#APP-CORE" data-feature-id="APP-CORE" data-date-x="1884" data-start="2027-01-04" aria-label="Core driver journey · 2027-01-04 – 2027-02-19 · Forecast · Planned"><title>Core driver journey · 2027-01-04 – 2027-02-19 · Forecast · Planned
+Validate the existing core driver journey from Home and run selection through GO, stop navigation, scan, proof and history. Reminder and alternate-stop contracts have separate gates.</title><rect x="1884" y="1879" width="517" height="28" rx="8" fill="#24647f" /><text x="1893" y="1897" font-size="11" textLength="118" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">Core driver journey</text></a><a href="index.html#APP-PROOF" data-feature-id="APP-PROOF" data-date-x="2423" data-start="2027-02-22" aria-label="Scanning and proof recovery · 2027-02-22 – 2027-03-19 · Forecast · Conditional"><title>Scanning and proof recovery · 2027-02-22 – 2027-03-19 · Forecast · Conditional
+Recover queued scans, signatures and photos after interruption or reconnect.</title><rect x="2423" y="1777" width="286" height="28" rx="8" fill="#24647f" /><text x="2432" y="1795" font-size="11" textLength="167" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">Scanning and proof recovery</text></a><a href="index.html#APP-TUTORIAL" data-feature-id="APP-TUTORIAL" data-date-x="2731" data-start="2027-03-22" aria-label="Driver tutorial and guided practice · 2027-03-22 – 2027-04-02 · Forecast · Planned"><title>Driver tutorial and guided practice · 2027-03-22 – 2027-04-02 · Forecast · Planned
+Guide the first driver run and let experienced drivers revisit practice.</title><rect x="2731" y="1777" width="132" height="28" rx="8" fill="#24647f" /><text x="2870" y="1795" font-size="11" textLength="217" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Driver tutorial and guided practice</text></a></g><g data-portfolio-lane="V1 AU improvements and operational maintenance"><rect x="0" y="1921" width="3536" height="1104" fill="#FFFFFF" /><rect x="0" y="1921" width="3536" height="1104" fill="#237768" opacity=".085" /><rect x="0" y="1921" width="8" height="1104" fill="#237768" /><line x1="168" x2="168" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="509" x2="509" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="839" x2="839" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="1180" x2="1180" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="1510" x2="1510" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="1851" x2="1851" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="2192" x2="2192" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="2500" x2="2500" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="2841" x2="2841" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><line x1="3171" x2="3171" y1="1921" y2="3025" stroke="#CBD5E1" opacity=".65" /><text x="20" y="2461.0" font-size="12" font-weight="700" fill="#237768">V1 AU improvements and</text><text x="20" y="2477.0" font-size="12" font-weight="700" fill="#237768">operational</text><text x="20" y="2493.0" font-size="12" font-weight="700" fill="#237768">maintenance</text><a href="index.html#AU-63" data-feature-id="AU-63" data-date-x="652" data-start="2026-09-14" aria-label="User account creation · 2026-09-14 – 2026-09-14 · Confirmed · Released"><title>User account creation · 2026-09-14 – 2026-09-14 · Confirmed · Released
+Scoped release recorded on original</title><rect x="652" y="1929" width="11" height="28" rx="5" fill="#237768" /><text x="670" y="1947" font-size="11" textLength="130" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">User account creation</text></a><a href="index.html#AU-74" data-feature-id="AU-74" data-date-x="960" data-start="2026-10-12" aria-label="Driver vehicle information · 2026-10-12 – 2026-10-12 · Confirmed · Released"><title>Driver vehicle information · 2026-10-12 – 2026-10-12 · Confirmed · Released
+Scoped release recorded on original</title><rect x="960" y="1929" width="11" height="28" rx="5" fill="#237768" /><text x="978" y="1947" font-size="11" textLength="161" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Driver vehicle information</text></a><a href="index.html#AU-78" data-feature-id="AU-78" data-date-x="1048" data-start="2026-10-20" aria-label="地址於地圖上呈現錯誤 · 2026-10-20 – 2026-10-20 · Confirmed · Released"><title>地址於地圖上呈現錯誤 · 2026-10-20 – 2026-10-20 · Confirmed · Released
+Scoped release recorded on original</title><rect x="1048" y="1963" width="11" height="28" rx="5" fill="#237768" /><text x="1066" y="1981" font-size="11" textLength="124" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">地址於地圖上呈現錯誤</text></a><a href="index.html#AU-80" data-feature-id="AU-80" data-date-x="1081" data-start="2026-10-23" aria-label="Order import synchronisation · 2026-10-23 – 2026-10-23 · Confirmed · Released"><title>Order import synchronisation · 2026-10-23 – 2026-10-23 · Confirmed · Released
+Scoped release recorded on original</title><rect x="1081" y="1997" width="11" height="28" rx="5" fill="#237768" /><text x="1099" y="2015" font-size="11" textLength="174" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order import synchronisation</text></a><a href="index.html#AU-86" data-feature-id="AU-86" data-date-x="1125" data-start="2026-10-27" aria-label="區經理手動完成司機Runsheet內的訂單-1 · 2026-10-27 – 2026-10-27 · Confirmed · Released"><title>區經理手動完成司機Runsheet內的訂單-1 · 2026-10-27 – 2026-10-27 · Confirmed · Released
+Scoped release recorded on original</title><rect x="1125" y="2031" width="11" height="28" rx="5" fill="#237768" /><text x="1143" y="2049" font-size="11" textLength="223" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">區經理手動完成司機Runsheet內的訂單-1</text></a><a href="index.html#AU-122" data-feature-id="AU-122" data-date-x="1356" data-start="2026-11-17" aria-label="Driver Shift 卡在AM1 · 2026-11-17 – 2026-11-17 · Confirmed · Released"><title>Driver Shift 卡在AM1 · 2026-11-17 – 2026-11-17 · Confirmed · Released
+Scoped release recorded on original</title><rect x="1356" y="1929" width="11" height="28" rx="5" fill="#237768" /><text x="1374" y="1947" font-size="11" textLength="124" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Driver Shift 卡在AM1</text></a><a href="index.html#V1-NOV27" data-feature-id="V1-NOV27" data-date-x="1466" data-start="2026-11-27" aria-label="Fleet Web November release · 2026-11-27 – 2026-11-27 · Confirmed · Released"><title>Fleet Web November release · 2026-11-27 – 2026-11-27 · Confirmed · Released
+Transfer to Fleet, report and label readback, warehouse selection and verified login updates.</title><rect x="1466" y="1963" width="11" height="28" rx="5" fill="#237768" /><text x="1484" y="1981" font-size="11" textLength="161" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Fleet Web November release</text></a><a href="index.html#AU-154" data-feature-id="AU-154" data-date-x="1488" data-start="2026-11-29" aria-label="Reschedule orders and cancel a run sheet · 2026-11-29 – 2026-11-29 · Confirmed · Released"><title>Reschedule orders and cancel a run sheet · 2026-11-29 – 2026-11-29 · Confirmed · Released
+Scoped release recorded on original</title><rect x="1488" y="1997" width="11" height="28" rx="5" fill="#237768" /><text x="1506" y="2015" font-size="11" textLength="248" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Reschedule orders and cancel a run sheet</text></a><a href="index.html#AU-112" data-feature-id="AU-112" data-date-x="1521" data-start="2026-12-02" aria-label="班表編輯 · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>班表編輯 · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="1929" width="88" height="28" rx="8" fill="#237768" /><text x="1530" y="1947" font-size="11" textLength="50" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">班表編輯</text></a><a href="index.html#AU-12" data-feature-id="AU-12" data-date-x="1521" data-start="2026-12-02" aria-label="ETA與延誤率 · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>ETA與延誤率 · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2031" width="88" height="28" rx="8" fill="#237768" /><text x="1530" y="2049" font-size="11" textLength="68" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">ETA與延誤率</text></a><a href="index.html#AU-118" data-feature-id="AU-118" data-date-x="1521" data-start="2026-12-02" aria-label="Create Order · 2026-12-02 – 2026-12-09 · Forecast · In progress"><title>Create Order · 2026-12-02 – 2026-12-09 · Forecast · In progress
+Candidate preparation · Dependency: Review/import API and accepted review flow. Equal planning priority with Express Dispatch; each can advance when its own dependencies clear. Next review 2026-12-04.</title><rect x="1521" y="2065" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2083" font-size="11" textLength="74" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Create Order</text></a><a href="index.html#AU-133" data-feature-id="AU-133" data-date-x="1521" data-start="2026-12-02" aria-label="User unable to login · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>User unable to login · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2099" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2117" font-size="11" textLength="124" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">User unable to login</text></a><a href="index.html#AU-148" data-feature-id="AU-148" data-date-x="1521" data-start="2026-12-02" aria-label="使用者無法Log in網站 · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>使用者無法Log in網站 · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2133" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2151" font-size="11" textLength="124" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">使用者無法Log in網站</text></a><a href="index.html#AU-82" data-feature-id="AU-82" data-date-x="1521" data-start="2026-12-02" aria-label="Order Management UX調整 · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Order Management UX調整 · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest · Dependency: Acknowledged assignment receipts and lock events. Next review 2026-12-04.</title><rect x="1521" y="2167" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2185" font-size="11" textLength="143" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order Management UX調整</text></a><a href="index.html#AU-102" data-feature-id="AU-102" data-date-x="1521" data-start="2026-12-02" aria-label="UX- OM_ 多名司機指派訂單 · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>UX- OM_ 多名司機指派訂單 · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest · Dependency: Assignment receipt and List/Map synchronisation. Next review 2026-12-04.</title><rect x="1521" y="2201" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2219" font-size="11" textLength="149" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">UX- OM_ 多名司機指派訂單</text></a><a href="index.html#AU-111" data-feature-id="AU-111" data-date-x="1521" data-start="2026-12-02" aria-label="小米手機的導航資訊loading · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>小米手機的導航資訊loading · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2235" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2253" font-size="11" textLength="155" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">小米手機的導航資訊loading</text></a><a href="index.html#AU-117" data-feature-id="AU-117" data-date-x="1521" data-start="2026-12-02" aria-label="Order Management - 批次指派 · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Order Management - 批次指派 · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2269" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2287" font-size="11" textLength="167" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order Management - 批次指派</text></a><a href="index.html#AU-126" data-feature-id="AU-126" data-date-x="1521" data-start="2026-12-02" aria-label="App- Pending Data upload failed · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>App- Pending Data upload failed · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2303" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2321" font-size="11" textLength="192" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">App- Pending Data upload failed</text></a><a href="index.html#V1-OM-RETEST" data-feature-id="V1-OM-RETEST" data-date-x="1521" data-start="2026-12-02" aria-label="Order assignment and lock retest · 2026-12-02 – 2026-12-09 · Target · In verification"><title>Order assignment and lock retest · 2026-12-02 – 2026-12-09 · Target · In verification
+Verify independent assignments, conflicting edits and reconnect on the candidate build.</title><rect x="1521" y="2337" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2355" font-size="11" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order assignment and lock retest</text></a><a href="index.html#AU-141" data-feature-id="AU-141" data-date-x="1521" data-start="2026-12-02" aria-label="Order Management assignment error · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Order Management assignment error · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2371" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2389" font-size="11" textLength="205" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order Management assignment error</text></a><a href="index.html#V1-REPORT-REVIEW" data-feature-id="V1-REPORT-REVIEW" data-date-x="1521" data-start="2026-12-02" aria-label="Driver reporting compatibility review · 2026-12-02 – 2026-12-09 · Forecast · In verification"><title>Driver reporting compatibility review · 2026-12-02 – 2026-12-09 · Forecast · In verification
+Verify the existing reporting and map flow across Web and both driver apps.</title><rect x="1521" y="2405" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2423" font-size="11" textLength="229" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Driver reporting compatibility review</text></a><a href="index.html#AU-143" data-feature-id="AU-143" data-date-x="1521" data-start="2026-12-02" aria-label="Run sheet editing and assignment locks · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Run sheet editing and assignment locks · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest · Dependency: Lock expiry and delayed events. Next review 2026-12-04.</title><rect x="1521" y="2439" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2457" font-size="11" textLength="236" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Run sheet editing and assignment locks</text></a><a href="index.html#AU-130" data-feature-id="AU-130" data-date-x="1521" data-start="2026-12-02" aria-label="Android scan details and order navigation · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Android scan details and order navigation · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2473" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2491" font-size="11" textLength="254" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Android scan details and order navigation</text></a><a href="index.html#AU-135" data-feature-id="AU-135" data-date-x="1521" data-start="2026-12-02" aria-label="Delivery location and exception reporting · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Delivery location and exception reporting · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest Next review 2026-12-04.</title><rect x="1521" y="2507" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2525" font-size="11" textLength="254" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Delivery location and exception reporting</text></a><a href="index.html#AU-127" data-feature-id="AU-127" data-date-x="1521" data-start="2026-12-02" aria-label="Order Management Locked and unable to edit · 2026-12-02 – 2026-12-09 · Forecast · Verifying"><title>Order Management Locked and unable to edit · 2026-12-02 – 2026-12-09 · Forecast · Verifying
+QA / retest · Dependency: Lock expiry and delayed events. Next review 2026-12-04.</title><rect x="1521" y="2541" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2559" font-size="11" textLength="260" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Order Management Locked and unable to edit</text></a><a href="index.html#AU-149" data-feature-id="AU-149" data-date-x="1521" data-start="2026-12-02" aria-label="App - Contact Branch SOM/ Customer Service via App · 2026-12-02 – 2026-12-09 · Forecast · In progress"><title>App - Contact Branch SOM/ Customer Service via App · 2026-12-02 – 2026-12-09 · Forecast · In progress
+Candidate preparation · Dependency: Fleet phone in the driver dashboard and authorised editing. Next review 2026-12-07.</title><rect x="1521" y="2575" width="88" height="28" rx="8" fill="#237768" /><text x="1616" y="2593" font-size="11" textLength="291" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">App - Contact Branch SOM/ Customer Service via…</text></a><a href="index.html#AU-123" data-feature-id="AU-123" data-date-x="1543" data-start="2026-12-04" aria-label="App- UI掃描未正常觸發 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>App- UI掃描未正常觸發 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2609" width="165" height="28" rx="8" fill="#237768" /><text x="1552" y="2627" font-size="11" textLength="130" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">App- UI掃描未正常觸發</text></a><a href="index.html#AU-145" data-feature-id="AU-145" data-date-x="1543" data-start="2026-12-04" aria-label="司機GPS路線追蹤 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>司機GPS路線追蹤 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2643" width="165" height="28" rx="8" fill="#237768" /><text x="1552" y="2661" font-size="11" textLength="93" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">司機GPS路線追蹤</text></a><a href="index.html#AU-36" data-feature-id="AU-36" data-date-x="1543" data-start="2026-12-04" aria-label="網站 - 使用到一半被登出 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>網站 - 使用到一半被登出 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2677" width="165" height="28" rx="8" fill="#237768" /><text x="1552" y="2695" font-size="11" textLength="143" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">網站 - 使用到一半被登出</text></a><a href="index.html#AU-41" data-feature-id="AU-41" data-date-x="1543" data-start="2026-12-04" aria-label="RA訂單並未顯示客人地址 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>RA訂單並未顯示客人地址 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2711" width="165" height="28" rx="8" fill="#237768" /><text x="1552" y="2729" font-size="11" textLength="136" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#FFFFFF">RA訂單並未顯示客人地址</text></a><a href="index.html#AU-83" data-feature-id="AU-83" data-date-x="1543" data-start="2026-12-04" aria-label="Notification沒有做好分類 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>Notification沒有做好分類 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2745" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2763" font-size="11" textLength="149" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Notification沒有做好分類</text></a><a href="index.html#AU-115" data-feature-id="AU-115" data-date-x="1543" data-start="2026-12-04" aria-label="已完成的班表並未同步到網站 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>已完成的班表並未同步到網站 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest · Dependency: Return choice persistence and unfinished-run trigger. Next review 2026-12-07.</title><rect x="1543" y="2779" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2797" font-size="11" textLength="161" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">已完成的班表並未同步到網站</text></a><a href="index.html#AU-128" data-feature-id="AU-128" data-date-x="1543" data-start="2026-12-04" aria-label="網頁建立司機帳戶無法選擇集貨倉 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>網頁建立司機帳戶無法選擇集貨倉 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2813" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2831" font-size="11" textLength="186" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">網頁建立司機帳戶無法選擇集貨倉</text></a><a href="index.html#AU-140" data-feature-id="AU-140" data-date-x="1543" data-start="2026-12-04" aria-label="GPS定位資訊尚未即時 (需確認log) · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>GPS定位資訊尚未即時 (需確認log) · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2847" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2865" font-size="11" textLength="192" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">GPS定位資訊尚未即時 (需確認log)</text></a><a href="index.html#AU-124" data-feature-id="AU-124" data-date-x="1543" data-start="2026-12-04" aria-label="Plan Time計算邏輯/ Shift Overrun · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>Plan Time計算邏輯/ Shift Overrun · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2881" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2899" font-size="11" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Plan Time計算邏輯/ Shift Overrun</text></a><a href="index.html#AU-131" data-feature-id="AU-131" data-date-x="1543" data-start="2026-12-04" aria-label="測試需求：RA訂單似乎沒有正確掃描 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>測試需求：RA訂單似乎沒有正確掃描 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2915" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2933" font-size="11" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">測試需求：RA訂單似乎沒有正確掃描</text></a><a href="index.html#AU-125" data-feature-id="AU-125" data-date-x="1543" data-start="2026-12-04" aria-label="Unallocated Order - 多訂單選取/指派 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>Unallocated Order - 多訂單選取/指派 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest · Dependency: Reservation and assignment acceptance. Next review 2026-12-07.</title><rect x="1543" y="2949" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="2967" font-size="11" textLength="217" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Unallocated Order - 多訂單選取/指派</text></a><a href="index.html#AU-142" data-feature-id="AU-142" data-date-x="1543" data-start="2026-12-04" aria-label="RunSheet 訂單在order被全數移除後須自動刪除 · 2026-12-04 – 2026-12-18 · Forecast · Verifying"><title>RunSheet 訂單在order被全數移除後須自動刪除 · 2026-12-04 – 2026-12-18 · Forecast · Verifying
+QA / retest Next review 2026-12-07.</title><rect x="1543" y="2983" width="165" height="28" rx="8" fill="#237768" /><text x="1715" y="3001" font-size="11" textLength="260" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">RunSheet 訂單在order被全數移除後須自動刪除</text></a></g><g data-portfolio-lane="QA, analytics and release readiness"><rect x="0" y="3025" width="3536" height="186" fill="#FFFFFF" /><rect x="0" y="3025" width="3536" height="186" fill="#775089" opacity=".085" /><rect x="0" y="3025" width="8" height="186" fill="#775089" /><line x1="168" x2="168" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="509" x2="509" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="839" x2="839" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="1180" x2="1180" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="1510" x2="1510" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="1851" x2="1851" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="2192" x2="2192" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="2500" x2="2500" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="2841" x2="2841" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><line x1="3171" x2="3171" y1="3025" y2="3211" stroke="#CBD5E1" opacity=".65" /><text x="20" y="3114.0" font-size="12" font-weight="700" fill="#775089">QA, analytics and</text><text x="20" y="3130.0" font-size="12" font-weight="700" fill="#775089">release readiness</text><a href="index.html#QA-GA4" data-feature-id="QA-GA4" data-date-x="1521" data-start="2026-12-02" aria-label="Web and App analytics validation · 2026-12-02 – 2026-12-09 · Target · In verification"><title>Web and App analytics validation · 2026-12-02 – 2026-12-09 · Target · In verification
+Match supported flows to events, parameters and daily analytics exports in the candidate build.</title><rect x="1521" y="3033" width="88" height="28" rx="8" fill="#775089" /><text x="1616" y="3051" font-size="11" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Web and App analytics validation</text></a><a href="index.html#QA-REGRESSION" data-feature-id="QA-REGRESSION" data-date-x="1521" data-start="2026-12-02" aria-label="Web regression and real-device App regression · 2026-12-02 – 2026-12-09 · Target · In verification"><title>Web regression and real-device App regression · 2026-12-02 – 2026-12-09 · Target · In verification
+Retest changed flows on both mobile platforms and the Web release candidate.</title><rect x="1521" y="3067" width="88" height="28" rx="8" fill="#775089" /><text x="1616" y="3085" font-size="11" textLength="279" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Web regression and real-device App regression</text></a><a href="index.html#DEC-READY" data-feature-id="DEC-READY" data-date-x="1543" data-start="2026-12-04" aria-label="Engineering readiness checkpoint · 2026-12-04 – 2026-12-04 · Confirmed · Scheduled"><title>Engineering readiness checkpoint · 2026-12-04 – 2026-12-04 · Confirmed · Scheduled
+Review changes, evidence gaps and the candidate manifest.</title><rect x="1543" y="3101" width="11" height="28" rx="5" fill="#775089" /><text x="1561" y="3119" font-size="11" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Engineering readiness checkpoint</text></a><a href="index.html#DEC-FREEZE" data-feature-id="DEC-FREEZE" data-date-x="1598" data-start="2026-12-09" aria-label="Independent QA and scope freeze · 2026-12-09 – 2026-12-09 · Confirmed · Scheduled"><title>Independent QA and scope freeze · 2026-12-09 – 2026-12-09 · Confirmed · Scheduled
+Freeze the tested manifest with deferred items recorded.</title><rect x="1598" y="3135" width="11" height="28" rx="5" fill="#775089" /><text x="1616" y="3153" font-size="11" textLength="192" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Independent QA and scope freeze</text></a><a href="index.html#DEC-RC" data-feature-id="DEC-RC" data-date-x="1620" data-start="2026-12-11" aria-label="December release candidate · 2026-12-11 – 2026-12-11 · Target · Conditional"><title>December release candidate · 2026-12-11 – 2026-12-11 · Target · Conditional
+Review the frozen build, rollback plan and production approval.</title><rect x="1620" y="3169" width="11" height="28" rx="5" fill="#775089" /><text x="1638" y="3187" font-size="11" textLength="161" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">December release candidate</text></a><a href="index.html#HOLIDAY-CYCLE" data-feature-id="HOLIDAY-CYCLE" data-date-x="1774" data-start="2026-12-25" aria-label="Holiday release window · 2026-12-25 – 2026-12-25 · Target · Awaiting decision"><title>Holiday release window · 2026-12-25 – 2026-12-25 · Target · Awaiting decision
+Review approved scope and on-call availability for the next cycle. Next decision 2026-12-11.</title><rect x="1774" y="3101" width="11" height="28" rx="5" fill="#775089" /><text x="1792" y="3119" font-size="11" textLength="136" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Holiday release window</text></a><a href="index.html#JAN-CYCLE" data-feature-id="JAN-CYCLE" data-date-x="1928" data-start="2027-01-08" aria-label="January release window · 2027-01-08 – 2027-01-08 · Target · Conditional"><title>January release window · 2027-01-08 – 2027-01-08 · Target · Conditional
+Carry forward only independently tested and approved maintenance.</title><rect x="1928" y="3033" width="11" height="28" rx="5" fill="#775089" /><text x="1946" y="3051" font-size="11" textLength="136" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">January release window</text></a><a href="index.html#V2-UAT" data-feature-id="V2-UAT" data-date-x="3193" data-start="2027-05-03" aria-label="Independent UAT and scope freeze · 2027-05-03 – 2027-05-14 · Forecast · Conditional"><title>Independent UAT and scope freeze · 2027-05-03 – 2027-05-14 · Forecast · Conditional
+Execute regional acceptance, resolve blocking defects and freeze the release manifest.</title><rect x="3193" y="3033" width="132" height="28" rx="8" fill="#775089" /><text x="2988" y="3051" font-size="11" textLength="198" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Independent UAT and scope freeze</text></a><a href="index.html#V2-INTEGRATION" data-feature-id="V2-INTEGRATION" data-date-x="3039" data-start="2027-04-19" aria-label="Web, API and driver integration · 2027-04-19 – 2027-04-29 · Forecast · Conditional"><title>Web, API and driver integration · 2027-04-19 – 2027-04-29 · Forecast · Conditional
+Run end-to-end jobs against the integrated builds and preserve evidence through reconnect.</title><rect x="3039" y="3067" width="121" height="28" rx="8" fill="#775089" /><text x="3167" y="3085" font-size="11" textLength="192" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">Web, API and driver integration</text></a><a href="index.html#V2-RELEASE" data-feature-id="V2-RELEASE" data-date-x="3347" data-start="2027-05-17" aria-label="May V2 release target · 2027-05-17 – 2027-05-28 · Forecast · Conditional"><title>May V2 release target · 2027-05-17 – 2027-05-28 · Forecast · Conditional
+Approve a coherent release, verify production and monitor the real driver and dispatcher journeys.</title><rect x="3347" y="3101" width="132" height="28" rx="8" fill="#775089" /><text x="3210" y="3119" font-size="11" textLength="130" lengthAdjust="spacingAndGlyphs" font-weight="600" fill="#172B3A">May V2 release target</text></a></g><g id="portfolio-today" transform="translate(1521 0)" data-origin="2026-08-01" data-axis-left="168" data-day-width="11" pointer-events="none"><line x1="0" x2="0" y1="1305" y2="3211" stroke="#C2410C" stroke-dasharray="4 4" /><circle cx="0" cy="1305" r="4" fill="#C2410C" /><text x="6" y="1298" font-size="11" fill="#9A3412" font-weight="700">As of 02 Dec 2026</text></g></g></svg>

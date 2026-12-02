@@ -14,7 +14,7 @@ class RoadmapTest(unittest.TestCase):
 
     def test_published_bytes(self):
         build.validate(self.model)
-        for root, prefix in [(build.ROOT, ''), (build.ROOT/'v1.9', '../')]:
+        for root, prefix in [(build.ROOT, ''), (build.ROOT/'v1.10', '../')]:
             self.assertEqual((root/'index.html').read_text(), build.page(self.model, prefix+'v1.5/index.html'))
             self.assertEqual((root/'jira-milestones.svg').read_text(), build.chart(self.model))
             ElementTree.parse(root/'jira-milestones.svg')

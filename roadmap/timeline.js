@@ -35,6 +35,101 @@ options('surface', [...new Set(features.flatMap(x => x.surfaces))].sort(), 'All 
 options('priority', [...new Set(features.map(x => x.priority))].sort(), 'All priorities');
 options('engineering', ['P0','P1','P2','Unrated'], 'All priorities');
 options('status', [...new Set(features.map(x => x.status))].sort(), 'All statuses');
+function releaseWindow(item) {
+  if (!item.release) return 'Unscheduled';
+  if (item.release.startsWith('May 2027')) return 'May 2027';
+  return item.release.slice(0,10);
+}
+options('release', [...new Set(features.map(releaseWindow))].sort(), 'All releases');
+const portfolioChart = get('portfolio-chart');
+const tip = get('portfolio-tip');
+const dayMarker = portfolioChart.querySelector('#portfolio-today');
+if (dayMarker) {
+  const origin = parseDate(dayMarker.getAttribute('data-origin'));
+  const pixelsPerDay = Number(dayMarker.getAttribute('data-day-width'));
+  const left = Number(dayMarker.getAttribute('data-axis-left'));
+  if (today >= origin && today < last) {
+    dayMarker.setAttribute('transform', 'translate('+(left+(today-origin)/day*pixelsPerDay)+' 0)');
+    dayMarker.querySelector('text').textContent = 'Today · '+shortDate(today);
+  } else {
+    dayMarker.setAttribute('display','none');
+  }
+}
+for (const feature of portfolioChart.querySelectorAll('[data-tip]')) {
+  feature.setAttribute('tabindex','0');
+  feature.setAttribute('aria-label',JSON.parse(feature.getAttribute('data-tip')).name);
+}
+function scrollPortfolio(x, y) {
+  const svg = portfolioChart.querySelector('svg');
+  const scale = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width;
+  portfolioChart.scrollTo({left:Math.max(0,x*scale-12),top:Math.max(0,y*scale-8)});
+}
+function jumpToScope() {
+  const group = portfolioChart.querySelector('#current-scope');
+  if (!(group instanceof SVGGraphicsElement)) return;
+  const matches = Array.from(portfolioChart.querySelectorAll('[data-feature-id]:not([data-filtered-out])'));
+  if (!matches.length) {
+    get('chart-title').focus();
+    return;
+  }
+  const filtered = select('release').value || queryBox.value || select('lane').value || select('surface').value || select('priority').value || select('engineering').value || select('status').value || queueOrder;
+  const svgRect = portfolioChart.querySelector('svg').getBoundingClientRect();
+  const mark = matches[0].getBoundingClientRect();
+  if (filtered) {
+    portfolioChart.scrollTo({left:Math.max(0,mark.left-svgRect.left-32),top:Math.max(0,mark.top-svgRect.top-65)});
+  } else {
+    const origin = dayMarker ? parseDate(dayMarker.getAttribute('data-origin')) : first;
+    const left = dayMarker ? Number(dayMarker.getAttribute('data-axis-left')) + (first-origin)/day*Number(dayMarker.getAttribute('data-day-width')) : 0;
+    scrollPortfolio(left-40,group.getBBox().y);
+  }
+}
+get('scope-jump').onclick=jumpToScope;
+get('snapshot-jump').onclick=()=>scrollPortfolio(0,0);
+get('fit').onclick=()=>{
+  const fit=portfolioChart.classList.toggle('fit');
+  get('fit').setAttribute('aria-pressed',String(fit));
+  if (fit) scrollPortfolio(0,0);
+};
+function tooltip(event) {
+  if (!(event.target instanceof Element)) return;
+  const feature = event.target.closest('[data-tip],[data-feature-id]');
+  if (!feature) {tip.hidden=true;return;}
+  const id = feature.getAttribute('data-feature-id');
+  const item = byId.get(id);
+  const raw = feature.getAttribute('data-tip');
+  let description;
+  if (item) {
+    description = [item.title, item.start+' – '+item.finish, item.status+' · '+item.confidence, item.scope];
+  } else if (raw) {
+    const archive = JSON.parse(raw);
+    description = [archive.name, 'v1.5 · '+archive.span, ...(archive.rows||[]).map(r=>r.join(' · '))];
+  } else return;
+  tip.textContent=description.filter(Boolean).join('\n');
+  tip.hidden=false;
+  const bounds=feature.getBoundingClientRect();
+  const x=event.clientX ?? Math.max(0,bounds.left);
+  const y=event.clientY ?? Math.max(0,bounds.top);
+  tip.style.left=Math.max(8,Math.min(x+14,innerWidth-tip.offsetWidth-8))+'px';
+  tip.style.top=Math.max(8,Math.min(y+14,innerHeight-tip.offsetHeight-8))+'px';
+}
+portfolioChart.addEventListener('pointermove',tooltip);
+portfolioChart.addEventListener('focusin',tooltip);
+portfolioChart.addEventListener('pointerleave',()=>{tip.hidden=true;});
+portfolioChart.addEventListener('focusout',()=>{tip.hidden=true;});
+portfolioChart.addEventListener('scroll',()=>{tip.hidden=true;});
+portfolioChart.addEventListener('click',event=>{
+  if (!(event.target instanceof Element)) return;
+  const feature=event.target.closest('[data-feature-id]');
+  if (feature) {
+    tip.hidden=true;
+    const id=feature.getAttribute('data-feature-id');
+    if (location.hash==='#'+id) reveal();
+    return;
+  }
+  tooltip(event);
+});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')tip.hidden=true;});
+select('release').addEventListener('change',()=>{render();if(select('release').value)jumpToScope();});
 function windowBounds() {
   const start = weekly ? first + weekPage*28*day : first;
   return [start, weekly ? Math.min(last,start+28*day) : last];
@@ -155,13 +250,18 @@ function render() {
   get('monthly').setAttribute('aria-pressed',String(!weekly));
   get('weekly').setAttribute('aria-pressed',String(weekly));
   const query = queryBox.value.toLowerCase().trim();
-  const visible = features.filter(x => (!queueOrder || x.id.startsWith('AU-')) && (!select('lane').value || x.lane===select('lane').value) &&
+  const visible = features.filter(x => (!select('release').value || releaseWindow(x)===select('release').value) && (!queueOrder || x.id.startsWith('AU-')) && (!select('lane').value || x.lane===select('lane').value) &&
     (!select('surface').value || x.surfaces.includes(select('surface').value)) &&
     (!select('priority').value || x.priority===select('priority').value) &&
     (!select('engineering').value || x.engineeringPriority.split(', ').includes(select('engineering').value)) &&
     (!select('status').value || x.status===select('status').value) &&
     (!query || (x.title+' '+x.id+' '+x.group+' '+(typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(x.id) : '')).toLowerCase().includes(query)));
   get('count').textContent = visible.length+' of '+features.length+' records';
+  const visibleIds = new Set(visible.map(x=>x.id));
+  portfolioChart.classList.toggle('week-grid',weekly);
+  for (const bar of portfolioChart.querySelectorAll('[data-feature-id]')) {
+    bar.toggleAttribute('data-filtered-out',!visibleIds.has(bar.getAttribute('data-feature-id')));
+  }
   const filtered = visible.length!==features.length;
   get('queue').setAttribute('aria-pressed',String(queueOrder));
   const timeline = get('timeline');
@@ -209,7 +309,7 @@ function reveal() {
   feature.scrollIntoView({block:'center'});
 }
 filters.addEventListener('input',render);
-filters.addEventListener('reset',()=>{queueOrder=false;queueMicrotask(render);});
+filters.addEventListener('reset',()=>{queueOrder=false;select('release').value='';queueMicrotask(render);});
 get('queue').onclick=()=>{queueOrder=!queueOrder;render();};
 get('monthly').onclick = () => {weekly=false;render();};
 get('weekly').onclick = () => {weekly=true;render();};

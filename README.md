@@ -1,8 +1,8 @@
 # HOLIEN milestones
 
-[Current SenditGo delivery roadmap](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/) · [December planning snapshot](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/v1.9/) · [September portfolio](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/v1.5/)
+[Current portfolio Gantt](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/) · [Portfolio with December–May scope](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/v1.10/) · [December planning snapshot](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/v1.9/) · [September portfolio](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/v1.5/)
 
-The current plan runs through May 2027. Monthly and weekly views share the same dates. Select a lane, release package and feature for its scope, status and dependencies. The AU queue orders comparable requests by their original submission time. Release gates distinguish targets and forecasts from completed activity.
+The current chart preserves the v1.5 portfolio baseline and extends its calendar through May 2027. Select **December–May scope** to jump to SenditGo delivery. Undated items remain available in the feature register. Monthly and weekly views share the same dates. Select a lane, release package and feature for its scope, status and dependencies. The AU queue orders comparable requests by their original submission time. Release gates distinguish targets and forecasts from completed activity.
 
 ## Update the roadmap
 

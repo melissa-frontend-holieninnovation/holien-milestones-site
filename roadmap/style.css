@@ -24,3 +24,16 @@ footer{font-size:12px;border-top:1px solid #dce4eb;padding-top:10px}.empty{paddi
 .secondary>summary{font-size:17px;font-weight:650}.cycle-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid #dae3e9;margin-top:10px}.cycle-list article{border:1px solid #e2e9ee}
 
 label{min-width:0}select{width:100%} @media(max-width:760px){header{display:block}.period{text-align:left;max-width:none;margin-top:6px}.period br{display:none}.period small{margin-left:6px}}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;clip-path:inset(50%);overflow:hidden}
+main{width:auto;max-width:none;margin:0 16px}
+.portfolio-tools{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #e5e7eb}
+.portfolio-tools>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.portfolio-tools button{min-height:30px;font-size:13px}.release-filter{display:flex;align-items:center;gap:5px}.release-filter select{width:auto;min-height:30px}
+.portfolio-chart{height:min(80vh,1050px);overflow:auto;background:white;overscroll-behavior:contain;position:relative;border-bottom:1px solid #e5e7eb;scrollbar-color:#a5b1ba #f3f5f6}
+.portfolio-chart>svg{display:block;max-width:none}.portfolio-chart.fit>svg{width:100%;height:auto}
+.portfolio-chart .feat{cursor:pointer}.portfolio-chart .feat:hover .work,.portfolio-chart a:focus-visible rect{filter:brightness(.88)}
+.portfolio-chart.week-grid .portfolio-weeks{display:inline}.portfolio-chart [data-filtered-out]{display:none}
+.portfolio-caption{font-size:12px;color:#536777;padding:7px 0}
+#portfolio-tip{position:fixed;z-index:5;max-width:min(340px,calc(100vw - 24px));max-height:70vh;overflow:auto;color:#f9fafb;background:#111827;border-radius:9px;padding:10px 13px;box-shadow:0 8px 24px #0003;font:12px/1.45 Inter,Helvetica,Arial,sans-serif;white-space:pre-line;pointer-events:none}
+@media(max-width:760px){main{margin:0 10px}.portfolio-tools{font-size:12px}.portfolio-tools>div{gap:6px}.portfolio-chart{height:72vh}.portfolio-caption{font-size:11px}}
