@@ -7,7 +7,7 @@
     "Web visual migration",
     "Web V2",
     "Driver App V2",
-    "Operational improvements",
+    "Operational enhancements",
     "Analytics and rollout"
   ],
   "colors": [
@@ -417,7 +417,7 @@
     {
       "id": "ASSIGN-DATE",
       "title": "Future-date order assignment",
-      "lane": "Operational improvements",
+      "lane": "Operational enhancements",
       "group": "Order operations",
       "surfaces": [
         "Web"
@@ -484,7 +484,7 @@
     {
       "id": "FLEET-NOTIFICATIONS",
       "title": "Notifications filtered by fleet",
-      "lane": "Operational improvements",
+      "lane": "Operational enhancements",
       "group": "Order operations",
       "surfaces": [
         "Web"
@@ -615,7 +615,7 @@
     {
       "id": "DELIVERY-REPORTING",
       "title": "Delivery reporting verification",
-      "lane": "Operational improvements",
+      "lane": "Operational enhancements",
       "group": "Verification follow-up",
       "surfaces": [
         "Web"
@@ -677,7 +677,7 @@
     {
       "id": "DRIVER-REPORTING",
       "title": "Driver reporting verification",
-      "lane": "Operational improvements",
+      "lane": "Operational enhancements",
       "group": "Verification follow-up",
       "surfaces": [
         "Web",
@@ -1004,7 +1004,7 @@
     {
       "id": "RETURN-ADDRESS",
       "title": "Return-order address display",
-      "lane": "Operational improvements",
+      "lane": "Operational enhancements",
       "group": "Order operations",
       "surfaces": [
         "Web"
@@ -1071,7 +1071,7 @@
     {
       "id": "EMPTY-RUN-CLEANUP",
       "title": "Empty Run Sheet handling",
-      "lane": "Operational improvements",
+      "lane": "Operational enhancements",
       "group": "Order operations",
       "surfaces": [
         "Web"
@@ -1547,7 +1547,7 @@
       "confidence": "Target",
       "release": "2027-03-05",
       "actual": "",
-      "scope": "Improve navigation recovery when addresses change, and location visibility.",
+      "scope": "Enhance navigation recovery after address changes and optimise location visibility.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
@@ -1947,7 +1947,7 @@
       "confidence": "Target",
       "release": "2027-04-16",
       "actual": "",
-      "scope": "Improve continuous list navigation.",
+      "scope": "Optimise continuous list navigation.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",

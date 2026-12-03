@@ -34,4 +34,12 @@ assert.equal(model.features.filter(f=>f.timeline?.visibility==='active').length,
 assert.ok(read('timeline.js').includes('new Option(tx(value), value)'),'Filter values stay canonical');
 assert.ok(read('timeline.js').includes('window.roadmapLocale?.zh(source)'),'Search uses both languages');
 assert.ok(read('template.html').includes('{{locale}}'),'Rebuild preserves localization');
+// Product copy must use enhancement / optimisation terminology.
+const discouraged = /\bimprov(?:e(?:s|d|ment(?:s)?)?|ing)\b/i;
+for (const name of ['schedule.json','locale.js','template.html','timeline.js','../index.html','../jira-milestones.svg']) {
+  assert.ok(!discouraged.test(read(name)), 'Use enhance or optimise in current roadmap copy: '+name);
+}
+assert.equal(zh('Operational enhancements'),'營運功能強化');
+assert.equal(zh('Enhance navigation recovery after address changes and optimise location visibility.'),'強化地址變更後的導航復原，並最佳化定位資訊顯示。');
+assert.equal(zh('Optimise continuous list navigation.'),'最佳化連續清單的瀏覽操作。');
 console.log('Locale and schedule parity checks passed.');

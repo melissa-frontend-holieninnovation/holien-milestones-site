@@ -191,8 +191,8 @@ const pairs=[
     "司機 App V2"
   ],
   [
-    "Operational improvements",
-    "營運功能改善"
+    "Operational enhancements",
+    "營運功能強化"
   ],
   [
     "Analytics and rollout",
@@ -491,8 +491,8 @@ const pairs=[
     "司機導航與定位"
   ],
   [
-    "Improve navigation recovery when addresses change, and location visibility.",
-    "改善地址變更後的導航復原及定位資訊顯示。"
+    "Enhance navigation recovery after address changes and optimise location visibility.",
+    "強化地址變更後的導航復原，並最佳化定位資訊顯示。"
   ],
   [
     "Route Planning and Roster Management",
@@ -547,8 +547,8 @@ const pairs=[
     "連續清單"
   ],
   [
-    "Improve continuous list navigation.",
-    "改善連續清單的瀏覽操作。"
+    "Optimise continuous list navigation.",
+    "最佳化連續清單的瀏覽操作。"
   ],
   [
     "Management list sorting and filtering",
