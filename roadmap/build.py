@@ -10,8 +10,43 @@ from portfolio import render
 
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
-FIELDS = {'id', 'title', 'lane', 'group', 'surfaces', 'priority', 'engineeringPriority', 'urgency', 'status', 'start', 'finish', 'confidence', 'release', 'actual', 'scope', 'dependencies'}
-PLAN_FIELDS = {'queueRank', 'resourcePool', 'workType', 'estimateBasis', 'readiness', 'scheduledVia', 'reportedAt', 'checkpoint', 'startSession', 'endSession', 'capacityUnits'}
+FIELDS = {'id', 'title', 'lane', 'group', 'surfaces', 'status', 'start', 'finish', 'confidence', 'release', 'actual', 'scope', 'dependencies'}
+TIMELINE_POINTS = {'start', 'decisionReview', 'designReady', 'apiReady', 'apiNeededBy', 'implementationStart', 'webAppReady', 'testingFinish', 'release', 'targetRelease'}
+TIMELINE_CONFIDENCE = {'Actual', 'Confirmed', 'Target', 'Forecast', 'TBD', 'Not required'}
+
+
+def validate_timeline(row, by_id):
+    timeline = row.get('timeline')
+    if timeline is None:
+        return
+    if not isinstance(timeline, dict) or set(timeline) - (TIMELINE_POINTS | {'visibility', 'relatedIds', 'note'}):
+        raise ValueError(f'Unexpected feature timeline fields: {row["id"]}')
+    if timeline.get('visibility') not in {'active', 'history', 'deferred', 'supporting'}:
+        raise ValueError(f'Invalid timeline visibility: {row["id"]}')
+    if not isinstance(timeline.get('note', ''), str) or not isinstance(timeline.get('relatedIds', []), list):
+        raise ValueError(f'Invalid timeline evidence: {row["id"]}')
+    for linked in timeline.get('relatedIds', []):
+        if linked not in by_id:
+            raise ValueError(f'Unknown timeline evidence: {row["id"]} → {linked}')
+    for key in TIMELINE_POINTS & set(timeline):
+        point = timeline[key]
+        if not isinstance(point, dict) or set(point) != {'date', 'confidence', 'note'}:
+            raise ValueError(f'Invalid timeline checkpoint: {row["id"]}.{key}')
+        if point['confidence'] not in TIMELINE_CONFIDENCE or not isinstance(point['note'], str) or not isinstance(point['date'], str):
+            raise ValueError(f'Invalid timeline confidence: {row["id"]}.{key}')
+        if not point['date'] and point['confidence'] in {'Actual', 'Confirmed'}:
+            raise ValueError(f'Evidenced checkpoint needs a date: {row["id"]}.{key}')
+        if point['date']:
+            date.fromisoformat(point['date'])
+            if point['confidence'] in {'TBD', 'Not required'}:
+                raise ValueError(f'Undated confidence has a date: {row["id"]}.{key}')
+    # Design and API may proceed in parallel, or reuse an already-ready API.
+    # The owner target is intentionally allowed to precede a later forecast.
+    for earlier, later in [('start', 'release'), ('implementationStart', 'webAppReady'),
+                           ('webAppReady', 'testingFinish'), ('testingFinish', 'release')]:
+        a, b = timeline.get(earlier, {}).get('date'), timeline.get(later, {}).get('date')
+        if a and b and a > b:
+            raise ValueError(f'Reversed feature stage: {row["id"]} {earlier} → {later}')
 
 
 def delivery_dates(model):
@@ -25,6 +60,7 @@ def delivery_dates(model):
 
 
 def validate(model):
+    # The public export permits generic feature dates, never internal intake or resource fields.
     keys = {'updated', 'begin', 'end', 'delivery', 'lanes', 'colors', 'outlook', 'cycles', 'milestones', 'markers', 'path', 'features'}
     if set(model) != keys:
         raise ValueError('Unexpected stakeholder model fields')
@@ -45,7 +81,7 @@ def validate(model):
     if len(by_id) != len(items):
         raise ValueError('Duplicate roadmap ID')
     for row in items:
-        if not FIELDS <= set(row) <= FIELDS | {'planning'} or not re.fullmatch(r'[A-Z0-9-]+', row['id']):
+        if not FIELDS <= set(row) <= FIELDS | {'timeline'} or not re.fullmatch(r'[A-Z0-9-]+', row['id']):
             raise ValueError(f'Unexpected fields or ID: {row["id"]}')
         if row['lane'] not in model['lanes'] or not row['title'] or not row['group']:
             raise ValueError(f'Missing label: {row["id"]}')
@@ -56,41 +92,10 @@ def validate(model):
             if dep not in by_id:
                 raise ValueError(f'Unknown predecessor: {dep}')
             prior = by_id[dep]['finish']
-            if start and prior and prior > start:
+            if start and prior and prior > start and not row.get('timeline') and not by_id[dep].get('timeline'):
                 raise ValueError(f'Overlapping prerequisite: {dep} → {row["id"]}')
-        plan = row.get('planning', {})
-        if plan and set(plan) != PLAN_FIELDS:
-            raise ValueError(f'Unexpected planning fields: {row["id"]}')
-        if plan:
-            if plan['queueRank'] is not None and (not isinstance(plan['queueRank'], int) or plan['queueRank'] < 1):
-                raise ValueError(f'Invalid queue position: {row["id"]}')
-            if plan['scheduledVia'] and plan['scheduledVia'] not in by_id:
-                raise ValueError(f'Unknown shared package: {row["id"]}')
-            if plan['startSession'] not in ('AM', 'PM') or plan['endSession'] not in ('AM', 'PM'):
-                raise ValueError(f'Invalid work session: {row["id"]}')
-            if plan['capacityUnits'] not in (0, 1):
-                raise ValueError(f'Invalid concurrent-stream allocation: {row["id"]}')
-            if plan['checkpoint']:
-                date.fromisoformat(plan['checkpoint'])
+        validate_timeline(row, by_id)
     tuple(TopologicalSorter({k: v['dependencies'] for k, v in by_id.items()}).static_order())
-    tuple(TopologicalSorter({k: [v['planning']['scheduledVia']] if v.get('planning', {}).get('scheduledVia') else [] for k, v in by_id.items()}).static_order())
-    # A stream is a capacity reservation, not another person or a duration estimate.
-    # Half-day precision preserves the actual Web handover on 7 December.
-    pools = {}
-    for row in items:
-        plan = row.get('planning', {})
-        if not row['start'] or not plan.get('capacityUnits') or plan.get('scheduledVia'):
-            continue
-        begin = date.fromisoformat(row['start']).toordinal() * 2 + (plan['startSession'] == 'PM')
-        end = date.fromisoformat(row['finish']).toordinal() * 2 + (1 if plan['endSession'] == 'AM' else 2)
-        if end <= begin or not plan['resourcePool']:
-            raise ValueError(f'Invalid reserved capacity: {row["id"]}')
-        pools.setdefault(plan['resourcePool'], []).append((begin, end, row['id']))
-    for pool, windows in pools.items():
-        ordered = sorted(windows)
-        for previous, current in zip(ordered, ordered[1:]):
-            if previous[1] > current[0]:
-                raise ValueError(f'Double-booked {pool}: {previous[2]} / {current[2]}')
 
 
 def safe_json(value):
@@ -105,6 +110,13 @@ def cards(entries):
 def page(model, archive='archive/index.html', private='', svg='jira-milestones.svg', baseline=None):
     template = (SOURCE/'template.html').read_text()
     dates = delivery_dates(model)
+    final = next((row.get('timeline', {}) for row in model['features'] if row['id'] == 'V2-RELEASE'), {})
+    forecast, target = final.get('release', {}).get('date'), final.get('targetRelease', {}).get('date')
+    forecast_summary = ''
+    if forecast:
+        forecast_summary = 'Full identified V2 scope: conditional base forecast '+date.fromisoformat(forecast).strftime('%-d %b %Y')+'.'
+        if target and target != forecast:
+            forecast_summary += ' The '+date.fromisoformat(target).strftime('%-d %b %Y')+' business target is unchanged.'
     replacements = {
         'portfolio_chart': chart(model, baseline, inline=True),
         'css': (SOURCE/'style.css').read_text(), 'js': (SOURCE/'timeline.js').read_text(),
@@ -115,6 +127,7 @@ def page(model, archive='archive/index.html', private='', svg='jira-milestones.s
         'next_delivery': dates[0].strftime('%a, %d %b %Y'),
         'following_deliveries': ' · '.join(day.strftime('%d %b') for day in dates[1:4]),
         'next_delivery_scope': escape(model['cycles'][0][1]),
+        'forecast_summary': escape(forecast_summary),
         'following_delivery_scopes': ''.join('<p><b>'+day.strftime('%d %b')+'</b> — '+escape(cycle[1])+'</p>' for day, cycle in zip(dates[1:4], model['cycles'][1:4])),
         'portfolio': '' if archive else '<a href="tickets.html">Private ticket register</a>',
         'archive': f'<a href="{archive}">Archived roadmaps</a>' if archive else '',

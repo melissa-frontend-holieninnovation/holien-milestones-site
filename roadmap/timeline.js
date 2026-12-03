@@ -3,6 +3,17 @@ const roadmap = JSON.parse(document.getElementById('data').textContent);
 const features = roadmap.features;
 const byId = new Map(features.map(item => [item.id, item]));
 const planning = item => item.planning || {};
+const stageLabels = [['start','Start'],['decisionReview','Decision review'],['designReady','Design / scope ready'],['apiReady','API ready'],['apiNeededBy','API required by'],['implementationStart','Implementation start'],['webAppReady','Web/App ready'],['testingFinish','Testing finish'],['release','Forecast release'],['targetRelease','Agreed release target']];
+const relatedOwners = new Map();
+for (const item of features) if (item.timeline?.visibility === 'active') {
+  for (const id of item.timeline.relatedIds || []) {
+    if (!relatedOwners.has(id)) relatedOwners.set(id, new Set());
+    relatedOwners.get(id).add(item.id);
+  }
+}
+const pointDate = point => point?.date || (point?.confidence === 'Not required' ? 'Not required' : 'Not dated');
+const hasStages = item => item.timeline && (item.timeline.visibility === 'active' || stageLabels.some(([key]) => item.timeline[key]));
+const searchable = item => (item.title+' '+item.id+' '+item.group+' '+Object.values(planning(item)).join(' ')+' '+JSON.stringify(item.timeline || {})+' '+(typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(item.id) : '')).toLowerCase();
 const reportedTime = item => {
   const value = Date.parse(planning(item).reportedAt || '');
   return Number.isFinite(value) ? value : Number.MAX_SAFE_INTEGER;
@@ -11,9 +22,9 @@ const reportedLabel = item => {
   const value = reportedTime(item);
   return value === Number.MAX_SAFE_INTEGER ? '' : new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'}).format(value)+' Taipei';
 };
-const hasRankedQueue = features.some(item => Number.isInteger(planning(item).queueRank));
 const historical = item => /^(released|resolved|historical|archived|cancelled|complete|done)$/i.test(item.status);
 function scheduledItem(item) {
+  if (hasStages(item)) return item;
   const seen = new Set([item.id]);
   while (planning(item).scheduledVia && byId.has(planning(item).scheduledVia) && !seen.has(planning(item).scheduledVia)) {
     item = byId.get(planning(item).scheduledVia);
@@ -35,8 +46,9 @@ function workWindow(item) {
 }
 const day = 86400000;
 const parseDate = value => Date.parse(value + 'T00:00:00Z');
-const first = parseDate(roadmap.begin);
-const last = parseDate(roadmap.end) + day;
+const chartRange = document.querySelector('#portfolio-chart svg');
+const first = parseDate(chartRange.getAttribute('data-begin'));
+const last = parseDate(chartRange.getAttribute('data-end')) + day;
 const today = parseDate(new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Taipei'}).format(new Date()));
 const shortDate = value => new Intl.DateTimeFormat('en-GB', {day:'numeric', month:'short',timeZone:'UTC'}).format(value);
 const get = id => document.getElementById(id);
@@ -49,7 +61,6 @@ const openGroups = new Set(roadmap.lanes.slice(0, 2));
 const openPackages = new Set();
 const openFeatures = new Set();
 let weekly = false;
-let queueOrder = false;
 function node(tag, content, cls) {
   const el = document.createElement(tag);
   if (content !== undefined) el.textContent = content;
@@ -62,17 +73,30 @@ function options(id, values, label) {
 }
 options('lane', roadmap.lanes, 'All workstreams');
 options('surface', [...new Set(features.flatMap(x => x.surfaces))].sort(), 'All platforms');
-options('priority', [...new Set(features.map(x => x.priority))].sort(), 'All priorities');
-options('engineering', ['P0','P1','P2','Unrated'], 'All priorities');
 options('status', [...new Set(features.map(x => x.status))].sort(), 'All statuses');
 function releaseWindow(item) {
+  if (item.timeline?.targetRelease?.date) return item.timeline.targetRelease.date;
+  if (item.timeline?.release?.date) return item.timeline.release.date;
   if (!item.release) return 'Unscheduled';
   if (item.release.startsWith('May 2027')) return 'May 2027';
   return item.release.slice(0,10);
 }
-options('release', [...new Set([...roadmap.cycles.map(cycle=>cycle[0].slice(0,10)),...features.map(releaseWindow)])].sort(), 'All releases');
+function releaseWindows(item) {
+  const owners = [...(relatedOwners.get(item.id) || [])].map(id => byId.get(id));
+  const rows = [item, scheduledItem(item), ...owners];
+  return [...new Set(rows.flatMap(row => [releaseWindow(row), row.timeline?.release?.date, row.timeline?.targetRelease?.date]).filter(Boolean))];
+}
+options('release', [...new Set([...roadmap.cycles.map(cycle=>cycle[0].slice(0,10)),...features.flatMap(releaseWindows)])].sort(), 'All releases');
 const portfolioChart = get('portfolio-chart');
 const chartSvg = /** @type {SVGSVGElement} */ (portfolioChart.querySelector('svg'));
+const chartIds = new Set(Array.from(chartSvg.querySelectorAll('[data-feature-id]')).map(el => el.getAttribute('data-feature-id')));
+function recordKind(item) {
+  if (item.timeline?.visibility) return item.timeline.visibility;
+  if (historical(item)) return 'history';
+  if (chartIds.has(item.id)) return 'active';
+  if (planning(item).scheduledVia || /^(QA|Review|Release)$/.test(planning(item).workType)) return 'supporting';
+  return 'deferred';
+}
 const axisLeft = Number(chartSvg.getAttribute('data-axis-left'));
 const pixelsPerDay = Number(chartSvg.getAttribute('data-day-width'));
 const tip = get('portfolio-tip');
@@ -102,7 +126,7 @@ function jumpToScope() {
     get('chart-title').scrollIntoView({block:'start'});
     return;
   }
-  const filtered = select('release').value || queryBox.value || select('lane').value || select('surface').value || select('priority').value || select('engineering').value || select('status').value || queueOrder;
+  const filtered = select('release').value || queryBox.value || select('lane').value || select('surface').value || select('status').value;
   if (filtered) {
     const svgRect = chartSvg.getBoundingClientRect();
     const mark = matches[0].getBoundingClientRect();
@@ -130,9 +154,16 @@ function tooltip(event) {
   let lines;
   if (item) {
     const plan = planning(item);
-    lines=[item.title,
-      (plan.queueRank ? 'Queue #'+plan.queueRank+' · ' : '')+'Planning '+item.priority+' · '+item.status,
-      'Work window: '+workWindow(item)+' · '+item.confidence,
+    const stageKey = event.target.closest('[data-stage-key]')?.getAttribute('data-stage-key');
+    const point = item.timeline?.[stageKey];
+    if (point) lines=[item.title, (stageLabels.find(([key])=>key===stageKey)?.[1] || stageKey)+': '+pointDate(point),point.confidence,point.note];
+    else if (hasStages(item)) lines=[item.title,
+      item.status,
+      ...stageLabels.filter(([key])=>key!=='targetRelease'||item.timeline[key]?.date!==item.timeline.release?.date).map(([key,label])=>label+': '+pointDate(item.timeline[key])+(item.timeline[key]?.confidence ? ' · '+item.timeline[key].confidence : '')),
+      item.timeline.note,plan.readiness,item.scope];
+    else lines=[item.title,
+      item.status,
+      'Recorded work/checkpoint: '+workWindow(item)+' · '+item.confidence,
       'Release candidate: '+(item.release || 'Not assigned'),
       plan.checkpoint ? 'Next checkpoint: '+plan.checkpoint : '',
       plan.resourcePool ? 'Capacity: '+plan.resourcePool : '',
@@ -230,34 +261,52 @@ function drawFeature(item) {
   const workPlan = planning(work);
   const summary = node('summary',undefined,'row');
   const name = node('span',typeof hooks.linkedTitle === 'function' ? hooks.linkedTitle(item.id) : item.title,'name');
-  if (plan.queueRank) name.prepend(node('span','#'+String(plan.queueRank).padStart(2,'0')+' · '+item.priority,'queue-rank'));
   if (/blocked|awaiting|decision/i.test(item.status)) name.append(node('span',item.status,'flag'));
   const dateText = workWindow(item);
   const dates = node('span',undefined,'feature-date');
-  dates.append(node('span','Work: '+dateText));
-  if (work.release) dates.append(node('span','Release candidate: '+work.release,'release-date'));
+  if (hasStages(item)) {
+    dates.append(node('span','Start: '+pointDate(item.timeline.start)));
+    dates.append(node('span',(item.timeline.release?.confidence || 'Forecast')+' release: '+pointDate(item.timeline.release),'release-date'));
+    if (item.timeline.targetRelease?.date && item.timeline.targetRelease.date!==item.timeline.release?.date) dates.append(node('span','Agreed target: '+item.timeline.targetRelease.date,'release-date'));
+  } else {
+    dates.append(node('span','Recorded window: '+dateText));
+    if (work.release) dates.append(node('span','Delivery reference: '+work.release,'release-date'));
+  }
   summary.append(name,dates);
   const block = disclosure('feature',item.id,openFeatures,summary,false);
   block.id = item.id;
   const panel = node('div',undefined,'panel');
   panel.append(node('h3',item.title));
+  if (hasStages(item)) {
+    if (item.timeline.note) panel.append(node('p',item.timeline.note,'timeline-assumption'));
+    const wrap=node('div',undefined,'stage-table-wrap');
+    const table=node('table',undefined,'stage-table');
+    const head=node('thead');const heading=node('tr');
+    for (const title of ['Stage','Date','Confidence','Condition']) heading.append(node('th',title));
+    head.append(heading);table.append(head);const body=node('tbody');
+    for (const [key,title] of stageLabels) {
+      const point=item.timeline[key] || {};
+      if (key==='targetRelease' && (!point.date || point.date===item.timeline.release?.date)) continue;
+      if (['apiNeededBy','decisionReview'].includes(key) && !item.timeline[key]) continue;
+      const row=node('tr',undefined,key==='targetRelease'?'target-row':undefined);
+      row.append(node('td',title),node('td',pointDate(point)),node('td',point.confidence || 'TBD'),node('td',point.note || ''));
+      body.append(row);
+    }
+    table.append(body);wrap.append(table);panel.append(wrap);
+  }
   const dl = node('dl');
   detail(dl,'Roadmap ID',item.id);
   detail(dl,'Surface',item.surfaces.join(' · '));
   detail(dl,'Status',item.status);
-  detail(dl,'Planning priority',item.priority);
-  detail(dl,'Engineering priority',item.engineeringPriority);
-  detail(dl,'AU urgency',item.urgency);
-  detail(dl,'Reported',reportedLabel(item));
-  detail(dl,'Queue position',workPlan.queueRank ? '#'+workPlan.queueRank : '');
-  detail(dl,'Resource pool',workPlan.resourcePool);
-  detail(dl,'Concurrent stream slots',workPlan.capacityUnits == null ? '' : String(workPlan.capacityUnits));
-  detail(dl,'Work stage',workPlan.workType);
+  if (!hasStages(item)) {
+    detail(dl,'Concurrent stream slots',workPlan.capacityUnits == null ? '' : String(workPlan.capacityUnits));
+    detail(dl,'Recorded work stage',workPlan.workType);
+  }
   detail(dl,'Readiness',plan.readiness || workPlan.readiness);
-  detail(dl,'Work window',dateText);
-  detail(dl,'Date confidence',work.confidence);
+  if (work.start) detail(dl,hasStages(item)?'Earlier supporting window':'Recorded work window',dateText);
+  if (!hasStages(item)) detail(dl,'Recorded date confidence',work.confidence);
   detail(dl,'Scheduling basis',workPlan.estimateBasis);
-  detail(dl,'Release candidate',work.release || 'Not assigned');
+  if (!hasStages(item)) detail(dl,'Delivery reference',work.release || 'Not assigned');
   detail(dl,'Next checkpoint',plan.checkpoint || workPlan.checkpoint);
   if (work.id !== item.id) {
     const a = node('a',work.title);
@@ -266,6 +315,13 @@ function drawFeature(item) {
   }
   detail(dl,'Actual date',item.actual);
   detail(dl,'Scope',item.scope);
+  if (item.timeline?.relatedIds?.length) {
+    const links=node('span');
+    for (const id of item.timeline.relatedIds) {
+      const a=node('a',byId.get(id).title);a.href='#'+id;links.append(a);
+    }
+    detail(dl,'Supporting records',links);
+  }
   if (item.dependencies.length) {
     const list = node('span');
     for (const id of item.dependencies) {
@@ -284,19 +340,12 @@ function render() {
   get('monthly').setAttribute('aria-pressed',String(!weekly));
   get('weekly').setAttribute('aria-pressed',String(weekly));
   const query = queryBox.value.toLowerCase().trim();
-  const inQueue = x => hasRankedQueue ? Number.isInteger(planning(x).queueRank) : x.id.startsWith('AU-') && !historical(x) && !planning(x).scheduledVia;
-  const visible = features.filter(x => (!select('release').value || releaseWindow(scheduledItem(x))===select('release').value) && (!queueOrder || inQueue(x)) && (!select('lane').value || x.lane===select('lane').value) &&
+  const visible = features.filter(x => (!select('release').value || releaseWindows(x).includes(select('release').value)) && (!select('lane').value || x.lane===select('lane').value) &&
     (!select('surface').value || x.surfaces.includes(select('surface').value)) &&
-    (!select('priority').value || x.priority===select('priority').value) &&
-    (!select('engineering').value || x.engineeringPriority.split(', ').includes(select('engineering').value)) &&
     (!select('status').value || x.status===select('status').value) &&
-    (!query || (x.title+' '+x.id+' '+x.group+' '+Object.values(planning(x)).join(' ')+' '+(typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(x.id) : '')).toLowerCase().includes(query)));
-  if (queueOrder) {
-    const rank = value => ['P0','P1','P2','Unrated'].indexOf(value);
-    visible.sort((a,b)=>(planning(a).queueRank || 9999)-(planning(b).queueRank || 9999) || rank(a.priority)-rank(b.priority) || reportedTime(a)-reportedTime(b) || a.id.localeCompare(b.id));
-  }
+    (!query || searchable(x).includes(query)));
   showUndatedScope(visible);
-  const visibleIds = new Set(visible.flatMap(x=>[x.id,scheduledItem(x).id]));
+  const visibleIds = new Set(visible.flatMap(x=>[x.id,scheduledItem(x).id,...(relatedOwners.get(x.id)||[])]));
   portfolioChart.classList.toggle('week-grid',weekly);
   let chartItems=0;
   for (const bar of portfolioChart.querySelectorAll('[data-feature-id]')) {
@@ -304,35 +353,26 @@ function render() {
     bar.toggleAttribute('data-filtered-out',!show);
     if (show) chartItems++;
   }
-  get('count').textContent = chartItems+' scheduled '+(chartItems===1?'package':'packages')+' · '+visible.length+' of '+features.length+' records';
+  get('count').textContent = chartItems+' delivery '+(chartItems===1?'feature':'features')+' · '+visible.length+' of '+features.length+' records';
   get('chart-empty').hidden=chartItems>0;
   const filtered = visible.length!==features.length;
   if (filtered && visible.length && !chartItems) register.open=true;
-  get('queue').setAttribute('aria-pressed',String(queueOrder));
   const timeline = get('timeline');
   timeline.replaceChildren();
-  if (queueOrder && visible.length) {
-    const summary = node('summary','Proposed delivery order','lane-summary');
-    summary.append(node('small',String(visible.length)+' work packages'));
-    const queue = disclosure('group','delivery-queue',openGroups,summary,true);
-    queue.style.setProperty('--ink','#3563b0');
-    for (const item of visible) queue.append(drawFeature(item));
-    timeline.append(queue);
-    return;
-  }
-  roadmap.lanes.forEach((lane,index) => {
-    const items = visible.filter(x=>x.lane===lane);
-    const groupTitle = x => queueOrder ? (planning(x).resourcePool || x.priority+' · priority order') : x.group;
+  const categories=[['active','Current delivery features'],['deferred','Deferred or undated scope'],['supporting','Supporting evidence and checks'],['history','Completed and historical records']];
+  categories.forEach(([kind,title],index) => {
+    const items = visible.filter(x=>recordKind(x)===kind);
+    const groupTitle = x => x.lane+' · '+x.group;
     if (!items.length) return;
-    const summary = node('summary',lane,'lane-summary');
+    const summary = node('summary',title,'lane-summary');
     summary.append(node('small',String(items.length)));
-    const group = disclosure('group',lane,openGroups,summary,filtered);
+    const group = disclosure('group',kind,openGroups,summary,filtered || kind==='active');
     group.style.setProperty('--ink',roadmap.colors[index%roadmap.colors.length]);
     for (const title of new Set(items.map(groupTitle))) {
       const rows = items.filter(x=>groupTitle(x)===title);
       const sub = node('summary',title);
       sub.append(node('small',String(rows.length)));
-      const pack = disclosure('pack',lane+' / '+title,openPackages,sub,filtered || items.length<5);
+      const pack = disclosure('pack',kind+' / '+title,openPackages,sub,filtered || items.length<5);
       for (const item of rows) pack.append(drawFeature(item));
       group.append(pack);
     }
@@ -347,14 +387,10 @@ function navigateToFeature(id,updateHash=true) {
   if (!get(id)) {
     if (select('lane').value && select('lane').value!==item.lane) select('lane').value='';
     if (select('surface').value && !item.surfaces.includes(select('surface').value)) select('surface').value='';
-    if (select('priority').value && select('priority').value!==item.priority) select('priority').value='';
-    if (select('engineering').value && !item.engineeringPriority.split(', ').includes(select('engineering').value)) select('engineering').value='';
     if (select('status').value && select('status').value!==item.status) select('status').value='';
-    if (select('release').value && select('release').value!==releaseWindow(scheduledItem(item))) select('release').value='';
-    const search=(item.title+' '+item.id+' '+item.group+' '+Object.values(planning(item)).join(' ')+' '+(typeof hooks.linkedSearch==='function'?hooks.linkedSearch(item.id):'')).toLowerCase();
+    if (select('release').value && !releaseWindows(item).includes(select('release').value)) select('release').value='';
+    const search=searchable(item);
     if (queryBox.value && !search.includes(queryBox.value.toLowerCase().trim())) queryBox.value='';
-    const eligible=hasRankedQueue?Number.isInteger(planning(item).queueRank):item.id.startsWith('AU-')&&!historical(item)&&!planning(item).scheduledVia;
-    if (queueOrder && !eligible) queueOrder=false;
     render();
   }
   const feature = get(id);
@@ -366,9 +402,9 @@ function navigateToFeature(id,updateHash=true) {
 }
 function reveal() {navigateToFeature(location.hash.slice(1),false);}
 function showUndatedScope(visible) {
-  const ids = ['WEB-SKIN-CORE','WEB-SKIN-PAGES','WEB-SKIN-PARITY','OM-WORKFLOW','OM-V2-ACCEPT','DISPATCH-PAIR','AU-120','ORDER-PROOF','OM-LIST-BEHAVIOUR','ROUTE-ROSTER','APP-UT','APP-CORE','APP-PROOF','APP-TUTORIAL','V2-INTEGRATION','V2-UAT','ORDER-CASH-DECISION','ORDER-SAMPLE-DECISION','ORDER-SKU-DECISION'];
+  const ids = features.filter(x=>!hasStages(x)).map(x=>x.id);
   const visibleIds = new Set(visible.map(item=>item.id));
-  const items = ids.map(id=>byId.get(id)).filter(item=>item && visibleIds.has(item.id) && !scheduledItem(item).start && !historical(item));
+  const items = ids.map(id=>byId.get(id)).filter(item=>item && visibleIds.has(item.id) && recordKind(item)==='deferred' && !historical(item));
   const section = get('undated-scope');
   const body = get('undated-scope-rows');
   section.hidden = !items.length;
@@ -380,7 +416,6 @@ function showUndatedScope(visible) {
     const a = node('a',item.title);
     a.href = '#'+item.id;
     scope.append(a);
-    if (item.priority !== 'Unrated') scope.append(node('span',item.priority,'scope-priority'));
     if (plan.workType === 'Decision') scope.append(node('span','Decision','scope-priority'));
     const delivery = node('td',item.release ? item.release.slice(0,10) : 'Not assigned','checkpoint-cell');
     const checkpoint = node('td',plan.checkpoint || 'Not booked');
@@ -393,8 +428,7 @@ function showUndatedScope(visible) {
   }
 }
 filters.addEventListener('input',render);
-filters.addEventListener('reset',()=>{queueOrder=false;select('release').value='';queueMicrotask(render);});
-get('queue').onclick=()=>{queueOrder=!queueOrder;render();register.open=true;};
+filters.addEventListener('reset',()=>{select('release').value='';queueMicrotask(render);});
 get('monthly').onclick = () => {weekly=false;render();scrollPortfolio(0,0);};
 get('weekly').onclick = () => {weekly=true;render();jumpToWeek();};
 get('previous').onclick = () => jumpToWeek(windowBounds()[0]-28*day);

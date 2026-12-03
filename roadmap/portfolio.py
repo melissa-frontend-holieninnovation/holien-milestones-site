@@ -1,45 +1,36 @@
-"""Render the current roadmap using the original compact, 11-pixels-per-day style."""
-import textwrap
+"""One feature per row, retaining the V1.5 colours and 11-pixels-per-day scale."""
 import unicodedata
 from datetime import date, datetime, timedelta
 from xml.etree import ElementTree as ET
 
 NS = 'http://www.w3.org/2000/svg'
-AXIS_LEFT = 168
+AXIS_LEFT = 510
 DAY = 11
-TRACK = 34
-HISTORY_STATUSES = {'released', 'resolved', 'historical', 'archived'}
+HISTORY_STATUSES = {'released', 'resolved', 'historical', 'archived', 'cancelled', 'complete', 'done'}
 ET.register_namespace('', NS)
-
-MILESTONE_FEATURES = {
-    'Readiness review': 'DEC-READY',
-    'Roadmap delivery': 'ROADMAP-UPDATE',
-    'QA and scope freeze': 'DEC-FREEZE',
-    'Release candidate': 'DEC-RC',
-    'Next delivery · 11 Dec': 'DEC-RC',
-    'Delivery · 24 Dec': 'HOLIDAY-CYCLE',
-    'Delivery · 8 Jan': 'JAN-CYCLE',
-    'Individual prototype reviews': 'WEB-UT',
-    'App IA review': 'APP-IA',
-    'Contract review': 'OM-CONTRACT',
-    'Holiday window': 'HOLIDAY-CYCLE',
-    'Prototype readiness target': 'DEC-DEFINITION',
-    'January window': 'JAN-CYCLE',
-    'Visual parity': 'WEB-SKIN-PARITY',
-    'Dispatch and driver pilot': 'OM-WORKFLOW',
-    'Route and roster': 'ROUTE-ROSTER',
-    'Independent UAT': 'V2-UAT',
-    'V2 release target': 'V2-RELEASE',
-    'Visual parity reservation': 'WEB-SKIN-PARITY',
-    'OM acceptance reservation': 'OM-V2-ACCEPT',
-    'Route / Roster acceptance reservation': 'ROUTE-V2-ACCEPT',
-    'May scope review': 'V2-RELEASE',
-    'May business target': 'V2-RELEASE',
-}
+STAGES = (
+    ('start', 'Start', 'Start', '#64748B'),
+    ('decisionReview', 'Decision review', 'Review', '#64748B'),
+    ('designReady', 'Design / scope ready', 'Design', '#7C65A8'),
+    ('apiReady', 'API ready', 'API', '#168B89'),
+    ('apiNeededBy', 'API required by', 'API due', '#168B89'),
+    ('implementationStart', 'Implementation start', 'Build starts', '#3563B0'),
+    ('webAppReady', 'Web/App ready', 'Web/App ready', '#3563B0'),
+    ('testingFinish', 'Testing finish', 'Tests finish', '#B7791F'),
+    ('release', 'Release', 'Release', '#BE123C'),
+    ('targetRelease', 'Agreed release target', 'Target', '#BE123C'),
+)
+SEGMENTS = (
+    ('start', 'designReady', 'Design / scope', '#7C65A8'),
+    ('designReady', 'apiReady', 'API readiness', '#168B89'),
+    ('implementationStart', 'webAppReady', 'Implementation', '#3563B0'),
+    ('webAppReady', 'testingFinish', 'Testing', '#B7791F'),
+)
+MILESTONE_FEATURES = {'May business target':'V2-RELEASE','Full V2 forecast':'V2-RELEASE'}
 
 
 def x(day, origin):
-    return AXIS_LEFT + (day - origin).days * DAY
+    return AXIS_LEFT + (day-origin).days*DAY
 
 
 def node(parent, tag, **attributes):
@@ -56,264 +47,308 @@ def description(parent, value):
     node(parent, 'title').text = value
 
 
+def units(value):
+    return sum(2 if unicodedata.east_asian_width(c) in ('W', 'F') else 1 for c in value)
+
+
+def short_label(value, limit):
+    if units(value) <= limit:
+        return value
+    result = ''
+    for c in value:
+        if units(result+c) > limit-1:
+            break
+        result += c
+    return result.rstrip()+'…'
+
+
+def wrap_label(value, width=35):
+    if units(value) <= width:
+        return [value]
+    first = short_label(value, width+1).removesuffix('…')
+    boundary = first.rfind(' ')
+    if boundary > len(first)*.6:
+        first = first[:boundary]
+    return [first, short_label(value[len(first):].lstrip(), width)]
+
+
 def months(begin, until):
     month = begin.replace(day=1)
     while month <= until:
         yield month
-        month = (month.replace(day=28) + timedelta(days=4)).replace(day=1)
+        month = (month.replace(day=28)+timedelta(days=4)).replace(day=1)
 
 
-def month_header(group, start_y, begin, until):
-    for month in months(begin, until):
-        left = max(AXIS_LEFT, x(month, begin))
-        node(group, 'line', x1=left, x2=left, y1=start_y, y2=start_y + 46, stroke='#CBD5E1')
-        label(group, left + 8, start_y + 22, month.strftime('%b %Y'), font_weight=600, fill='#374151')
+def feature_label(row):
+    return row['title']
+
+
+def checkpoint(timeline, key):
+    return timeline.get(key, {})
+
+
+def checkpoint_date(timeline, key):
+    value = checkpoint(timeline, key).get('date')
+    return date.fromisoformat(value) if value else None
+
+
+def date_text(point):
+    if point.get('date'):
+        return date.fromisoformat(point['date']).strftime('%d %b %Y')
+    return 'Not required' if point.get('confidence') == 'Not required' else 'Not dated'
+
+
+def verified(point):
+    return point.get('confidence') in {'Actual', 'Confirmed'}
 
 
 def current_dated(row, begin, until):
-    """History stays in the register, never in the current work chart."""
+    """Preserve existing website review checkpoints, without fabricating a lifecycle."""
     return (row['status'].casefold() not in HISTORY_STATUSES
-            and not row.get('planning', {}).get('scheduledVia')
+            and row['lane'] == 'Official Website'
             and bool(row['start']) and bool(row['finish'])
             and date.fromisoformat(row['finish']) >= begin
             and date.fromisoformat(row['start']) <= until)
 
 
-def short_label(value, max_units):
-    """Fit the painted label inside its actual duration bar, including CJK glyphs."""
-    if max_units < 2:
-        return '', 0
-    units = sum(2 if unicodedata.east_asian_width(ch) in ('W', 'F') else 1 for ch in value)
-    if units <= max_units:
-        return value, units
-    used = 0
-    for i, ch in enumerate(value):
-        step = 2 if unicodedata.east_asian_width(ch) in ('W', 'F') else 1
-        if used + step > max_units - 1:
-            return value[:i].rstrip() + '…', used + 1
-        used += step
-    return value, used
+def chart_entry(row, begin, until):
+    timeline = row.get('timeline')
+    if timeline is not None:
+        return timeline if timeline.get('visibility') == 'active' else None
+    if current_dated(row, begin, until):
+        return {'visibility': 'active', 'note': row['scope'], 'relatedIds': [],
+                'recordedCheckpoint': {'date': row['start'], 'confidence': row['confidence'],
+                    'note': 'Existing website review checkpoint; no start or launch date inferred.'}}
+    return None
 
 
-def units(value):
-    return sum(2 if unicodedata.east_asian_width(ch) in ('W', 'F') else 1 for ch in value)
-
-
-def feature_label(row):
-    plan = row.get('planning', {})
-    rank = plan.get('queueRank')
-    prefix = []
-    if rank is not None:
-        prefix.append(f'#{rank:02d}')
-    if row['id'].startswith('AU-') or rank is not None:
-        prefix.append(row['priority'])
-    return ' · '.join(prefix + [row['title']])
-
-
-def reported_time(row):
-    value = row.get('planning', {}).get('reportedAt')
-    if not value:
-        return float('inf')
-    try:
-        return datetime.fromisoformat(value.replace('Z', '+00:00')).timestamp()
-    except (ValueError, TypeError):
-        return float('inf')
-
-
-def work_window(row):
-    plan = row.get('planning', {})
-    start_session, end_session = plan.get('startSession', 'AM'), plan.get('endSession', 'PM')
-    if start_session == 'PM' or end_session == 'AM':
-        if row['start'] == row['finish'] and start_session == end_session:
-            return f"{row['start']} {start_session}"
-        return f"{row['start']} {start_session} – {row['finish']} {end_session}"
-    return row['start'] + (f" – {row['finish']}" if row['finish'] != row['start'] else '')
-
-
-def wrap_label(value, width=48):
-    """Keep short work windows readable without stretching their date bars."""
-    if units(value) <= width:
-        return [value]
-    used = 0
-    end = 0
-    for i, char in enumerate(value):
-        step = 2 if unicodedata.east_asian_width(char) in ('W', 'F') else 1
-        if used + step > width:
-            break
-        end, used = i + 1, used + step
-    boundary = value.rfind(' ', 0, end + 1)
-    if boundary > end * .6:
-        end = boundary
-    remainder, _ = short_label(value[end:].lstrip(), width)
-    return [value[:end].rstrip(), remainder]
-
-
-def row_layout(rows, begin, until):
-    placements = []
-    calendar_right = x(until + timedelta(days=1), begin)
-    for row in rows:
-        if not current_dated(row, begin, until):
+def marker_labels(timeline, begin, until):
+    """Pack labels in their feature row; labels never extend a date interval."""
+    groups = {}
+    for key, full, short, color in STAGES:
+        point = checkpoint(timeline, key)
+        if not point.get('date'):
             continue
-        start = max(begin, date.fromisoformat(row['start']))
-        finish = min(until, date.fromisoformat(row['finish']))
-        left = x(start, begin)
-        right = x(finish + timedelta(days=1), begin)
-        title = feature_label(row)
-        inside = units(title) * 6.2 + 18 <= right - left
-        lines = [title] if inside else wrap_label(title)
-        text_width = max(round(units(line) * 6.2) for line in lines)
-        text_left = left + 9 if inside else right + 8
-        if not inside and text_left + text_width > calendar_right and left - text_width - 8 >= AXIS_LEFT:
-            text_left = left - text_width - 8
-        extent_left = min(left, text_left)
-        extent_right = max(right, text_left + text_width)
-        placements.append((left, right, row, lines, text_left, text_width, extent_left, extent_right, inside))
-    tracks = []
-    packed = []
-    priority_order = {'P0': 0, 'P1': 1, 'P2': 2, 'Unrated': 3}
-    for placement in sorted(placements, key=lambda r: (r[0], r[2].get('planning', {}).get('queueRank') or 9999,
-                                                     priority_order.get(r[2]['priority'], 3), reported_time(r[2]), r[1], r[2]['id'])):
-        left, right, row, lines, text_left, text_width, extent_left, extent_right, inside = placement
-        index = next((i for i, edge in enumerate(tracks) if edge + 12 <= extent_left), len(tracks))
-        if index == len(tracks):
-            tracks.append(extent_right)
+        if key == 'targetRelease' and point['date'] == checkpoint(timeline, 'release').get('date'):
+            continue
+        day = date.fromisoformat(point['date'])
+        if begin <= day <= until:
+            groups.setdefault(day, []).append((key, full, short, color, point))
+    recorded = timeline.get('recordedCheckpoint')
+    if recorded and begin <= date.fromisoformat(recorded['date']) <= until:
+        groups[date.fromisoformat(recorded['date'])] = [('recordedCheckpoint', 'Recorded review', 'Review', '#64748B', recorded)]
+    edges, packed = [], []
+    calendar_right = x(until+timedelta(days=1), begin)
+    for day, points in sorted(groups.items()):
+        title = short_label(' / '.join(p[2] for p in points), 32)
+        text = title+' · '+day.strftime('%-d %b')
+        width = max(30, round(units(text)*5.4))
+        left = max(AXIS_LEFT+3, min(x(day, begin)-4, calendar_right-width-3))
+        track = next((i for i, edge in enumerate(edges) if edge+8 < left), len(edges))
+        if track == len(edges):
+            edges.append(left+width)
         else:
-            tracks[index] = extent_right
-        packed.append((index, row, left, right, lines, text_left, text_width, extent_left, extent_right, inside))
-    return packed, len(tracks)
+            edges[track] = left+width
+        packed.append((day, points, text, left, width, track))
+    return packed, len(edges)
 
 
-def feature_bar(group, placement, y, color, prefix):
-    index, row, left, right, lines, text_left, text_width, extent_left, extent_right, inside = placement
-    top = y + 8 + index * TRACK
-    plan = row.get('planning', {})
-    booked = row['confidence'].casefold() in {'booked', 'confirmed', 'actual'}
-    info = f"{feature_label(row)} · Work: {work_window(row)} · {row['confidence']} · {row['status']}"
-    if row.get('release'):
-        info += f" · Release candidate: {row['release']}"
-    if plan.get('resourcePool'):
-        info += f" · {plan['resourcePool']}"
-    link = node(group, 'a', href=f"{prefix}#{row['id']}", data_feature_id=row['id'],
-                data_date_x=left, data_start=row['start'], data_finish=row['finish'],
-                data_confidence=row['confidence'],
-                data_extent_left=extent_left, data_extent_right=extent_right,
+def diamond(parent, left, center, size=5, color='#BE123C', solid=False):
+    return node(parent, 'polygon',
+                points=f'{left},{center-size} {left+size},{center} {left},{center+size} {left-size},{center}',
+                fill=color if solid else '#FFFFFF', stroke=color, stroke_width=1.6)
+
+
+def feature_row(parent, row, timeline, top, height, begin, until, width, prefix, by_id):
+    title = feature_label(row)
+    start, release = checkpoint(timeline, 'start'), checkpoint(timeline, 'release')
+    target = checkpoint(timeline, 'targetRelease')
+    target_differs = bool(target.get('date')) and target.get('date') != release.get('date')
+    info = f'{title} · Start: {date_text(start)} · Release: {date_text(release)}'
+    if target_differs:
+        info += f' · Agreed target: {date_text(target)}'
+    dates = [date.fromisoformat(p['date']) for p in timeline.values() if isinstance(p, dict) and p.get('date')]
+    left = x(max(begin, min(dates)), begin) if dates else AXIS_LEFT
+    link = node(parent, 'a', href=f'{prefix}#{row["id"]}', data_feature_id=row['id'],
+                data_date_x=left, data_start=start.get('date', ''), data_finish=release.get('date', ''),
+                data_target=target.get('date', ''), data_timeline='feature',
                 aria_label=info, tabindex=0, role='link', **{'class': 'feature-bar'})
-    description(link, info + '\n' + row['scope'])
-    attrs = {} if booked else {'fill_opacity': '.36', 'stroke': color, 'stroke_width': 1.4, 'stroke_dasharray': '5 3'}
-    node(link, 'rect', x=left, y=top, width=right-left, height=28,
-         rx=min(8, (right-left)//2), fill=color, **attrs, **{'class': 'work'})
-    for i, text in enumerate(lines):
-        text_y = top + 18 if len(lines) == 1 else top + 11 + i * 13
-        label(link, text_left, text_y, text, 11, textLength=round(units(text)*6.2),
-              lengthAdjust='spacingAndGlyphs', font_weight=600,
-              fill='#FFFFFF' if inside and booked else '#21394B', **{'class': 'work-label'})
-
-
-def diamond(parent, left, center, size=6):
-    points = f'{left},{center-size} {left+size},{center} {left},{center+size} {left-size},{center}'
-    node(parent, 'polygon', points=points, fill='#BE123C')
+    description(link, info+'\n'+row['scope']+'\n'+timeline.get('note', ''))
+    node(link, 'rect', x=8, y=top, width=width-8, height=height, fill='#FFFFFF',
+         fill_opacity='.74', **{'class': 'feature-row-background'})
+    title_lines = wrap_label(title)
+    for i, part in enumerate(title_lines):
+        label(link, 20, top+21+i*14, part, 11, font_weight=600, fill='#21394B', **{'class': 'work-label'})
+    label(link, 20, top+22+len(title_lines)*14, short_label(row['status'], 35), 10, fill='#64748B')
+    if row['dependencies']:
+        names = [by_id[d]['title'] for d in row['dependencies']]
+        dep = label(link, 20, top+36+len(title_lines)*14,
+                    short_label('Depends: '+', '.join(names), 37), 9, fill='#526779')
+        description(dep, 'Depends on: '+'; '.join(names))
+    label(link, 255, top+23, date_text(start), 10, font_weight=600, fill='#334155')
+    if start.get('date'):
+        label(link, 255, top+38, start.get('confidence', ''), 9, fill='#64748B')
+    label(link, 365, top+23, date_text(release), 10, font_weight=600, fill='#9F1239')
+    if release.get('date'):
+        label(link, 365, top+38, release.get('confidence', ''), 9, fill='#64748B')
+    if target_differs:
+        label(link, 365, top+55, 'Target '+date_text(target), 9, fill='#9F1239')
+    center = top+23
+    start_day, release_day = checkpoint_date(timeline, 'start'), checkpoint_date(timeline, 'release')
+    if start_day and release_day:
+        lo, hi = max(begin, start_day), min(until, release_day)
+        if lo <= hi:
+            node(link, 'line', x1=x(lo, begin), x2=x(hi, begin), y1=center, y2=center,
+                 stroke='#94A3B8', stroke_width=2, stroke_dasharray='3 4', **{'class': 'feature-span'})
+    for before, after, name, ink in SEGMENTS:
+        a, b = checkpoint_date(timeline, before), checkpoint_date(timeline, after)
+        if not a or not b or b <= a or b < begin or a > until:
+            continue
+        lo, hi = max(a, begin), min(b, until)
+        if hi <= lo:
+            continue
+        actual = verified(checkpoint(timeline, before)) and verified(checkpoint(timeline, after))
+        attrs = {} if actual else {'stroke_dasharray': '4 3'}
+        segment = node(link, 'rect', x=x(lo, begin), y=center-7,
+                       width=x(hi, begin)-x(lo, begin), height=14, rx=3,
+                       fill=ink, fill_opacity='.85' if actual else '.22', stroke=ink, stroke_width=1,
+                       data_stage_segment=after, **attrs, **{'class': 'stage-segment'})
+        description(segment, f'{name}: {a.isoformat()} – {b.isoformat()}. Provisional stage dates; release approval remains required.')
+    packed, _ = marker_labels(timeline, begin, until)
+    for day, points, text, text_left, text_width, track in packed:
+        point_x = x(day, begin)
+        for i, (key, full, short, ink, point) in enumerate(points):
+            cy = center+(i-(len(points)-1)/2)*5
+            mark = node(link, 'g', data_stage_key=key, data_day=point['date'])
+            description(mark, f'{full}: {point["date"]} · {point.get("confidence", "TBD")}\n{point.get("note", "")}')
+            if key in {'release', 'targetRelease'}:
+                diamond(mark, point_x, cy, 5, ink, verified(point))
+            else:
+                node(mark, 'circle', cx=point_x, cy=cy, r=3.4,
+                     fill=ink if verified(point) else '#FFFFFF', stroke=ink, stroke_width=1.5)
+        text_y = top+49+track*14
+        node(link, 'line', x1=point_x, x2=point_x, y1=center+10, y2=text_y-9, stroke='#CBD5E1', stroke_width=1)
+        label(link, text_left, text_y, text, 9, fill='#475569', **{'class': 'stage-label'})
+    if not packed:
+        label(link, AXIS_LEFT+12, top+26, 'Dates not confirmed · see scope and dependencies', 11, fill='#64748B')
+    node(parent, 'line', x1=8, x2=width, y1=top+height, y2=top+height, stroke='#D9E1E8')
 
 
 def render(model, baseline_path=None, *, inline=False):
-    """Render only the current model. The legacy baseline argument is ignored."""
-    begin = date.fromisoformat(model['begin'])
-    until = date.fromisoformat(model['end'])
+    begin, until = date.fromisoformat(model['begin']), date.fromisoformat(model['end'])
+    active = [r['timeline'] for r in model['features'] if r.get('timeline', {}).get('visibility') == 'active']
+    starts = [date.fromisoformat(t['start']['date']) for t in active if t.get('start', {}).get('date')]
+    releases = [date.fromisoformat(t[key]['date']) for t in active for key in ('release', 'targetRelease') if t.get(key, {}).get('date')]
+    begin = min([begin] + starts)
+    until = max([until] + releases)
     if until < begin:
         raise ValueError('The roadmap end precedes its beginning')
-    layouts = {lane: row_layout([r for r in model['features'] if r['lane'] == lane], begin, until)
-               for lane in model['lanes']}
-    calendar_right = x(until + timedelta(days=1), begin)
-    width = max([calendar_right] + [p[8] for placements, _ in layouts.values() for p in placements]) + 24
+    width = x(until+timedelta(days=1), begin)+24
+    by_id = {r['id']: r for r in model['features']}
+    entries = [(r, chart_entry(r, begin, until)) for r in model['features']]
+    entries = [(r, t) for r, t in entries if t is not None]
     root = ET.Element(f'{{{NS}}}svg', {
         'width': str(width), 'role': 'group', 'aria-label': 'SenditGo · Current roadmap',
         'font-family': 'ui-sans-serif, Inter, Helvetica, Arial, sans-serif',
         'data-begin': begin.isoformat(), 'data-end': until.isoformat(),
-        'data-axis-left': str(AXIS_LEFT), 'data-day-width': str(DAY),
-    })
-    description(root, 'SenditGo current roadmap. Completed and historical records are available in the feature register.')
+        'data-axis-left': str(AXIS_LEFT), 'data-day-width': str(DAY)})
+    description(root, 'One row per delivery feature. Agreed targets and provisional stage dates are shown separately.')
     node(root, 'rect', width='100%', height='100%', fill='#FFFFFF')
     label(root, 24, 36, 'SenditGo · Current roadmap', 22, font_weight=700, fill='#111827')
-    next_deliveries = ', '.join(date.fromisoformat(cycle[0][:10]).strftime('%-d %b') for cycle in model['cycles'][:4])
-    label(root, 24, 58, f"{begin.strftime('%d %b %Y')} – {until.strftime('%d %b %Y')} · Next deliveries: {next_deliveries} · Bars = work windows", 12, fill='#6B7280')
-    label(root, 24, 77, 'Solid = booked / confirmed work · Dashed = proposed / forecast · Diamonds = checkpoints', 11, fill='#536777')
-    label(root, 24, 94, 'End of a reserved test window does not imply completion.', 11, fill='#536777')
+    deliveries = ', '.join(date.fromisoformat(c[0][:10]).strftime('%-d %b') for c in model['cycles'][:4])
+    label(root, 24, 58, f'{begin:%d %b %Y} – {until:%d %b %Y} · Agreed delivery targets: {deliveries}', 12, fill='#6B7280')
+    label(root, 24, 77, 'One feature per row · Design / API / implementation / testing / release · Unknown dates stay open', 11, fill='#536777')
+    label(root, 24, 94, 'Solid = evidenced / confirmed · Dashed = forecast · Agreed targets remain visible when the forecast differs', 11, fill='#536777')
     scoped = node(root, 'g', id='current-scope')
     header_y = 120
-    node(scoped, 'rect', x=AXIS_LEFT, y=header_y, width=width-AXIS_LEFT-24, height=48, fill='#F8FAFC')
-    month_header(scoped, header_y, begin, until)
+    node(scoped, 'rect', x=0, y=header_y, width=width, height=48, fill='#F8FAFC')
+    for left, text in ((20, 'Feature'), (255, 'Start'), (365, 'Release / target')):
+        label(scoped, left, header_y+26, text, 11, font_weight=700, fill='#334155')
+    for month in months(begin, until):
+        left = max(AXIS_LEFT, x(month, begin))
+        node(scoped, 'line', x1=left, x2=left, y1=header_y, y2=header_y+46, stroke='#CBD5E1')
+        label(scoped, left+8, header_y+22, month.strftime('%b %Y'), font_weight=600, fill='#374151')
     weeks = node(scoped, 'g', **{'class': 'portfolio-weeks', 'display': 'none'})
-    week = begin + timedelta(days=(-begin.weekday()) % 7)
+    week = begin+timedelta(days=(-begin.weekday()) % 7)
     while week <= until:
         left = x(week, begin)
         node(weeks, 'line', x1=left, x2=left, y1=header_y+28, y2=header_y+47, stroke='#CBD5E1')
         label(weeks, left+4, header_y+42, week.strftime('%d %b'), 9, fill='#475569')
         week += timedelta(days=7)
-
-    markers = []
-    marker_edges = []
+    prefix = '' if inline else 'index.html'
+    marker_edges, markers = [], []
     for marker in sorted(model['markers'], key=lambda m: (m['day'], m['title'])):
         day = date.fromisoformat(marker['day'])
         if not begin <= day <= until:
             continue
         left = x(day, begin)
-        track = next((i for i, edge in enumerate(marker_edges) if edge + 8 <= left - 19), len(marker_edges))
+        title = short_label(marker['title'], 23)
+        label_width = round(units(title)*5.2)
+        text_left = max(AXIS_LEFT+3, min(left+9, width-label_width-25))
+        edge = max(left+5, text_left+label_width)
+        track = next((i for i, end in enumerate(marker_edges) if end+8 < min(left-5, text_left)), len(marker_edges))
         if track == len(marker_edges):
-            marker_edges.append(left + 19)
+            marker_edges.append(edge)
         else:
-            marker_edges[track] = left + 19
-        markers.append((marker, day, left, track))
-
-    milestone_y = header_y + 48
-    milestone_height = max(48, 18 + len(marker_edges) * 26)
+            marker_edges[track] = edge
+        markers.append((marker, day, left, track, title, text_left))
+    milestone_y = header_y+48
+    milestone_height = max(48, 18+len(marker_edges)*30)
     node(scoped, 'rect', x=0, y=milestone_y, width=width, height=milestone_height, fill='#F9FAFB')
     node(scoped, 'rect', x=0, y=milestone_y, width=8, height=milestone_height, fill='#111827')
-    label(scoped, 20, milestone_y+milestone_height/2+4, '◆ Milestones', font_weight=700, fill='#111827')
-    prefix = '' if inline else 'index.html'
-    ids = {row['id'] for row in model['features']}
-    for marker, day, left, track in markers:
-        center = milestone_y+23+track*26
+    label(scoped, 20, milestone_y+26, '◆ Delivery and decision checkpoints', 12, font_weight=700, fill='#111827')
+    for marker, day, left, track, title, text_left in markers:
+        center = milestone_y+20+track*30
         target = MILESTONE_FEATURES.get(marker['title'])
-        group = node(scoped, 'a', href=f'{prefix}#{target}') if target in ids else node(scoped, 'g')
-        group.set('data-marker-title', marker['title'])
-        group.set('data-day', marker['day'])
-        group.set('data-note', marker['note'])
-        group.set('tabindex', '0')
-        group.set('role', 'link' if target in ids else 'img')
-        group.set('aria-label', f"{marker['day']} · {marker['title']}")
-        description(group, f"{marker['day']} · {marker['title']}\n{marker['note']}")
-        diamond(group, left, center)
-        label(group, left, center-9, day.strftime('%m/%d'), 9, text_anchor='middle', fill='#9F1239')
-
-    y = milestone_y + milestone_height
+        group = node(scoped, 'a', href=f'{prefix}#{target}') if target in by_id else node(scoped, 'g')
+        for key, value in {
+            'data-marker-title': marker['title'], 'data-day': marker['day'],
+            'data-note': marker['note'], 'tabindex': '0',
+            'role': 'link' if target in by_id else 'img',
+            'aria-label': marker['day']+' · '+marker['title']}.items():
+            group.set(key, value)
+        description(group, marker['day']+' · '+marker['title']+'\n'+marker['note'])
+        diamond(group, left, center, 5)
+        label(group, text_left, center+3, title, 9, fill='#9F1239')
+        label(group, text_left, center+14, day.strftime('%-d %b'), 8, fill='#64748B')
+    y = milestone_y+milestone_height
     for lane, color in zip(model['lanes'], model['colors']):
-        placements, tracks = layouts[lane]
-        lines = textwrap.wrap(lane, width=22)
-        height = max(16 + tracks*TRACK, 20 + len(lines)*16)
+        items = [(r, t) for r, t in entries if r['lane'] == lane]
+        if not items:
+            continue
+        items.sort(key=lambda pair: (pair[1].get('start', {}).get('date') or pair[1].get('recordedCheckpoint', {}).get('date') or '9999-12-31', pair[0]['id']))
         band = node(scoped, 'g', data_portfolio_lane=lane)
-        node(band, 'rect', x=0, y=y, width=width, height=height, fill='#FFFFFF')
-        node(band, 'rect', x=0, y=y, width=width, height=height, fill=color, opacity='.13')
-        node(band, 'rect', x=0, y=y, width=8, height=height, fill=color)
+        band_top, rows = y, []
+        for row, timeline in items:
+            _, tracks = marker_labels(timeline, begin, until)
+            rows.append((row, timeline, max(84, 56+tracks*14)))
+        band_height = 32+sum(h for _, _, h in rows)
+        node(band, 'rect', x=0, y=y, width=width, height=band_height, fill=color, opacity='.10')
+        node(band, 'rect', x=0, y=y, width=8, height=band_height, fill=color)
+        label(band, 20, y+22, lane, 12, font_weight=700, fill=color)
         for month in months(begin, until):
             left = max(AXIS_LEFT, x(month, begin))
-            node(band, 'line', x1=left, x2=left, y1=y, y2=y+height, stroke='#CBD5E1', opacity='.65')
-        for marker, day, left, track in markers:
-            node(band, 'line', x1=left, x2=left, y1=y, y2=y+height,
-                 stroke='#E879A0', opacity='.4', stroke_dasharray='3 4', pointer_events='none')
-        for i, line in enumerate(lines):
-            label(band, 20, y+height/2+(i-(len(lines)-1)/2)*16+4, line, 12,
-                  font_weight=700, fill=color)
-        for placement in placements:
-            feature_bar(band, placement, y, color, prefix)
-        node(band, 'line', x1=0, x2=width, y1=y+height, y2=y+height, stroke='#D9E1E8')
-        y += height
-
+            node(band, 'line', x1=left, x2=left, y1=y, y2=y+band_height, stroke='#CBD5E1', opacity='.6')
+        for marker, day, left, *_ in markers:
+            node(band, 'line', x1=left, x2=left, y1=y, y2=y+band_height,
+                 stroke='#E879A0', opacity='.3', stroke_dasharray='3 4', pointer_events='none')
+        y += 32
+        for row, timeline, height in rows:
+            feature_row(band, row, timeline, y, height, begin, until, width, prefix, by_id)
+            y += height
+        for left in (245, 355, AXIS_LEFT-8):
+            node(band, 'line', x1=left, x2=left, y1=band_top+32, y2=y,
+                 stroke='#E2E8F0', pointer_events='none')
+    if not entries:
+        label(scoped, 24, y+32, 'No delivery feature dates have been supplied. Scope and history remain in the register.', 12, fill='#64748B')
+        y += 60
     stamp = datetime.strptime(model['updated'].split(',')[0], '%d %b %Y').date()
     today = node(scoped, 'g', id='portfolio-today', transform=f'translate({x(stamp, begin)} 0)',
                  data_origin=begin.isoformat(), data_axis_left=AXIS_LEFT, data_day_width=DAY,
                  pointer_events='none', display='inline' if begin <= stamp <= until else 'none')
     node(today, 'line', x1=0, x2=0, y1=header_y, y2=y, stroke='#F97316', stroke_width=2)
     node(today, 'circle', cx=0, cy=header_y, r=4, fill='#F97316')
-    label(today, 6, header_y-7, f"As of {stamp.strftime('%d %b %Y')}", 10, fill='#EA580C', font_weight=600)
-    root.set('height', str(y + 20))
-    root.set('viewBox', f'0 0 {width} {y + 20}')
-    return ET.tostring(root, encoding='unicode') + '\n'
+    label(today, 6, header_y-7, f'As of {stamp:%d %b %Y}', 10, fill='#EA580C', font_weight=600)
+    root.set('height', str(y+20))
+    root.set('viewBox', f'0 0 {width} {y+20}')
+    return ET.tostring(root, encoding='unicode')+'\n'
