@@ -13,7 +13,7 @@
 <h1 class="sr-only">SenditGo · Current roadmap</h1>
 <nav class="portfolio-tools" aria-label="Roadmap controls">
 <div><button id="scope-jump" type="button">Current work</button><button id="fit" type="button" aria-pressed="false">Fit chart</button><div class="switch" aria-label="Timeline scale"><button type="button" id="monthly" aria-pressed="true">Monthly</button><button type="button" id="weekly" aria-pressed="false">Weekly</button></div><div id="pager" hidden><button type="button" id="previous" aria-label="Previous weeks">←</button> <span id="period"></span> <button type="button" id="next" aria-label="Next weeks">→</button></div></div>
-<div><label class="release-filter">Release <select id="release"></select></label><a id="details-link" href="#chart-title">Feature details</a><a href="{{svg}}">Full-size chart ↗</a>{{archive}}</div>
+<div><div class="switch" role="group" aria-label="Language"><button type="button" data-roadmap-lang="en" lang="en" aria-pressed="true" data-no-translate>English</button><button type="button" data-roadmap-lang="zh-TW" lang="zh-TW" aria-pressed="false" data-no-translate>繁體中文</button></div><label class="release-filter">Release <select id="release"></select></label><a id="details-link" href="#chart-title">Feature details</a><a id="full-size-chart" href="{{svg}}">Full-size chart ↗</a>{{archive}}</div>
 </nav>
 <section class="delivery-summary" aria-labelledby="next-delivery-title">
 <div><span class="delivery-label">Next agreed delivery target</span><h2 id="next-delivery-title"><time datetime="{{next_delivery_iso}}">{{next_delivery}}</time></h2><p>{{next_delivery_scope}}</p></div>
@@ -45,6 +45,7 @@
 </main>
 <script type="application/json" id="data">{{data}}</script>
 {{private}}
+<script>{{locale}}</script>
 <script>{{js}}</script>
 </body>
 </html>

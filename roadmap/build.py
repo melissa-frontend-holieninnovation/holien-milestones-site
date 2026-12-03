@@ -119,7 +119,7 @@ def page(model, archive='archive/index.html', private='', svg='jira-milestones.s
             forecast_summary += ' The '+date.fromisoformat(target).strftime('%-d %b %Y')+' business target is unchanged.'
     replacements = {
         'portfolio_chart': chart(model, baseline, inline=True),
-        'css': (SOURCE/'style.css').read_text(), 'js': (SOURCE/'timeline.js').read_text(),
+        'css': (SOURCE/'style.css').read_text(), 'js': (SOURCE/'timeline.js').read_text(), 'locale': (SOURCE/'locale.js').read_text(),
         'cycles': cards(model['cycles']), 'outlook': cards(model['outlook']), 'milestones': cards(model['milestones']),
         'path': ''.join('<p>'+escape(s)+'</p>' for s in model['path']),
         'updated': escape(model['updated']), 'data': safe_json(model), 'private': private, 'svg': svg,

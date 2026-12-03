@@ -1,4 +1,5 @@
 'use strict';
+const tx = value => window.roadmapLocale?.tx(value) ?? String(value ?? '');
 const roadmap = JSON.parse(document.getElementById('data').textContent);
 const features = roadmap.features;
 const byId = new Map(features.map(item => [item.id, item]));
@@ -13,7 +14,10 @@ for (const item of features) if (item.timeline?.visibility === 'active') {
 }
 const pointDate = point => point?.date || (point?.confidence === 'Not required' ? 'Not required' : 'Not dated');
 const hasStages = item => item.timeline && (item.timeline.visibility === 'active' || stageLabels.some(([key]) => item.timeline[key]));
-const searchable = item => (item.title+' '+item.id+' '+item.group+' '+Object.values(planning(item)).join(' ')+' '+JSON.stringify(item.timeline || {})+' '+(typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(item.id) : '')).toLowerCase();
+const searchable = item => {
+  const source = [item.title,item.id,item.lane,item.group,item.status,item.scope,...item.surfaces,...Object.values(planning(item)),JSON.stringify(item.timeline || {}),typeof hooks.linkedSearch === 'function' ? hooks.linkedSearch(item.id) : ''].join(' ');
+  return (source+' '+(window.roadmapLocale?.zh(source) || '')).toLowerCase();
+};
 const reportedTime = item => {
   const value = Date.parse(planning(item).reportedAt || '');
   return Number.isFinite(value) ? value : Number.MAX_SAFE_INTEGER;
@@ -63,13 +67,13 @@ const openFeatures = new Set();
 let weekly = false;
 function node(tag, content, cls) {
   const el = document.createElement(tag);
-  if (content !== undefined) el.textContent = content;
+  if (content !== undefined) el.textContent = tx(content);
   if (cls) el.className = cls;
   return el;
 }
 function options(id, values, label) {
-  select(id).add(new Option(label, ''));
-  for (const value of values) select(id).add(new Option(value, value));
+  select(id).add(new Option(tx(label), ''));
+  for (const value of values) select(id).add(new Option(tx(value), value));
 }
 options('lane', roadmap.lanes, 'All workstreams');
 options('surface', [...new Set(features.flatMap(x => x.surfaces))].sort(), 'All platforms');
@@ -105,7 +109,7 @@ if (dayMarker) {
   if (today >= first && today < last) {
     dayMarker.setAttribute('transform', 'translate('+(axisLeft+(today-first)/day*pixelsPerDay)+' 0)');
     dayMarker.setAttribute('display', 'inline');
-    dayMarker.querySelector('text').textContent = 'Today · '+shortDate(today);
+    dayMarker.querySelector('text').textContent = tx('Today · '+shortDate(today));
   } else dayMarker.setAttribute('display','none');
 }
 function scrollPortfolio(x, y) {
@@ -173,7 +177,7 @@ function tooltip(event) {
   else lines=[feature.getAttribute('data-marker-title'),feature.getAttribute('data-day'),feature.getAttribute('data-note')];
   if (describedFeature && describedFeature!==feature) describedFeature.removeAttribute('aria-describedby');
   describedFeature=feature;
-  const text=lines.filter(Boolean).join('\n');
+  const text=tx(lines.filter(Boolean).join('\n'));
   if (tip.textContent!==text) tip.textContent=text;
   tip.hidden=false;
   feature.setAttribute('aria-describedby','portfolio-tip');
@@ -196,7 +200,7 @@ portfolioChart.addEventListener('click',event=>{
   const marker=feature.getAttribute('data-marker-title');
   if (marker) {
     get('selected-milestone').hidden=false;
-    get('selected-milestone').textContent=feature.getAttribute('data-day')+' · '+marker+' · '+feature.getAttribute('data-note');
+    get('selected-milestone').textContent=tx(feature.getAttribute('data-day')+' · '+marker+' · '+feature.getAttribute('data-note'));
   }
   const href=feature.getAttribute('href') || '';
   const targetId=feature.getAttribute('data-feature-id') || href.split('#')[1];
@@ -229,7 +233,7 @@ function updatePeriod() {
   get('pager').hidden=!weekly;
   get('previous').disabled=start<=first;
   get('next').disabled=end>=last;
-  get('period').textContent='Visible: '+shortDate(start)+' – '+shortDate(end-day);
+  get('period').textContent=tx('Visible: '+shortDate(start)+' – '+shortDate(end-day));
 }
 function jumpToWeek(start=first+Math.max(0,Math.floor((today-first)/(28*day)))*28*day) {
   setFit(false);
@@ -242,7 +246,7 @@ function detail(dl, label, value) {
   if (!value) return;
   const dd = node('dd');
   if (value instanceof Node) dd.append(value);
-  else dd.textContent = value;
+  else dd.textContent = tx(value);
   dl.append(node('dt',label),dd);
 }
 function disclosure(cls, key, openSet, summary, initiallyOpen) {
@@ -353,7 +357,7 @@ function render() {
     bar.toggleAttribute('data-filtered-out',!show);
     if (show) chartItems++;
   }
-  get('count').textContent = chartItems+' delivery '+(chartItems===1?'feature':'features')+' · '+visible.length+' of '+features.length+' records';
+  get('count').textContent = tx(chartItems+' delivery '+(chartItems===1?'feature':'features')+' · '+visible.length+' of '+features.length+' records');
   get('chart-empty').hidden=chartItems>0;
   const filtered = visible.length!==features.length;
   if (filtered && visible.length && !chartItems) register.open=true;
@@ -422,7 +426,7 @@ function showUndatedScope(visible) {
     checkpoint.className = 'checkpoint-cell';
     const readiness = plan.readiness || item.scope || item.status;
     const next = node('td',readiness.length>210 ? readiness.slice(0,207).replace(/\s+\S*$/,'')+'…' : readiness);
-    next.title = readiness;
+    next.title = tx(readiness);
     row.append(scope,delivery,checkpoint,next);
     body.append(row);
   }
@@ -433,9 +437,10 @@ get('monthly').onclick = () => {weekly=false;render();scrollPortfolio(0,0);};
 get('weekly').onclick = () => {weekly=true;render();jumpToWeek();};
 get('previous').onclick = () => jumpToWeek(windowBounds()[0]-28*day);
 get('next').onclick = () => jumpToWeek(windowBounds()[0]+28*day);
-get('previous').setAttribute('aria-label','Previous four weeks');
-get('next').setAttribute('aria-label','Next four weeks');
+get('previous').setAttribute('aria-label',tx('Previous four weeks'));
+get('next').setAttribute('aria-label',tx('Next four weeks'));
 window.addEventListener('resize',updatePeriod);
 window.addEventListener('hashchange',reveal);
+weekly = window.roadmapLocale?.restore() || false;
 render();
 reveal();
