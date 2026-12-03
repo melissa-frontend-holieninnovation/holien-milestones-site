@@ -107,10 +107,6 @@ const pairs=[
     "的營運目標維持不變。"
   ],
   [
-    "The 31 May 2027 business target is unchanged.",
-    "2027 年 5 月 31 日的營運目標維持不變。"
-  ],
-  [
     "Forecasts are provisional planning estimates. Agreed targets remain visible when the forecast differs. Dates require readiness, acceptance and release approval.",
     "預估日期僅供規劃。若與原定目標不同，仍保留原定日期。實際上線須確認開發進度、通過驗收並取得核准。"
   ],
@@ -173,10 +169,6 @@ const pairs=[
   [
     "Target · 01-22",
     "目標 · 1/22"
-  ],
-  [
-    "May business target",
-    "五月營運目標"
   ],
   [
     "Full V2 forecast",
@@ -847,10 +839,6 @@ const pairs=[
     "V2 整合計畫"
   ],
   [
-    "The business target remains 31 May. The separate full-scope provisional forecast is 9 July 2027.",
-    "營運目標仍為 5 月 31 日；完整範圍另行預估於 2027 年 7 月 9 日上線。"
-  ],
-  [
     "Forecast confidence",
     "預估日期依據"
   ],
@@ -1249,6 +1237,110 @@ const pairs=[
   [
     "records",
     "筆紀錄"
+  ],
+  [
+    "April completion target",
+    "四月底完成目標"
+  ],
+  [
+    "V2 completion target",
+    "V2 完成目標"
+  ],
+  [
+    "Completion target",
+    "完成目標"
+  ],
+  [
+    "V2 completion target:",
+    "V2 完成目標："
+  ],
+  [
+    "Current uncalibrated full-scope forecast:",
+    "目前尚待校準的完整範圍預估："
+  ],
+  [
+    "V2 completion target: 30 Apr 2027. Current uncalibrated full-scope forecast: 9 Jul 2027.",
+    "V2 完成目標：2027 年 4 月 30 日。目前尚待校準的完整範圍預估：2027 年 7 月 9 日。"
+  ],
+  [
+    "Web and Driver App V2 completion target.",
+    "Web 與司機 App V2 的完成目標。"
+  ],
+  [
+    "Agreed targets",
+    "原定目標"
+  ],
+  [
+    "Proposed target phase",
+    "建議交付階段"
+  ],
+  [
+    "Proposed target",
+    "建議目標"
+  ],
+  [
+    "Readiness checkpoint",
+    "就緒檢查"
+  ],
+  [
+    "Forecast beyond target",
+    "超出目標的預估"
+  ],
+  [
+    "Target delivery plan · December to April",
+    "目標交付計畫 · 12 月至 4 月"
+  ],
+  [
+    "Visual migration and prototype validation",
+    "外觀更新與原型驗證"
+  ],
+  [
+    "Core operational workflows",
+    "核心營運流程"
+  ],
+  [
+    "Operational optimisation",
+    "營運流程最佳化"
+  ],
+  [
+    "Final integration and rollout",
+    "整合驗收與上線"
+  ],
+  [
+    "11 December: Web V2 prototype, future-date assignment, fleet notifications and GA4. 24 December: Web V2 theme and aesthetics. Individual operational usability reviews, followed by Driver App information-architecture review.",
+    "12 月 11 日：Web V2 原型、未來配送日期指派、依車隊篩選通知及 GA4。12 月 24 日：Web V2 主題與外觀更新。與營運主管進行個別操作測試，接著檢視司機 App 資訊架構。"
+  ],
+  [
+    "8 January: Order Management, order details and direct proof of delivery. 22 January: Create Order and import; manager-controlled order redistribution.",
+    "1 月 8 日：訂單管理、訂單明細與直接查閱簽收證明。1 月 22 日：建立與匯入訂單、管理端訂單重新分配。"
+  ],
+  [
+    "Remaining V2 enhancements, end-to-end testing, operational acceptance and staged rollout by 30 April.",
+    "4 月 30 日前完成其餘 V2 功能、端對端測試、營運驗收及分階段上線。"
+  ],
+  [
+    "Readiness checkpoint only; no feature release is assumed.",
+    "僅檢查是否就緒，本週期不預設功能上線。"
+  ],
+  [
+    "Proposed allocation, not a release commitment. Base forecast in this cycle:",
+    "建議排程，不代表已承諾上線。本週期基準預估："
+  ],
+  [
+    "Web and Driver App V2 completion target. Readiness, testing and release approval are required; the separate base forecast is 9 July 2027.",
+    "Web 與司機 App V2 完成目標。仍須確認各階段就緒、完成測試並取得上線核准；基準預估另列為 2027 年 7 月 9 日。"
+  ],
+  [
+    "February to April target allocations are proposed, not booked releases. The detailed Gantt retains the current uncalibrated forecast until remaining effort is recalibrated.",
+    "2 月至 4 月為建議交付順序，尚未確認各版本上線日期。詳細甘特圖暫保留現行預估，待重新估算剩餘工作後再調整。"
+  ],
+  [
+    "Agreed targets remain 11 December, 24 December, 8 January for OM and 22 January for Create Order / Order Redistribution. The completion target is 30 April. Later forecast cycles show the current estimated gap, not revised commitments. Each release still needs readiness, accepted scope and approval.",
+    "原定目標維持 12 月 11 日、12 月 24 日、1 月 8 日（訂單管理）及 1 月 22 日（建立訂單／訂單重新分配）。完成目標為 4 月 30 日。其後的預估週期呈現目前時程差距，不代表已變更原定承諾。各版本仍須確認開發就緒、完成驗收及取得核准。"
+  ],
+  [
+    "February to April target allocations are proposed. Recalibrate the remaining work before treating them as release commitments.",
+    "2 月至 4 月為建議交付順序，須重新估算剩餘工作後，才能確認各版本上線日期。"
   ]
 ];
 const makeTranslator=function makeTranslator(pairs) {

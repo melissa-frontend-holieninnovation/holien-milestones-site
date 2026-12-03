@@ -16,11 +16,19 @@ Agreed targets are retained separately from conditional forecasts. Solid points 
 | **24 December 2026** | Web V2 theme and aesthetics, preserving existing behaviour | Shared controls on 8 January; page coverage on 19 February |
 | **8 January 2027** | Order Management, order details, proof of delivery, lists and future planning | Principal packages on 19 February; remaining follow-ups on 5 March |
 | **22 January 2027** | Create Order/import and manager-controlled redistribution | 19 March |
-| **31 May 2027** | Broader V2 business target | Currently identified full-scope forecast: **9 July 2027** |
+| **30 April 2027** | Web and Driver App V2 completion target | Currently identified full-scope forecast: **9 July 2027** |
 
 These are provisional estimates, not revised commitments. They remain subject to readiness, acceptance and release approval. The target/forecast differences are visible so that the plan can be reviewed before dates are committed.
 
-Delivery is every two weeks from 11 December. The 25 December window moves to **24 December** for this roadmap; later windows retain the original two-week sequence. The calendar extends through the latest forecast. **31 May is the business target**, separate from the 28 May release window.
+Delivery is every two weeks from 11 December. The 25 December window moves to **24 December** for this roadmap; later windows retain the original two-week sequence. The calendar extends through the latest forecast. **30 April is the completion target**, aligned with the fortnightly window. The February–April target plan is proposed, not capacity-validated. Later windows retain the separate baseline forecast until recalibration.
+
+## Target delivery sequence
+
+- December: visual migration and prototype validation.
+- January: OM, Edit Order/direct POD, Create Order/import and manager-controlled redistribution.
+- February: Route Planning, Roster Management and core Driver App workflow.
+- March: Driver App navigation, scanning, POD, location, recovery and operational indicators.
+- April: remaining V2 enhancements, integrated acceptance and staged rollout, targeting 30 April.
 
 ## Public scope
 

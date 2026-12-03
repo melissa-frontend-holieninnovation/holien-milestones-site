@@ -19,6 +19,7 @@
 <div><span class="delivery-label">Next agreed delivery target</span><h2 id="next-delivery-title"><time datetime="{{next_delivery_iso}}">{{next_delivery}}</time></h2><p>{{next_delivery_scope}}</p></div>
 <div><strong>Every two weeks · 24 Dec exception for this cycle</strong>{{following_delivery_scopes}}<p><a href="#release-calendar">Full delivery calendar</a> · Scope requires acceptance and release approval.</p></div>
 </section>
+<section><details class="secondary" open><summary id="release-title">Target delivery plan · December to April</summary><div class="outlook">{{outlook}}</div><p class="register-caption">February to April target allocations are proposed, not booked releases. The detailed Gantt retains the current uncalibrated forecast until remaining effort is recalibrated.</p></details></section>
 <form id="filters"><label>Workstream<select id="lane"></select></label><label>Platform<select id="surface"></select></label><label>Status<select id="status"></select></label><label class="search">Find a feature<input id="query" type="search" placeholder="Search delivery features"></label><button type="reset">Clear</button></form>
 <div class="bar"><span id="count" aria-live="polite"></span></div>
 <p class="capacity-note"><strong>{{forecast_summary}}</strong> Forecasts are provisional planning estimates. Agreed targets remain visible when the forecast differs. Dates require readiness, acceptance and release approval.</p>
@@ -37,8 +38,7 @@
 <p class="register-caption">Open a feature for its design, API, implementation, testing and release dates. This public summary shares the current schedule; detailed operational records are maintained privately.</p>
 <div id="timeline"></div><noscript>Enable JavaScript for filtering and feature details, or open the full-size chart above.</noscript>
 </details></section>
-<section><details class="secondary"><summary id="release-title">Release outlook</summary><div class="outlook">{{outlook}}</div></details></section>
-<section id="release-calendar"><details class="secondary" open><summary>Delivery calendar · every two weeks</summary><p class="register-caption">Agreed targets remain 11 December, 24 December, 8 January for OM and 22 January for Create Order / Order Redistribution. The later base forecast is shown separately and does not change those targets. Each release still needs readiness, accepted scope and approval.</p><div class="cycle-list">{{cycles}}</div></details></section>
+<section id="release-calendar"><details class="secondary" open><summary>Delivery calendar · every two weeks</summary><p class="register-caption">Agreed targets remain 11 December, 24 December, 8 January for OM and 22 January for Create Order / Order Redistribution. The completion target is 30 April. Later forecast cycles show the current estimated gap, not revised commitments. Each release still needs readiness, accepted scope and approval.</p><div class="cycle-list">{{cycles}}</div></details></section>
 <section><details class="secondary"><summary>Release milestones</summary><div class="milestones">{{milestones}}</div></details></section>
 <section><details class="secondary"><summary>Path to release</summary><div class="notes">{{path}}</div></details></section>
 <footer>SenditGo · Current roadmap {{portfolio}}</footer>

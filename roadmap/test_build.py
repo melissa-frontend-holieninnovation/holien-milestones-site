@@ -23,10 +23,18 @@ class RoadmapTest(unittest.TestCase):
                   'FLEET-NOTIFICATIONS':'2026-12-11','ANALYTICS':'2026-12-11',
                   'WEB-SKIN-PAGES':'2026-12-24','OM-WORKFLOW':'2027-01-08',
                   'ORDER-PROOF':'2027-01-08','ORDER-CREATE':'2027-01-22',
-                  'DISPATCH-PAIR':'2027-01-22','V2-RELEASE':'2027-05-31'}
+                  'DISPATCH-PAIR':'2027-01-22','V2-RELEASE':'2027-04-30'}
         for ident,day in expected.items():
             self.assertEqual(day,rows[ident]['timeline']['targetRelease']['date'],ident)
         self.assertEqual('2027-07-09',rows['V2-RELEASE']['timeline']['release']['date'])
+
+    def test_april_target_plan_keeps_forecast_and_marks_proposals(self):
+        self.assertEqual('2027-04-30', next(m['day'] for m in self.model['markers'] if m['title']=='April completion target'))
+        self.assertEqual('2027-04-30 · Completion target', next(c[0] for c in self.model['cycles'] if c[0].startswith('2027-04-30')))
+        self.assertEqual(5, len([c for c in self.model['cycles'] if c[0].endswith(' · Proposed target')]))
+        self.assertIn('Target delivery plan · December to April', build.page(self.model))
+        self.assertIn('V2 completion target: 30 Apr 2027.', build.page(self.model))
+        self.assertNotIn('May business target', build.chart(self.model))
 
     def test_fortnightly_calendar_keeps_the_december_exception(self):
         dates=build.delivery_dates(self.model)

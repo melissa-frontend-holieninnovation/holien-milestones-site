@@ -26,7 +26,7 @@ SEGMENTS = (
     ('implementationStart', 'webAppReady', 'Implementation', '#3563B0'),
     ('webAppReady', 'testingFinish', 'Testing', '#B7791F'),
 )
-MILESTONE_FEATURES = {'May business target':'V2-RELEASE','Full V2 forecast':'V2-RELEASE'}
+MILESTONE_FEATURES = {'April completion target':'V2-RELEASE','Full V2 forecast':'V2-RELEASE'}
 
 
 def x(day, origin):
