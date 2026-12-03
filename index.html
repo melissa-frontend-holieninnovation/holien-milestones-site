@@ -680,7 +680,7 @@ function drawFeature(item) {
     detail(dl,'Recorded work stage',workPlan.workType);
   }
   detail(dl,'Readiness',plan.readiness || workPlan.readiness);
-  if (work.start) detail(dl,hasStages(item)?'Earlier supporting window':'Recorded work window',dateText);
+  if (work.start) detail(dl,hasStages(item)?'Planned feature window':'Recorded work window',dateText);
   if (!hasStages(item)) detail(dl,'Recorded date confidence',work.confidence);
   detail(dl,'Scheduling basis',workPlan.estimateBasis);
   if (!hasStages(item)) detail(dl,'Delivery reference',work.release || 'Not assigned');
