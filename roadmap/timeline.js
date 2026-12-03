@@ -4,7 +4,7 @@ const roadmap = JSON.parse(document.getElementById('data').textContent);
 const features = roadmap.features;
 const byId = new Map(features.map(item => [item.id, item]));
 const planning = item => item.planning || {};
-const stageLabels = [['start','Start'],['decisionReview','Decision review'],['designReady','Design / scope ready'],['apiReady','API ready'],['apiNeededBy','API required by'],['implementationStart','Implementation start'],['webAppReady','Web/App ready'],['testingFinish','Testing finish'],['release','Forecast release'],['targetRelease','Agreed release target']];
+const stageLabels = [['start','Start'],['decisionReview','Decision review'],['designReady','Design / scope ready'],['apiReady','API ready'],['apiNeededBy','API required by'],['implementationStart','Implementation start'],['webAppReady','Web/App ready'],['testingFinish','Testing finish'],['release','Planned release'],['targetRelease','Agreed release target']];
 const relatedOwners = new Map();
 for (const item of features) if (item.timeline?.visibility === 'active') {
   for (const id of item.timeline.relatedIds || []) {

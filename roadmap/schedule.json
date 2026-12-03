@@ -1,7 +1,7 @@
 {
   "updated": "03 Dec 2026",
   "begin": "2026-12-01",
-  "end": "2027-07-09",
+  "end": "2027-04-30",
   "lanes": [
     "Official Website",
     "Web visual migration",
@@ -56,22 +56,22 @@
     [
       "2026-12-11 · Agreed target",
       "Web V2 prototype, future-date assignment, fleet notifications and GA4",
-      "The conditional forecast remains 11 December. Feature acceptance and release approval are required."
+      "Feature acceptance and release approval are required."
     ],
     [
       "2026-12-24 · Agreed target",
       "Web V2 theme and aesthetics",
-      "Agreed target: 24 December. Conditional forecast: shared controls on 8 January and page coverage on 19 February."
+      "Complete the visual update while preserving existing behaviour."
     ],
     [
       "2027-01-08 · Agreed target",
-      "Order Management, order details, proof of delivery and lists",
-      "Agreed target: 8 January. Conditional forecast: core packages on 19 February, with remaining follow-ups on 5 March."
+      "Order Management, order details, proof of delivery, lists and future planning",
+      "Complete the remaining Order Management workflows and acceptance checks."
     ],
     [
       "2027-01-22 · Agreed target",
-      "Create Order and manager-controlled order redistribution",
-      "Agreed target: 22 January. Conditional forecast: 19 March."
+      "Create Order and import; manager-controlled order redistribution",
+      "Deliver both features with their existing integration and acceptance checks."
     ],
     [
       "2027-02-05 · Readiness checkpoint",
@@ -81,131 +81,151 @@
     [
       "2027-02-19 · Proposed target",
       "Route Planning and Roster Management; Core driver journey",
-      "Proposed allocation, not a release commitment. Base forecast in this cycle: Web V2 theme across existing pages; Order Management List and Map; Order Details and direct proof of delivery; Orders and Run Sheets lists."
+      "Target allocation; readiness, testing and release approval required."
     ],
     [
       "2027-03-05 · Proposed target",
       "Product scan feedback; Driver support contacts; Driver navigation and location",
-      "Proposed allocation, not a release commitment. Base forecast in this cycle: Future Shift planning; Return-order address display; Empty Run Sheet handling."
+      "Target allocation; readiness, testing and release approval required."
     ],
     [
       "2027-03-19 · Proposed target",
       "Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators",
-      "Proposed allocation, not a release commitment. Base forecast in this cycle: Create Order and import; Manager-controlled order redistribution."
+      "Target allocation; readiness, testing and release approval required."
     ],
     [
       "2027-04-02 · Proposed target",
       "Driver tutorial and guided practice; Fleet Web navigation",
-      "Proposed allocation, not a release commitment. Base forecast in this cycle: Product scan feedback; Driver support contacts."
+      "Target allocation; readiness, testing and release approval required."
     ],
     [
       "2027-04-16 · Proposed target",
       "Continuous lists; Management list sorting and filtering; Role templates and permissions",
-      "Proposed allocation, not a release commitment. Base forecast in this cycle: Core driver journey."
+      "Target allocation; readiness, testing and release approval required."
     ],
     [
       "2027-04-30 · Completion target",
       "Integrated V2 rollout",
-      "Web and Driver App V2 completion target. Readiness, testing and release approval are required; the separate base forecast is 9 July 2027."
-    ],
-    [
-      "2027-05-14 · Forecast beyond target",
-      "Scanning and proof recovery; Driver navigation and location",
-      "Conditional planning window. Dates remain subject to readiness, acceptance and release approval."
-    ],
-    [
-      "2027-05-28 · Forecast beyond target",
-      "Route Planning and Roster Management; Continue at another eligible stop; Operational completion indicators",
-      "Conditional planning window. Dates remain subject to readiness, acceptance and release approval."
-    ],
-    [
-      "2027-06-11 · Forecast beyond target",
-      "Driver tutorial and guided practice; Fleet Web navigation",
-      "Conditional planning window. Dates remain subject to readiness, acceptance and release approval."
-    ],
-    [
-      "2027-06-25 · Forecast beyond target",
-      "Continuous lists; Management list sorting and filtering",
-      "Conditional planning window. Dates remain subject to readiness, acceptance and release approval."
-    ],
-    [
-      "2027-07-09 · Forecast beyond target",
-      "Role templates and permissions; Integrated V2 rollout",
-      "Conditional planning window. Dates remain subject to readiness, acceptance and release approval."
+      "Complete integrated acceptance, staged rollout and production verification by 30 April."
     ]
   ],
   "milestones": [
     [
       "2026-12-11 · Agreed target",
       "Web V2 prototype, future-date assignment, fleet notifications and GA4",
-      "The conditional forecast remains 11 December. Feature acceptance and release approval are required."
+      "Feature acceptance and release approval are required."
     ],
     [
       "2026-12-24 · Agreed target",
       "Web V2 theme and aesthetics",
-      "Agreed target: 24 December. Conditional forecast: shared controls on 8 January and page coverage on 19 February."
+      "Complete the visual update while preserving existing behaviour."
     ],
     [
       "2027-01-08 · Agreed target",
-      "Order Management, order details, proof of delivery and lists",
-      "Agreed target: 8 January. Conditional forecast: core packages on 19 February, with remaining follow-ups on 5 March."
+      "Order Management, order details, proof of delivery, lists and future planning",
+      "Complete the remaining Order Management workflows and acceptance checks."
     ],
     [
       "2027-01-22 · Agreed target",
-      "Create Order and manager-controlled order redistribution",
-      "Agreed target: 22 January. Conditional forecast: 19 March."
+      "Create Order and import; manager-controlled order redistribution",
+      "Deliver both features with their existing integration and acceptance checks."
     ],
     [
-      "30 April 2027 · Completion target",
-      "V2 completion target",
-      "Web and Driver App V2 completion target."
+      "2027-02-19 · Proposed target",
+      "Route Planning and Roster Management; Core driver journey",
+      "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "9 July 2027 · Conditional forecast",
+      "2027-03-05 · Proposed target",
+      "Product scan feedback; Driver support contacts; Driver navigation and location",
+      "Target allocation; readiness, testing and release approval required."
+    ],
+    [
+      "2027-03-19 · Proposed target",
+      "Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators",
+      "Target allocation; readiness, testing and release approval required."
+    ],
+    [
+      "2027-04-02 · Proposed target",
+      "Driver tutorial and guided practice; Fleet Web navigation",
+      "Target allocation; readiness, testing and release approval required."
+    ],
+    [
+      "2027-04-16 · Proposed target",
+      "Continuous lists; Management list sorting and filtering; Role templates and permissions",
+      "Target allocation; readiness, testing and release approval required."
+    ],
+    [
+      "2027-04-30 · Completion target",
       "Integrated V2 rollout",
-      "Current provisional forecast; subject to readiness and acceptance."
+      "Complete integrated acceptance, staged rollout and production verification by 30 April."
     ]
   ],
   "markers": [
     {
       "day": "2026-12-11",
       "title": "Target · 12-11",
-      "note": "The conditional forecast remains 11 December. Feature acceptance and release approval are required."
+      "note": "Feature acceptance and release approval are required."
     },
     {
       "day": "2026-12-24",
       "title": "Target · 12-24",
-      "note": "Agreed target: 24 December. Conditional forecast: shared controls on 8 January and page coverage on 19 February."
+      "note": "Complete the visual update while preserving existing behaviour."
     },
     {
       "day": "2027-01-08",
       "title": "Target · 01-08",
-      "note": "Agreed target: 8 January. Conditional forecast: core packages on 19 February, with remaining follow-ups on 5 March."
+      "note": "Complete the remaining Order Management workflows and acceptance checks."
     },
     {
       "day": "2027-01-22",
       "title": "Target · 01-22",
-      "note": "Agreed target: 22 January. Conditional forecast: 19 March."
+      "note": "Deliver both features with their existing integration and acceptance checks."
+    },
+    {
+      "day": "2027-02-05",
+      "title": "Readiness · 02-05",
+      "note": "Readiness checkpoint only; no feature release is assumed."
+    },
+    {
+      "day": "2027-02-19",
+      "title": "Target · 02-19",
+      "note": "Target allocation; readiness, testing and release approval required."
+    },
+    {
+      "day": "2027-03-05",
+      "title": "Target · 03-05",
+      "note": "Target allocation; readiness, testing and release approval required."
+    },
+    {
+      "day": "2027-03-19",
+      "title": "Target · 03-19",
+      "note": "Target allocation; readiness, testing and release approval required."
+    },
+    {
+      "day": "2027-04-02",
+      "title": "Target · 04-02",
+      "note": "Target allocation; readiness, testing and release approval required."
+    },
+    {
+      "day": "2027-04-16",
+      "title": "Target · 04-16",
+      "note": "Target allocation; readiness, testing and release approval required."
     },
     {
       "day": "2027-04-30",
       "title": "April completion target",
-      "note": "Web and Driver App V2 completion target."
-    },
-    {
-      "day": "2027-07-09",
-      "title": "Full V2 forecast",
-      "note": "Conditional forecast of the identified feature scope."
+      "note": "Complete integrated acceptance, staged rollout and production verification by 30 April."
     }
   ],
   "path": [
     "The Web V2 prototype, aesthetic update and functional increments are separate deliveries.",
-    "Each feature shows its remaining-work start, design checkpoint, API readiness or required-by date, implementation, code readiness, testing finish and conditional release.",
+    "Each feature shows its remaining-work start, design checkpoint, API readiness or required-by date, implementation, code readiness, testing finish and planned release.",
     "Blank readiness dates remain open. A required-by date is a dependency forecast, not evidence that the API is ready.",
     "Testing belongs to its feature. Separate QA session reservations are not presented as feature delivery bars.",
-    "Agreed targets and forecasts are distinct. Later forecasts do not approve changes to the agreed dates.",
+    "All planned Web and Driver App V2 features target completion by 30 April 2027. The dates are accelerated target allocations, not capacity-validated commitments.",
     "The delivery cadence is every two weeks from 11 December, with the explicit 24 December exception.",
-    "February to April target allocations are proposed. Recalibrate the remaining work before treating them as release commitments."
+    "Remaining work must be recalibrated against the target windows. Readiness and release approval remain required."
   ],
   "features": [
     {
@@ -219,7 +239,7 @@
       "status": "Planned",
       "start": "2026-12-03",
       "finish": "2026-12-11",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "release": "2026-12-11",
       "actual": "",
       "scope": "A reviewable prototype for the Web V2 design.",
@@ -227,15 +247,15 @@
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional start of the remaining work."
         },
         "designReady": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional design and scope checkpoint."
         },
         "apiReady": {
@@ -245,28 +265,28 @@
         },
         "implementationStart": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional implementation start."
         },
         "webAppReady": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional code-readiness checkpoint; acceptance testing follows."
         },
         "testingFinish": {
           "date": "2026-12-04",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional completion of the feature acceptance checks."
         },
         "release": {
           "date": "2026-12-11",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2026-12-11",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -280,25 +300,25 @@
       ],
       "status": "Planned",
       "start": "2026-12-09",
-      "finish": "2027-01-08",
-      "confidence": "Forecast",
-      "release": "2027-01-08",
+      "finish": "2026-12-24",
+      "confidence": "Target",
+      "release": "2026-12-24",
       "actual": "",
       "scope": "Apply the new visual system to shared controls while preserving existing behaviour.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
           "date": "2026-12-09",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
           "date": "2026-12-09",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -307,28 +327,28 @@
         },
         "implementationStart": {
           "date": "2026-12-10",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2026-12-30",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2026-12-16",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-01-04",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2026-12-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-01-08",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2026-12-24",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2026-12-24",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -341,26 +361,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-01-04",
-      "finish": "2027-02-19",
-      "confidence": "Forecast",
-      "release": "2027-02-19",
+      "start": "2026-12-14",
+      "finish": "2026-12-24",
+      "confidence": "Target",
+      "release": "2026-12-24",
       "actual": "",
       "scope": "Complete the visual update across existing Web pages.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-01-04",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2026-12-14",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-01-04",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2026-12-16",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -368,29 +388,29 @@
           "note": "Not required for this feature."
         },
         "implementationStart": {
-          "date": "2027-01-04",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2026-12-17",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-01-14",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2026-12-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-01-25",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2026-12-23",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-02-19",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2026-12-24",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2026-12-24",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -405,7 +425,7 @@
       "status": "Planned",
       "start": "2026-12-03",
       "finish": "2026-12-11",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "release": "2026-12-11",
       "actual": "",
       "scope": "Assign eligible orders to a future delivery date.",
@@ -413,10 +433,10 @@
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional start of the remaining work."
         },
         "designReady": {
@@ -431,7 +451,7 @@
         },
         "apiNeededBy": {
           "date": "2026-12-04",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
         },
         "implementationStart": {
@@ -451,13 +471,13 @@
         },
         "release": {
           "date": "2026-12-11",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2026-12-11",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -472,7 +492,7 @@
       "status": "Planned",
       "start": "2026-12-03",
       "finish": "2026-12-11",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "release": "2026-12-11",
       "actual": "",
       "scope": "Filter notifications by authorised fleet.",
@@ -480,10 +500,10 @@
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional start of the remaining work."
         },
         "designReady": {
@@ -498,7 +518,7 @@
         },
         "apiNeededBy": {
           "date": "2026-12-07",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
         },
         "implementationStart": {
@@ -518,13 +538,13 @@
         },
         "release": {
           "date": "2026-12-11",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2026-12-11",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -541,7 +561,7 @@
       "status": "Planned",
       "start": "2026-12-03",
       "finish": "2026-12-11",
-      "confidence": "Forecast",
+      "confidence": "Target",
       "release": "2026-12-11",
       "actual": "",
       "scope": "Verify analytics across Web, Android and iOS.",
@@ -549,10 +569,10 @@
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
           "date": "2026-12-03",
-          "confidence": "Forecast",
+          "confidence": "Target",
           "note": "Provisional start of the remaining work."
         },
         "designReady": {
@@ -582,13 +602,13 @@
         },
         "release": {
           "date": "2026-12-11",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2026-12-11",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -722,26 +742,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-01-19",
-      "finish": "2027-02-19",
-      "confidence": "Forecast",
-      "release": "2027-02-19",
+      "start": "2026-12-15",
+      "finish": "2027-01-08",
+      "confidence": "Target",
+      "release": "2027-01-08",
       "actual": "",
       "scope": "Deliver the next Order Management workflow across list and map views.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-01-19",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2026-12-15",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-01-19",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2026-12-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -749,34 +769,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-01-26",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2026-12-28",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-01-19",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2026-12-28",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-01-26",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2026-12-30",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-01-29",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2026-12-31",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-02-19",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-08",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -789,26 +809,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-01-27",
-      "finish": "2027-02-19",
-      "confidence": "Forecast",
-      "release": "2027-02-19",
+      "start": "2026-12-21",
+      "finish": "2027-01-08",
+      "confidence": "Target",
+      "release": "2027-01-08",
       "actual": "",
       "scope": "Provide eligible order edits and direct access to proof of delivery from Orders.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-01-27",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2026-12-21",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-01-28",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2026-12-23",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -816,34 +836,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-02-03",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2026-12-31",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-01-28",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2026-12-31",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-02-03",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-04",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-02-15",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-05",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-02-19",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-08",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -856,26 +876,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-02-11",
-      "finish": "2027-02-19",
-      "confidence": "Forecast",
-      "release": "2027-02-19",
+      "start": "2026-12-28",
+      "finish": "2027-01-08",
+      "confidence": "Target",
+      "release": "2027-01-08",
       "actual": "",
       "scope": "Apply shared list behaviours to Orders and Run Sheets.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-02-11",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2026-12-28",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-02-12",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2026-12-29",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -883,34 +903,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-02-16",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-01-05",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-02-12",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-01-05",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-02-16",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-05",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-02-17",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-06",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-02-19",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-08",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -923,26 +943,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-02-16",
-      "finish": "2027-03-05",
-      "confidence": "Forecast",
-      "release": "2027-03-05",
+      "start": "2026-12-29",
+      "finish": "2027-01-08",
+      "confidence": "Target",
+      "release": "2027-01-08",
       "actual": "",
       "scope": "Support the planned workflow for arranging future orders.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-02-16",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2026-12-29",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-02-17",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2026-12-30",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -950,34 +970,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-02-19",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-01-06",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-02-17",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-01-06",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-02-19",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-06",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-02-23",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-03-05",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-08",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -990,26 +1010,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-02-22",
-      "finish": "2027-03-05",
-      "confidence": "Forecast",
-      "release": "2027-03-05",
+      "start": "2026-12-30",
+      "finish": "2027-01-08",
+      "confidence": "Target",
+      "release": "2027-01-08",
       "actual": "",
       "scope": "Complete address presentation for return orders.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-02-22",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2026-12-30",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-02-22",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2026-12-31",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1017,34 +1037,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-02-23",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-02-22",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-02-23",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-02-25",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-03-05",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-08",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1057,21 +1077,21 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-02-24",
-      "finish": "2027-03-05",
-      "confidence": "Forecast",
-      "release": "2027-03-05",
+      "start": "2027-01-04",
+      "finish": "2027-01-08",
+      "confidence": "Target",
+      "release": "2027-01-08",
       "actual": "",
       "scope": "Complete the remaining empty Run Sheet workflow checks.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-02-24",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-01-04",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
           "date": "",
@@ -1084,29 +1104,29 @@
           "note": "Not required for this feature."
         },
         "implementationStart": {
-          "date": "2027-02-24",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "",
+          "confidence": "TBD",
+          "note": "Verification first; implementation only if a remaining gap is confirmed."
         },
         "webAppReady": {
-          "date": "2027-02-24",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-02-25",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-03-05",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-08",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-08",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1119,26 +1139,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-02-24",
-      "finish": "2027-03-19",
-      "confidence": "Forecast",
-      "release": "2027-03-19",
+      "start": "2027-01-04",
+      "finish": "2027-01-22",
+      "confidence": "Target",
+      "release": "2027-01-22",
       "actual": "",
       "scope": "Create and import delivery orders.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-02-24",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-01-04",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-02-25",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1146,34 +1166,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-03-04",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-01-11",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-02-25",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-01-11",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-03-04",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-15",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-03-09",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-19",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-03-19",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-22",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-22",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1186,26 +1206,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-03-08",
-      "finish": "2027-03-19",
-      "confidence": "Forecast",
-      "release": "2027-03-19",
+      "start": "2027-01-07",
+      "finish": "2027-01-22",
+      "confidence": "Target",
+      "release": "2027-01-22",
       "actual": "",
       "scope": "Redistribute orders through the manager-controlled dispatch workflow.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-03-08",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-01-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-03-09",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-01-12",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1213,34 +1233,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-03-16",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-01-18",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-03-09",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-01-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-03-16",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-01-20",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-03-19",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-01-21",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-03-19",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-01-22",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-01-22",
           "confidence": "Confirmed",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1254,21 +1274,21 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-03-17",
-      "finish": "2027-04-02",
-      "confidence": "Forecast",
-      "release": "2027-04-02",
+      "start": "2027-02-22",
+      "finish": "2027-03-05",
+      "confidence": "Target",
+      "release": "2027-03-05",
       "actual": "",
       "scope": "Present clear feedback after product scans.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-03-17",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-02-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
           "date": "",
@@ -1281,24 +1301,29 @@
           "note": "Not required for this feature."
         },
         "implementationStart": {
-          "date": "2027-03-17",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-02-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-03-18",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-02-23",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-03-22",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-02-24",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-04-02",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1313,26 +1338,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-03-18",
-      "finish": "2027-04-02",
-      "confidence": "Forecast",
-      "release": "2027-04-02",
+      "start": "2027-02-18",
+      "finish": "2027-03-05",
+      "confidence": "Target",
+      "release": "2027-03-05",
       "actual": "",
       "scope": "Provide driver access to operational support contacts.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-03-18",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-02-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-03-19",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-02-19",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1340,29 +1365,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-03-23",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-02-24",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-03-19",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-02-24",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-03-23",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-02-25",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-03-25",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-02-26",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-04-02",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1376,26 +1406,26 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-03-24",
-      "finish": "2027-04-16",
-      "confidence": "Forecast",
-      "release": "2027-04-16",
+      "start": "2027-01-27",
+      "finish": "2027-02-19",
+      "confidence": "Target",
+      "release": "2027-02-19",
       "actual": "",
       "scope": "Update the core driver workflow.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-03-24",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-01-27",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-03-25",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-02-03",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1403,29 +1433,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-04-01",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-02-11",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-03-25",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-02-11",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-04-01",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-02-16",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-04-14",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-02-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-04-16",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-02-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-02-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1439,26 +1474,26 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-04-09",
-      "finish": "2027-05-14",
-      "confidence": "Forecast",
-      "release": "2027-05-14",
+      "start": "2027-03-02",
+      "finish": "2027-03-19",
+      "confidence": "Target",
+      "release": "2027-03-19",
       "actual": "",
       "scope": "Support scanning and proof-of-delivery recovery.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-04-09",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-02",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-04-12",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1466,29 +1501,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-04-15",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-03-08",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-04-12",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-03-08",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-04-15",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-03-11",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-04-22",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-03-15",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-05-14",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1502,26 +1542,26 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-04-19",
-      "finish": "2027-05-14",
-      "confidence": "Forecast",
-      "release": "2027-05-14",
+      "start": "2027-02-19",
+      "finish": "2027-03-05",
+      "confidence": "Target",
+      "release": "2027-03-05",
       "actual": "",
       "scope": "Improve navigation recovery when addresses change, and location visibility.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-04-19",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-02-19",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-04-21",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-02-23",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1529,29 +1569,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-04-23",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-02-26",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-04-21",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-02-26",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-04-23",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-03-03",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-04-28",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-03-04",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-05-14",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-03-05",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1564,26 +1609,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-04-26",
-      "finish": "2027-05-28",
-      "confidence": "Forecast",
-      "release": "2027-05-28",
+      "start": "2027-01-18",
+      "finish": "2027-02-19",
+      "confidence": "Target",
+      "release": "2027-02-19",
       "actual": "",
       "scope": "Update route planning and roster workflows.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-04-26",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-01-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-04-29",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-01-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1591,29 +1636,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-05-14",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-01-25",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-04-29",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-01-25",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-05-14",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-02-03",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-05-21",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-02-15",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-05-28",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-02-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-02-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1627,26 +1677,26 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-05-18",
-      "finish": "2027-05-28",
-      "confidence": "Forecast",
-      "release": "2027-05-28",
+      "start": "2027-03-08",
+      "finish": "2027-03-19",
+      "confidence": "Target",
+      "release": "2027-03-19",
       "actual": "",
       "scope": "Support continuation at another eligible stop on the same run.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-05-18",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-08",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-05-19",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-03-10",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1654,29 +1704,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-05-21",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-03-12",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-05-19",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-03-12",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-05-21",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-03-15",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-05-25",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-03-16",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-05-28",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1690,26 +1745,26 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-05-24",
-      "finish": "2027-05-28",
-      "confidence": "Forecast",
-      "release": "2027-05-28",
+      "start": "2027-03-10",
+      "finish": "2027-03-19",
+      "confidence": "Target",
+      "release": "2027-03-19",
       "actual": "",
       "scope": "Show progress and completion indicators.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-05-24",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-10",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-05-25",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-03-12",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1717,29 +1772,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-05-26",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-03-16",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-05-25",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-03-16",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-05-26",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-03-17",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-05-28",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-03-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-05-28",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1753,26 +1813,26 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-05-27",
-      "finish": "2027-06-11",
-      "confidence": "Forecast",
-      "release": "2027-06-11",
+      "start": "2027-03-16",
+      "finish": "2027-04-02",
+      "confidence": "Target",
+      "release": "2027-04-02",
       "actual": "",
       "scope": "Provide guided practice for the driver workflow.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-05-27",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-16",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-05-27",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-03-19",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1780,24 +1840,29 @@
           "note": "Not required for this feature."
         },
         "implementationStart": {
-          "date": "2027-05-27",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-03-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-05-31",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-03-24",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-06-02",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-03-25",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-06-11",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-04-02",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-04-02",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1810,26 +1875,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-06-01",
-      "finish": "2027-06-11",
-      "confidence": "Forecast",
-      "release": "2027-06-11",
+      "start": "2027-03-18",
+      "finish": "2027-04-02",
+      "confidence": "Target",
+      "release": "2027-04-02",
       "actual": "",
       "scope": "Complete the remaining navigation and information-architecture changes.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-06-01",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-18",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-06-03",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-03-23",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1837,29 +1902,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-06-04",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-03-25",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-06-03",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-03-25",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-06-04",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-03-29",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-06-08",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-03-31",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-06-11",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-04-02",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-04-02",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1872,26 +1942,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-06-07",
-      "finish": "2027-06-25",
-      "confidence": "Forecast",
-      "release": "2027-06-25",
+      "start": "2027-03-30",
+      "finish": "2027-04-16",
+      "confidence": "Target",
+      "release": "2027-04-16",
       "actual": "",
       "scope": "Improve continuous list navigation.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-06-07",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-30",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-06-08",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-04-01",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1899,29 +1969,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-06-14",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-04-07",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-06-08",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-04-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-06-14",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-04-09",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-06-16",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-04-13",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-06-25",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-04-16",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-04-16",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1934,26 +2009,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-06-15",
-      "finish": "2027-06-25",
-      "confidence": "Forecast",
-      "release": "2027-06-25",
+      "start": "2027-03-31",
+      "finish": "2027-04-16",
+      "confidence": "Target",
+      "release": "2027-04-16",
       "actual": "",
       "scope": "Apply sorting and filtering to management lists.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-06-15",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-31",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-06-16",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-04-07",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -1961,29 +2036,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-06-18",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-04-12",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-06-16",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-04-12",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-06-18",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-04-14",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-06-21",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-04-15",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-06-25",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-04-16",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-04-16",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -1996,26 +2076,26 @@
         "Web"
       ],
       "status": "Planned",
-      "start": "2027-06-18",
-      "finish": "2027-07-09",
-      "confidence": "Forecast",
-      "release": "2027-07-09",
+      "start": "2027-03-22",
+      "finish": "2027-04-16",
+      "confidence": "Target",
+      "release": "2027-04-16",
       "actual": "",
       "scope": "Provide predefined role templates and permissions.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-06-18",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-03-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
-          "date": "2027-06-21",
-          "confidence": "Forecast",
-          "note": "Provisional design and scope checkpoint."
+          "date": "2027-03-25",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "apiReady": {
           "date": "",
@@ -2023,29 +2103,34 @@
           "note": "Date not confirmed."
         },
         "apiNeededBy": {
-          "date": "2027-06-23",
-          "confidence": "Forecast",
-          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+          "date": "2027-03-30",
+          "confidence": "Target",
+          "note": "API required by this date; readiness is not confirmed."
         },
         "implementationStart": {
-          "date": "2027-06-21",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-03-30",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-06-23",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-04-01",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-06-29",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-04-08",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-07-09",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-04-16",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        },
+        "targetRelease": {
+          "date": "2027-04-16",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },
@@ -2060,21 +2145,21 @@
         "iOS"
       ],
       "status": "Planned",
-      "start": "2027-06-29",
-      "finish": "2027-07-09",
-      "confidence": "Forecast",
-      "release": "2027-07-09",
+      "start": "2027-04-19",
+      "finish": "2027-04-30",
+      "confidence": "Target",
+      "release": "2027-04-30",
       "actual": "",
       "scope": "Complete cross-feature validation and rollout of the identified scope.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
         "relatedIds": [],
-        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "note": "Target allocation; remaining effort and readiness must be confirmed.",
         "start": {
-          "date": "2027-06-29",
-          "confidence": "Forecast",
-          "note": "Provisional start of the remaining work."
+          "date": "2027-04-19",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "designReady": {
           "date": "",
@@ -2087,29 +2172,29 @@
           "note": "Not required for this feature."
         },
         "implementationStart": {
-          "date": "2027-06-29",
-          "confidence": "Forecast",
-          "note": "Provisional implementation start."
+          "date": "2027-04-19",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "webAppReady": {
-          "date": "2027-07-01",
-          "confidence": "Forecast",
-          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+          "date": "2027-04-22",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "testingFinish": {
-          "date": "2027-07-08",
-          "confidence": "Forecast",
-          "note": "Provisional completion of the feature acceptance checks."
+          "date": "2027-04-28",
+          "confidence": "Target",
+          "note": "Target allocation; remaining effort and readiness must be confirmed."
         },
         "release": {
-          "date": "2027-07-09",
-          "confidence": "Forecast",
-          "note": "Conditional release forecast, subject to feature acceptance and release approval."
+          "date": "2027-04-30",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
         },
         "targetRelease": {
           "date": "2027-04-30",
           "confidence": "Target",
-          "note": "Agreed target retained separately from the forecast."
+          "note": "Planned release target; acceptance and release approval required."
         }
       }
     },

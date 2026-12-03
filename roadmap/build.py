@@ -113,10 +113,8 @@ def page(model, archive='archive/index.html', private='', svg='jira-milestones.s
     final = next((row.get('timeline', {}) for row in model['features'] if row['id'] == 'V2-RELEASE'), {})
     forecast, target = final.get('release', {}).get('date'), final.get('targetRelease', {}).get('date')
     forecast_summary = ''
-    if forecast:
-        forecast_summary = 'Current uncalibrated full-scope forecast: '+date.fromisoformat(forecast).strftime('%-d %b %Y')+'.'
-        if target:
-            forecast_summary = 'V2 completion target: '+date.fromisoformat(target).strftime('%-d %b %Y')+'. '+forecast_summary
+    if target:
+        forecast_summary = 'V2 completion target: '+date.fromisoformat(target).strftime('%-d %b %Y')+'. Feature dates are target allocations; capacity validation remains open.'
     replacements = {
         'portfolio_chart': chart(model, baseline, inline=True),
         'css': (SOURCE/'style.css').read_text(), 'js': (SOURCE/'timeline.js').read_text(), 'locale': (SOURCE/'locale.js').read_text(),

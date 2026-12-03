@@ -26,7 +26,7 @@ class RoadmapTest(unittest.TestCase):
                   'DISPATCH-PAIR':'2027-01-22','V2-RELEASE':'2027-04-30'}
         for ident,day in expected.items():
             self.assertEqual(day,rows[ident]['timeline']['targetRelease']['date'],ident)
-        self.assertEqual('2027-07-09',rows['V2-RELEASE']['timeline']['release']['date'])
+        self.assertEqual('2027-04-30',rows['V2-RELEASE']['timeline']['release']['date'])
 
     def test_april_target_plan_keeps_forecast_and_marks_proposals(self):
         self.assertEqual('2027-04-30', next(m['day'] for m in self.model['markers'] if m['title']=='April completion target'))
@@ -36,11 +36,26 @@ class RoadmapTest(unittest.TestCase):
         self.assertIn('V2 completion target: 30 Apr 2027.', build.page(self.model))
         self.assertNotIn('May business target', build.chart(self.model))
 
+    def test_all_active_v2_stage_dates_end_by_april(self):
+        deadline = '2027-04-30'
+        self.assertEqual(deadline, self.model['end'])
+        for row in self.model['features']:
+            timeline = row.get('timeline', {})
+            if timeline.get('visibility') != 'active':
+                continue
+            for point in timeline.values():
+                if isinstance(point, dict) and point.get('date'):
+                    self.assertLessEqual(point['date'], deadline, row['id'])
+            if timeline.get('release', {}).get('date'):
+                self.assertEqual(timeline['release']['date'], timeline['targetRelease']['date'])
+                self.assertEqual('Target', timeline['release']['confidence'])
+        self.assertNotIn('2027-07-09', json.dumps(self.model))
+
     def test_fortnightly_calendar_keeps_the_december_exception(self):
         dates=build.delivery_dates(self.model)
         self.assertEqual('2026-12-11',dates[0].isoformat())
         self.assertEqual('2026-12-24',dates[1].isoformat())
-        self.assertEqual('2027-07-09',dates[-1].isoformat())
+        self.assertEqual('2027-04-30',dates[-1].isoformat())
         self.assertTrue(all(day.weekday()==4 for i,day in enumerate(dates) if i!=1))
         self.assertEqual([13,15]+[14]*(len(dates)-3),[(b-a).days for a,b in zip(dates,dates[1:])])
         model=copy.deepcopy(self.model);model['cycles'].pop(1)
@@ -77,7 +92,7 @@ class RoadmapTest(unittest.TestCase):
         self.assertEqual('',row['timeline']['apiReady']['date'])
         self.assertEqual('TBD',row['timeline']['apiReady']['confidence'])
         self.assertTrue(row['timeline']['apiNeededBy']['date'])
-        self.assertLess(row['timeline']['targetRelease']['date'],row['timeline']['release']['date'])
+        self.assertEqual(row['timeline']['targetRelease']['date'],row['timeline']['release']['date'])
         build.validate(self.model)
 
     def test_old_versions_are_archived_and_redirects_stay_lightweight(self):

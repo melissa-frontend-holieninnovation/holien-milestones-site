@@ -8,27 +8,25 @@ Each delivery feature has one row with visible **Start** and **Release / target*
 
 Agreed targets are retained separately from conditional forecasts. Solid points have dated evidence or confirmation; forecast work is outlined or dashed. A forecast does not change a target, reserve a test session or record a test pass. Start dates describe the remaining-work plan unless explicitly labelled otherwise.
 
-## Agreed targets and provisional forecast
+## Target delivery plan
 
-| Agreed target | Delivery scope | Separate provisional forecast |
-| --- | --- | --- |
-| **11 December 2026** | Web V2 prototype; future-date assignment; fleet-filtered notifications; GA4 for Web and App | 11 December, subject to feature acceptance and release approval |
-| **24 December 2026** | Web V2 theme and aesthetics, preserving existing behaviour | Shared controls on 8 January; page coverage on 19 February |
-| **8 January 2027** | Order Management, order details, proof of delivery, lists and future planning | Principal packages on 19 February; remaining follow-ups on 5 March |
-| **22 January 2027** | Create Order/import and manager-controlled redistribution | 19 March |
-| **30 April 2027** | Web and Driver App V2 completion target | Currently identified full-scope forecast: **9 July 2027** |
+All planned Web and Driver App V2 features target completion by **30 April 2027**. The dated feature stages are accelerated target allocations, not capacity-validated commitments. Actual checkpoints are preserved; API required-by dates are not readiness evidence. Earlier estimates are superseded as the active schedule.
 
-These are provisional estimates, not revised commitments. They remain subject to readiness, acceptance and release approval. The target/forecast differences are visible so that the plan can be reviewed before dates are committed.
+| Target cycle | Scope |
+| --- | --- |
+| 2026-12-11 · Agreed target | Web V2 prototype, future-date assignment, fleet notifications and GA4 |
+| 2026-12-24 · Agreed target | Web V2 theme and aesthetics |
+| 2027-01-08 · Agreed target | Order Management, order details, proof of delivery, lists and future planning |
+| 2027-01-22 · Agreed target | Create Order and import; manager-controlled order redistribution |
+| 2027-02-05 · Readiness checkpoint | Release checkpoint |
+| 2027-02-19 · Proposed target | Route Planning and Roster Management; Core driver journey |
+| 2027-03-05 · Proposed target | Product scan feedback; Driver support contacts; Driver navigation and location |
+| 2027-03-19 · Proposed target | Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators |
+| 2027-04-02 · Proposed target | Driver tutorial and guided practice; Fleet Web navigation |
+| 2027-04-16 · Proposed target | Continuous lists; Management list sorting and filtering; Role templates and permissions |
+| 2027-04-30 · Completion target | Integrated V2 rollout |
 
-Delivery is every two weeks from 11 December. The 25 December window moves to **24 December** for this roadmap; later windows retain the original two-week sequence. The calendar extends through the latest forecast. **30 April is the completion target**, aligned with the fortnightly window. The February–April target plan is proposed, not capacity-validated. Later windows retain the separate baseline forecast until recalibration.
-
-## Target delivery sequence
-
-- December: visual migration and prototype validation.
-- January: OM, Edit Order/direct POD, Create Order/import and manager-controlled redistribution.
-- February: Route Planning, Roster Management and core Driver App workflow.
-- March: Driver App navigation, scanning, POD, location, recovery and operational indicators.
-- April: remaining V2 enhancements, integrated acceptance and staged rollout, targeting 30 April.
+Testing is included within each feature. Final integrated acceptance and staged rollout occupy the 19–30 April target window. Readiness, accepted scope and approval are still required. The website's independent launch approval and unresolved scope remain undated.
 
 ## Public scope
 
@@ -38,7 +36,7 @@ The prototype, aesthetic update and functional V2 increments are separate delive
 
 ## Update and verify
 
-The public input is `roadmap/schedule.json`. A feature timeline checkpoint contains only `date`, `confidence` and a short public `note`. The `release` point is the conditional forecast; `targetRelease` is the agreed target. Do not add private identifiers, feedback text, task links, internal priorities or resource assumptions.
+The public input is `roadmap/schedule.json`. A feature timeline checkpoint contains only `date`, `confidence` and a short public `note`. The `release` point is the active planned release (Target or Forecast confidence); `targetRelease` records the target. Never infer actual readiness or release approval from a planned date. Do not add private identifiers, feedback text, task links, internal priorities or resource assumptions.
 
 Run from the repository root:
 

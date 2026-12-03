@@ -1192,7 +1192,7 @@ const pairs=[
   ],
   [
     "Start / Design / Build starts /…",
-    "開始／設計／開發…"
+    "開始／設計／開始開發…"
   ],
   [
     "Start / Design / Build starts",
@@ -1200,11 +1200,11 @@ const pairs=[
   ],
   [
     "Start / Build starts / Web/App…",
-    "開始／開發／程式就緒…"
+    "開始／開始開發／Web／App 就緒…"
   ],
   [
     "Design / API due / Build starts…",
-    "設計／API 需求／開發…"
+    "設計／API 需求日／開始開發…"
   ],
   [
     "API due / Web/App ready",
@@ -1341,6 +1341,130 @@ const pairs=[
   [
     "February to April target allocations are proposed. Recalibrate the remaining work before treating them as release commitments.",
     "2 月至 4 月為建議交付順序，須重新估算剩餘工作後，才能確認各版本上線日期。"
+  ],
+  [
+    "Target allocation; remaining effort and readiness must be confirmed.",
+    "目標排程；仍須確認剩餘工作量及各階段是否就緒。"
+  ],
+  [
+    "Planned release target; acceptance and release approval required.",
+    "預計上線目標；須通過驗收並取得上線核准。"
+  ],
+  [
+    "API required by this date; readiness is not confirmed.",
+    "API 最晚須於此日就緒，目前尚未確認。"
+  ],
+  [
+    "Verification first; implementation only if a remaining gap is confirmed.",
+    "先進行驗證，確認仍有問題才安排開發。"
+  ],
+  [
+    "Target allocation; readiness, testing and release approval required.",
+    "目標排程；須確認各階段就緒、完成測試並取得上線核准。"
+  ],
+  [
+    "Feature acceptance and release approval are required.",
+    "須完成功能驗收並取得上線核准。"
+  ],
+  [
+    "Complete the visual update while preserving existing behaviour.",
+    "完成外觀更新，保留既有操作行為。"
+  ],
+  [
+    "Complete the remaining Order Management workflows and acceptance checks.",
+    "完成剩餘的訂單管理流程及驗收測試。"
+  ],
+  [
+    "Deliver both features with their existing integration and acceptance checks.",
+    "完成兩項功能的整合、驗收及交付。"
+  ],
+  [
+    "Complete integrated acceptance, staged rollout and production verification by 30 April.",
+    "4 月 30 日前完成整合驗收、分階段上線及正式環境驗證。"
+  ],
+  [
+    "Order Management, order details, proof of delivery, lists and future planning",
+    "訂單管理、訂單明細、簽收證明、清單與未來班次安排"
+  ],
+  [
+    "Create Order and import; manager-controlled order redistribution",
+    "建立與匯入訂單、管理端訂單重新分配"
+  ],
+  [
+    "Readiness · 02-05",
+    "就緒檢查 · 2/5"
+  ],
+  [
+    "Planned release",
+    "預計上線"
+  ],
+  [
+    "Each feature shows its remaining-work start, design checkpoint, API readiness or required-by date, implementation, code readiness, testing finish and planned release.",
+    "各功能分別記錄剩餘工作開始日期、設計確認、API 就緒或需求日期、開發、程式就緒、測試完成及預計上線日期。"
+  ],
+  [
+    "All planned Web and Driver App V2 features target completion by 30 April 2027. The dates are accelerated target allocations, not capacity-validated commitments.",
+    "Web 與司機 App V2 已規劃的功能均以 2027 年 4 月 30 日前完成為目標。各階段為加速交付的目標排程，尚未完成產能評估。"
+  ],
+  [
+    "Remaining work must be recalibrated against the target windows. Readiness and release approval remain required.",
+    "須依目標時程重新估算剩餘工作，各版本仍須確認就緒並取得上線核准。"
+  ],
+  [
+    "All dated V2 features are planned within the April deadline. Target allocations require capacity validation, readiness and acceptance.",
+    "所有已排程的 V2 功能均以四月底前完成為目標。須確認產能、各階段就緒及驗收結果。"
+  ],
+  [
+    "V2 completion target: 30 Apr 2027. Feature dates are target allocations; capacity validation remains open.",
+    "V2 完成目標：2027 年 4 月 30 日。各功能日期為目標排程，尚待確認產能。"
+  ],
+  [
+    "Feature dates are target allocations; capacity validation remains open.",
+    "各功能日期為目標排程，尚待確認產能。"
+  ],
+  [
+    "The Gantt shows the accelerated feature-level target schedule. February to April allocations are not booked releases; readiness and capacity must be confirmed.",
+    "甘特圖呈現各功能的加速交付目標時程。2 月至 4 月的交付安排尚未確認上線，仍須確認各階段就緒及產能。"
+  ],
+  [
+    "Agreed targets remain 11 December, 24 December, 8 January for OM and 22 January for Create Order / Order Redistribution. All planned V2 work targets completion by 30 April. Each release still needs readiness, accepted scope and approval.",
+    "原定目標維持 12 月 11 日、12 月 24 日、1 月 8 日（訂單管理）及 1 月 22 日（建立訂單／訂單重新分配）。所有已規劃的 V2 工作均以 4 月 30 日前完成為目標。各版本仍須確認就緒、通過驗收並取得核准。"
+  ],
+  [
+    "One row per delivery feature. Target stage dates and verified checkpoints are shown separately.",
+    "每列呈現一項功能，分別標示目標日期及已有紀錄的檢查點。"
+  ],
+  [
+    "Solid = evidenced / confirmed · Dashed = target / forecast · Readiness and acceptance required",
+    "實線＝已有紀錄或已確認 · 虛線＝目標／預估 · 須確認就緒及驗收"
+  ],
+  [
+    "Solid = evidenced / confirmed · Dashed = target / forecast · Blank dates remain open",
+    "實線＝已有紀錄或已確認 · 虛線＝目標／預估 · 空白＝日期未定"
+  ],
+  [
+    "Target · 02-19",
+    "目標 · 2/19"
+  ],
+  [
+    "Target · 03-05",
+    "目標 · 3/5"
+  ],
+  [
+    "Target · 03-19",
+    "目標 · 3/19"
+  ],
+  [
+    "Target · 04-02",
+    "目標 · 4/2"
+  ],
+  [
+    "Target · 04-16",
+    "目標 · 4/16"
+  ],
+  [
+    "API due / Build starts / Web/Ap…",
+    "API 需求日／開始開發／Web／App 就緒…"
   ]
 ];
 const makeTranslator=function makeTranslator(pairs) {

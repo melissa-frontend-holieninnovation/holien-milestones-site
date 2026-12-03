@@ -252,13 +252,13 @@ def render(model, baseline_path=None, *, inline=False):
         'font-family': 'ui-sans-serif, Inter, Helvetica, Arial, sans-serif',
         'data-begin': begin.isoformat(), 'data-end': until.isoformat(),
         'data-axis-left': str(AXIS_LEFT), 'data-day-width': str(DAY)})
-    description(root, 'One row per delivery feature. Agreed targets and provisional stage dates are shown separately.')
+    description(root, 'One row per delivery feature. Target stage dates and verified checkpoints are shown separately.')
     node(root, 'rect', width='100%', height='100%', fill='#FFFFFF')
     label(root, 24, 36, 'SenditGo · Current roadmap', 22, font_weight=700, fill='#111827')
     deliveries = ', '.join(date.fromisoformat(c[0][:10]).strftime('%-d %b') for c in model['cycles'][:4])
     label(root, 24, 58, f'{begin:%d %b %Y} – {until:%d %b %Y} · Agreed delivery targets: {deliveries}', 12, fill='#6B7280')
     label(root, 24, 77, 'One feature per row · Design / API / implementation / testing / release · Unknown dates stay open', 11, fill='#536777')
-    label(root, 24, 94, 'Solid = evidenced / confirmed · Dashed = forecast · Agreed targets remain visible when the forecast differs', 11, fill='#536777')
+    label(root, 24, 94, 'Solid = evidenced / confirmed · Dashed = target / forecast · Readiness and acceptance required', 11, fill='#536777')
     scoped = node(root, 'g', id='current-scope')
     header_y = 120
     node(scoped, 'rect', x=0, y=header_y, width=width, height=48, fill='#F8FAFC')
