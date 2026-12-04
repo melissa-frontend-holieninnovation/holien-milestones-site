@@ -205,6 +205,8 @@ portfolioChart.addEventListener('click',event=>{
   const href=feature.getAttribute('href') || '';
   const targetId=feature.getAttribute('data-feature-id') || href.split('#')[1];
   if (byId.has(targetId)) {
+    if (feature.hasAttribute('data-notion-direct')) { hideTooltip(); return; }
+    if (internalTicketLinks) { event.preventDefault(); hideTooltip(); ticketStatus.textContent=ticketText('Ticket link missing. Load the current internal map.','缺少工單連結，請載入最新版。'); return; }
     event.preventDefault();
     hideTooltip();
     navigateToFeature(targetId);
@@ -383,6 +385,7 @@ function render() {
     timeline.append(group);
   });
   if (!visible.length) timeline.append(node('p','No records match these filters.','empty'));
+  applyInternalTicketLinks();
 }
 function navigateToFeature(id,updateHash=true) {
   if (!byId.has(id)) return;
@@ -441,6 +444,93 @@ get('previous').setAttribute('aria-label',tx('Previous four weeks'));
 get('next').setAttribute('aria-label',tx('Next four weeks'));
 window.addEventListener('resize',updatePeriod);
 window.addEventListener('hashchange',reveal);
+// Internal ticket links: a local, user-selected map, never public roadmap data.
+let internalTicketLinks = null;
+let internalChartUrl = null;
+const ticketSessionKey = 'holien-roadmap-internal-links-v1';
+const ticketZh = document.documentElement.lang === 'zh-TW';
+const ticketText = (en,zh) => ticketZh ? zh : en;
+const ticketControls = document.createElement('div');
+ticketControls.setAttribute('data-no-translate','');
+ticketControls.style.cssText='display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0;font-size:12px';
+const ticketLoad = document.createElement('button');
+ticketLoad.type='button';
+ticketLoad.textContent=ticketText('Load internal ticket links','載入內部工單連結');
+const ticketFile = document.createElement('input');
+ticketFile.type='file';ticketFile.accept='.json,application/json';ticketFile.hidden=true;
+const ticketClear = document.createElement('button');
+ticketClear.type='button';ticketClear.textContent=ticketText('Clear links','清除連結');ticketClear.hidden=true;
+const ticketStatus = document.createElement('span');ticketStatus.setAttribute('role','status');
+ticketStatus.textContent=ticketText('Public view','公開版本');
+ticketControls.append(ticketLoad,ticketFile,ticketClear,ticketStatus);
+filters.insertAdjacentElement('beforebegin',ticketControls);
+const originalChartHref=get('full-size-chart').getAttribute('href');
+const originalChartTarget=get('full-size-chart').getAttribute('target');
+const originalChartRel=get('full-size-chart').getAttribute('rel');
+function validateInternalTicketMap(input){
+  if(!input || input.version!==1 || !input.links || typeof input.links!=='object' || Array.isArray(input.links))throw Error('Invalid ticket map');
+  const result=Object.create(null);
+  for(const [id,url] of Object.entries(input.links)){
+    if(!byId.has(id))continue;
+    if(typeof url!=='string' || !/^https:\/\/app\.notion\.com\/p\/[a-f0-9]{32}$/i.test(url))throw Error('Invalid ticket destination');
+    result[id]=url;
+  }
+  if(!Object.keys(result).length)throw Error('No matching features');
+  return result;
+}
+function setTicketAnchor(anchor,id){
+  const destination=internalTicketLinks?.[id];
+  anchor.setAttribute('data-ticket-feature',id);
+  if(destination){anchor.setAttribute('href',destination);anchor.setAttribute('target','_blank');anchor.setAttribute('rel','noopener noreferrer');anchor.setAttribute('data-notion-direct','true');}
+  else{anchor.setAttribute('href','#'+id);anchor.removeAttribute('target');anchor.removeAttribute('rel');anchor.removeAttribute('data-notion-direct');}
+}
+function applyInternalTicketLinks(){
+  for(const anchor of portfolioChart.querySelectorAll('a[data-feature-id]'))setTicketAnchor(anchor,anchor.getAttribute('data-feature-id'));
+  for(const anchor of document.querySelectorAll('a[href^="#"],a[data-ticket-feature]')){
+    if(anchor.closest('#portfolio-chart'))continue;
+    const id=anchor.getAttribute('data-ticket-feature') || anchor.getAttribute('href').slice(1);
+    if(byId.has(id))setTicketAnchor(anchor,id);
+  }
+  ticketClear.hidden=!internalTicketLinks;
+  if(internalTicketLinks){
+    const count=[...chartIds].filter(id=>internalTicketLinks[id]).length;
+    const missing=chartIds.size-count;
+    ticketStatus.textContent=ticketText('Internal links: '+count+'/'+chartIds.size+' dated features'+(missing?' · missing links: '+missing:''),'內部工單連結：'+count+'/'+chartIds.size+' 項已排程功能'+(missing?'・缺少連結：'+missing:''));
+  }else ticketStatus.textContent=ticketText('Public view','公開版本');
+}
+function setInternalChartLink(){
+  const full=get('full-size-chart');
+  if(internalChartUrl){URL.revokeObjectURL(internalChartUrl);internalChartUrl=null;}
+  if(internalTicketLinks){
+    const snapshot=chartSvg.cloneNode(true);
+    snapshot.setAttribute('xmlns','http://www.w3.org/2000/svg');
+    for(const bar of snapshot.querySelectorAll('[data-filtered-out]'))bar.removeAttribute('data-filtered-out');
+    internalChartUrl=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(snapshot)],{type:'image/svg+xml;charset=utf-8'}));
+    full.setAttribute('href',internalChartUrl);full.setAttribute('target','_blank');full.setAttribute('rel','noopener noreferrer');
+  }else{
+    full.setAttribute('href',originalChartHref);
+    for(const [name,value] of [['target',originalChartTarget],['rel',originalChartRel]]){if(value===null)full.removeAttribute(name);else full.setAttribute(name,value);}
+  }
+}
+function activateInternalTicketMap(input,save=true){
+  internalTicketLinks=validateInternalTicketMap(input);
+  if(save){try{sessionStorage.setItem(ticketSessionKey,JSON.stringify({version:1,links:internalTicketLinks}));}catch{}}
+  applyInternalTicketLinks();setInternalChartLink();
+}
+ticketLoad.addEventListener('click',()=>ticketFile.click());
+ticketFile.addEventListener('change',async()=>{
+  try{const file=ticketFile.files?.[0];if(!file)return;if(file.size>100000)throw Error('Ticket map too large');activateInternalTicketMap(JSON.parse(await file.text()));}
+  catch{ticketStatus.textContent=ticketText('Invalid map. Existing links unchanged.','工單連結檔無效，保留原有連結。');}
+  finally{ticketFile.value='';}
+});
+ticketClear.addEventListener('click',()=>{internalTicketLinks=null;try{sessionStorage.removeItem(ticketSessionKey);}catch{}applyInternalTicketLinks();setInternalChartLink();});
+// A private standalone copy may contain a validated map; the public build never does.
+try{
+  const embedded=get('internal-ticket-map');
+  const saved=embedded ? embedded.textContent : sessionStorage.getItem(ticketSessionKey);
+  if(saved)activateInternalTicketMap(JSON.parse(saved),false);
+}catch{}
+
 weekly = window.roadmapLocale?.restore() || false;
 render();
 reveal();

@@ -48,3 +48,18 @@ assert.equal(zh('Operational enhancements'),'營運功能強化');
 assert.equal(zh('Enhance navigation recovery after address changes and optimise location visibility.'),'強化地址變更後的導航復原，並最佳化定位資訊顯示。');
 assert.equal(zh('Optimise continuous list navigation.'),'最佳化連續清單的瀏覽操作。');
 console.log('Locale and schedule parity checks passed.');
+// Internal ticket navigation is opt-in and must never publish the private map.
+const vm=require('node:vm');
+const script=read('timeline.js');
+assert.ok(!html.includes('id="internal-ticket-map"'),'Public build must not embed the private map');
+assert.ok(!/https:\/\/app\.notion\.com\/p\/[a-f0-9]{32}/i.test(html),'Public build must not contain ticket destinations');
+const validator=script.match(/function validateInternalTicketMap\(input\)\{[\s\S]*?\n\}/)?.[0];
+assert.ok(validator,'Ticket-map validation is required');
+const knownId=model.features.find(f=>f.timeline?.visibility==='active').id;
+const fakeUrl='https://app.notion.com/p/'+'a'.repeat(32);
+const validate=vm.runInNewContext(validator+';validateInternalTicketMap',{byId:new Map([[knownId,{}]])});
+assert.equal(validate({version:1,links:{[knownId]:fakeUrl}})[knownId],fakeUrl);
+assert.throws(()=>validate({version:1,links:{[knownId]:'https://example.invalid/'}}));
+assert.throws(()=>validate({version:1,links:{unknown:fakeUrl}}));
+assert.ok(script.includes("if (feature.hasAttribute('data-notion-direct')) { hideTooltip(); return; }"),'A linked Gantt row must use native navigation, not scroll to details');
+console.log('Internal ticket-map privacy and click-routing checks passed.');
