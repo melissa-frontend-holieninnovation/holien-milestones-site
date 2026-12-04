@@ -43,7 +43,7 @@ class RoadmapTest(unittest.TestCase):
         self.assertEqual(deadline, self.model['end'])
         for row in self.model['features']:
             timeline = row.get('timeline', {})
-            if timeline.get('visibility') != 'active':
+            if timeline.get('visibility') != 'active' or row['id'].startswith('SITE-'):
                 continue
             for point in timeline.values():
                 if isinstance(point, dict) and point.get('date'):
@@ -70,8 +70,9 @@ class RoadmapTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'every fortnightly window'):build.validate(model)
 
     def test_public_export_contains_only_generic_feature_schedule(self):
-        self.assertEqual(41,len(self.model['features']))
-        self.assertEqual(35,sum(r.get('timeline',{}).get('visibility')=='active' for r in self.model['features']))
+        self.assertEqual(44,len(self.model['features']))
+        self.assertEqual(35,sum(r.get('timeline',{}).get('visibility')=='active' and not r['id'].startswith('SITE-') for r in self.model['features']))
+        self.assertEqual(36,sum(r.get('timeline',{}).get('visibility')=='active' for r in self.model['features']))
         self.assertTrue(set(NEW_FORECASTS) <= {r['id'] for r in self.model['features']})
         for row in self.model['features']:
             self.assertTrue(set(row)<=build.FIELDS|{'timeline'})
@@ -81,12 +82,24 @@ class RoadmapTest(unittest.TestCase):
             self.assertEqual([],row.get('timeline',{}).get('relatedIds',[]))
         self.assertNotRegex(json.dumps(self.model),r'https?://|\b(?:Main|Web|API|ticket|report)\s*#[0-9]+|\bAU[ -]?[0-9]+\b|agent.days|resourcePool|queueRank')
 
-    def test_website_review_does_not_become_a_launch_date(self):
+    def test_website_live_and_parked_scope_distinct(self):
         rows={r['id']:r for r in self.model['features']}
         self.assertEqual('2026-12-02',rows['SITE-DEV']['actual'])
-        for ident in ('SITE-COPY','SITE-PRIVACY','SITE-ENQUIRY','SITE-DISCOVERY','SITE-LAUNCH'):
-            self.assertEqual('',rows[ident]['release'])
-            self.assertEqual('',rows[ident]['start'])
+        launch=rows['SITE-LAUNCH']
+        self.assertEqual('2026-12-03',launch['actual'])
+        self.assertEqual('2026-12-03',launch['timeline']['release']['date'])
+        self.assertEqual('Actual',launch['timeline']['release']['confidence'])
+        self.assertEqual('2026-12-04',launch['timeline']['decisionReview']['date'])
+        for ident in ('SITE-DEV','SITE-COPY','SITE-PRIVACY','SITE-ENQUIRY'):
+            self.assertEqual('supporting',rows[ident]['timeline']['visibility'])
+        for ident in ('SITE-DISCOVERY','SITE-TRACKING','SITE-PORTALS','SITE-CUSTOMER'):
+            row=rows[ident]
+            self.assertEqual('deferred',row['timeline']['visibility'])
+            self.assertEqual('',row['release'])
+            self.assertEqual('',row['start'])
+            self.assertEqual('',row['actual'])
+        for ident in ('SITE-TRACKING','SITE-PORTALS','SITE-CUSTOMER'):
+            self.assertEqual('Parked',rows[ident]['status'])
 
     def test_validation_rejects_fabricated_readiness_and_reversed_dates(self):
         model=copy.deepcopy(self.model);row=next(r for r in model['features'] if r['id']=='OM-WORKFLOW')

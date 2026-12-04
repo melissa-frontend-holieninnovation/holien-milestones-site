@@ -28,9 +28,12 @@ const clean=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#x27;/g,
 const staticText=[...body.matchAll(/>([^<>]+)</g)].map(m=>clean(m[1])).filter(Boolean);
 const attrs=[...body.matchAll(/(?:aria-label|data-marker-title|data-note|title|placeholder)="([^"]+)"/g)].map(m=>clean(m[1]));
 const data=[...model.lanes,...model.features.flatMap(f=>[f.title,f.scope,f.lane,f.group,f.status,f.confidence,...f.surfaces,f.timeline?.note,...Object.values(f.timeline||{}).flatMap(v=>v&&typeof v==='object'&&!Array.isArray(v)?[v.note,v.confidence]:[])]),...model.cycles.flat(),...model.outlook.flat(),...model.milestones.flat(),...model.path,...model.markers.flatMap(m=>[m.title,m.note])].filter(Boolean);
-const missing=[...new Set([...staticText,...attrs,...data].filter(s=>/[A-Za-z]/.test(zh(s).replace(/\b(?:SenditGo|HOLIEN|Fleet|Web|App|V2|API|GA4|QA|Android|iOS|POD|JavaScript|English|OM|AM|PM)\b/g,''))))];
+const missing=[...new Set([...staticText,...attrs,...data].filter(s=>/[A-Za-z]/.test(zh(s).replace(/\b(?:SenditGo|HOLIEN|Fleet|Web|App|V2|API|GA4|QA|Android|iOS|POD|JavaScript|English|OM|AM|PM|QR|ETA|Excel|Carrier|Shipper|Consignee)\b/g,''))))];
 assert.deepEqual(missing,[],'All current display strings must be translated; update locale.js for new scope');
-assert.equal(model.features.filter(f=>f.timeline?.visibility==='active').length,35);
+assert.equal(model.features.filter(f=>f.timeline?.visibility==='active'&&!f.id.startsWith('SITE-')).length,35);
+assert.equal(model.features.filter(f=>f.timeline?.visibility==='active').length,36);
+assert.equal(zh('Public delivery tracking and QR access'),'公開配送查件與 QR 入口');
+assert.equal(zh('Parked'),'暫緩');
 assert.equal(zh('Multi-order driver reporting'),'多筆訂單司機回報');
 assert.equal(zh('Conditional'),'有條件');
 assert.ok(read('timeline.js').includes('new Option(tx(value), value)'),'Filter values stay canonical');

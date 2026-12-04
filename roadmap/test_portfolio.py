@@ -41,7 +41,6 @@ class PortfolioTest(unittest.TestCase):
         self.assertEqual(before,self.model)
         links=self.svg.findall('.//{*}a[@data-feature-id]')
         expected={r['id'] for r in self.model['features'] if r.get('timeline',{}).get('visibility')=='active'}
-        expected.add('SITE-DEV')
         self.assertEqual(expected,{a.get('data-feature-id') for a in links})
         self.assertEqual(len(expected),len(links))
         for old in ('QA-AU-GAPS','QA-RETEST','QA-IOS-GA4','V1-OM-RETEST','V2-UAT'):
@@ -104,15 +103,15 @@ class PortfolioTest(unittest.TestCase):
         self.assertEqual('',link.get('data-finish'))
         self.assertIn('Not dated',' '.join(link.itertext()))
 
-    def test_website_checkpoint_preserves_evidence_without_inventing_launch_dates(self):
-        link=self.svg.find(".//{*}a[@data-feature-id='SITE-DEV']")
+    def test_website_publication_preserves_actual_and_review_dates(self):
+        link=self.svg.find(".//{*}a[@data-feature-id='SITE-LAUNCH']")
         self.assertEqual('',link.get('data-start'))
-        self.assertEqual('',link.get('data-finish'))
-        self.assertIsNotNone(link.find(".//*[@data-stage-key='recordedCheckpoint']"))
+        self.assertEqual('2026-12-03',link.get('data-finish'))
+        self.assertEqual('2026-12-04',link.find(".//*[@data-stage-key='decisionReview']").get('data-day'))
+        self.assertEqual('2026-12-03',link.find(".//*[@data-stage-key='release']").get('data-day'))
         self.assertEqual([],link.findall('.//{*}rect[@data-stage-segment]'))
-        text=' '.join(link.itertext())
-        self.assertIn('Website design and accessibility review',text)
-        self.assertIn('Review · 2 Dec',text)
+        for ident in ('SITE-DEV','SITE-COPY','SITE-PRIVACY','SITE-ENQUIRY','SITE-DISCOVERY','SITE-TRACKING','SITE-PORTALS','SITE-CUSTOMER'):
+            self.assertIsNone(self.svg.find(f".//{{*}}a[@data-feature-id='{ident}']"))
 
     def test_feature_order_uses_stage_start_and_stable_id(self):
         model,row=self.example()

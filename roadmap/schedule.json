@@ -2214,7 +2214,12 @@
       "release": "",
       "actual": "2026-12-02",
       "scope": "Recorded design and accessibility review. Further review dates remain open.",
-      "dependencies": []
+      "dependencies": [],
+      "timeline": {
+        "visibility": "supporting",
+        "relatedIds": [],
+        "note": "Earlier design review retained as supporting evidence."
+      }
     },
     {
       "id": "SITE-COPY",
@@ -2224,16 +2229,21 @@
       "surfaces": [
         "Website"
       ],
-      "status": "Date open",
+      "status": "Review recorded",
       "start": "",
       "finish": "",
       "confidence": "TBD",
       "release": "",
       "actual": "",
-      "scope": "Review website content and product claims before launch.",
+      "scope": "Published marketing content; remaining claims review belongs to website maintenance.",
       "dependencies": [
         "SITE-DEV"
-      ]
+      ],
+      "timeline": {
+        "visibility": "supporting",
+        "relatedIds": [],
+        "note": "Reviewed on 4 Dec; outstanding claims remain subject to verification."
+      }
     },
     {
       "id": "SITE-PRIVACY",
@@ -2243,14 +2253,19 @@
       "surfaces": [
         "Website"
       ],
-      "status": "Date open",
+      "status": "Review recorded",
       "start": "",
       "finish": "",
       "confidence": "TBD",
       "release": "",
       "actual": "",
-      "scope": "Complete the privacy notice review before launch.",
-      "dependencies": []
+      "scope": "Published website privacy wording; hosting and handling follow-up remains open.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "supporting",
+        "relatedIds": [],
+        "note": "Reviewed on 4 Dec; legal and infrastructure follow-up remains separate."
+      }
     },
     {
       "id": "SITE-ENQUIRY",
@@ -2260,55 +2275,73 @@
       "surfaces": [
         "Website"
       ],
-      "status": "Date open",
+      "status": "Conditional",
       "start": "",
       "finish": "",
       "confidence": "TBD",
       "release": "",
       "actual": "",
-      "scope": "Verify successful delivery of website enquiries.",
-      "dependencies": []
+      "scope": "Early access is live; automated enquiry delivery remains open.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "supporting",
+        "relatedIds": [],
+        "note": "Enquiry service readiness remains part of website maintenance."
+      }
     },
     {
       "id": "SITE-DISCOVERY",
-      "title": "Search, performance and analytics",
+      "title": "Website stabilisation and monitoring",
       "lane": "Official Website",
       "group": "Website launch readiness",
       "surfaces": [
         "Website"
       ],
-      "status": "Date open",
+      "status": "In progress",
       "start": "",
       "finish": "",
       "confidence": "TBD",
       "release": "",
       "actual": "",
-      "scope": "Verify website discovery, performance and analytics.",
-      "dependencies": [
-        "SITE-DEV"
-      ]
+      "scope": "Hosting, enquiry delivery, search and analytics follow-up.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "deferred",
+        "relatedIds": [],
+        "note": "Ongoing maintenance; no additional delivery date assigned."
+      }
     },
     {
       "id": "SITE-LAUNCH",
-      "title": "Website launch approval",
+      "title": "Official website live",
       "lane": "Official Website",
       "group": "Website launch readiness",
       "surfaces": [
         "Website"
       ],
-      "status": "Date open",
-      "start": "",
-      "finish": "",
-      "confidence": "TBD",
-      "release": "",
-      "actual": "",
-      "scope": "Launch after the required website checks and approval.",
-      "dependencies": [
-        "SITE-COPY",
-        "SITE-PRIVACY",
-        "SITE-ENQUIRY",
-        "SITE-DISCOVERY"
-      ]
+      "status": "Released",
+      "start": "2026-12-03",
+      "finish": "2026-12-03",
+      "confidence": "Actual",
+      "release": "2026-12-03",
+      "actual": "2026-12-03",
+      "scope": "Marketing website, privacy and early access published. Reviewed 4 Dec.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "active",
+        "relatedIds": [],
+        "note": "Marketing website publication is separate from portal acceptance.",
+        "decisionReview": {
+          "date": "2026-12-04",
+          "confidence": "Actual",
+          "note": "Current public website reviewed."
+        },
+        "release": {
+          "date": "2026-12-03",
+          "confidence": "Actual",
+          "note": "Marketing website published."
+        }
+      }
     },
     {
       "id": "APP-WAREHOUSE-RETURN",
@@ -2597,6 +2630,78 @@
           "confidence": "TBD",
           "note": "Date not confirmed."
         }
+      }
+    },
+    {
+      "id": "SITE-TRACKING",
+      "title": "Public delivery tracking and QR access",
+      "lane": "Official Website",
+      "group": "Customer website features",
+      "surfaces": [
+        "Website",
+        "Web",
+        "API"
+      ],
+      "status": "Parked",
+      "start": "",
+      "finish": "",
+      "confidence": "TBD",
+      "release": "",
+      "actual": "",
+      "scope": "Tracking number and QR lookup, delivery status, ETA and history.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "deferred",
+        "relatedIds": [],
+        "note": "Future scope; capacity and acceptance remain open."
+      }
+    },
+    {
+      "id": "SITE-PORTALS",
+      "title": "Role-based portal entry",
+      "lane": "Official Website",
+      "group": "Customer website features",
+      "surfaces": [
+        "Website",
+        "Web",
+        "API"
+      ],
+      "status": "Parked",
+      "start": "",
+      "finish": "",
+      "confidence": "TBD",
+      "release": "",
+      "actual": "",
+      "scope": "Carrier, Shipper and Consignee entry with role-specific access.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "deferred",
+        "relatedIds": [],
+        "note": "Future scope; capacity and acceptance remain open."
+      }
+    },
+    {
+      "id": "SITE-CUSTOMER",
+      "title": "Customer portal workflows",
+      "lane": "Official Website",
+      "group": "Customer website features",
+      "surfaces": [
+        "Website",
+        "Web",
+        "API"
+      ],
+      "status": "Parked",
+      "start": "",
+      "finish": "",
+      "confidence": "TBD",
+      "release": "",
+      "actual": "",
+      "scope": "Order creation, Excel import, order history, billing and received deliveries.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "deferred",
+        "relatedIds": [],
+        "note": "Future scope; capacity and acceptance remain open."
       }
     }
   ]
