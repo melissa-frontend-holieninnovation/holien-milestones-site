@@ -6,6 +6,8 @@ from graphlib import CycleError
 from xml.etree import ElementTree
 import build
 
+NEW_FORECASTS = {'APP-WAREHOUSE-RETURN': '2026-12-24', 'APP-SHIFT-SESSION': '2026-12-24', 'APP-ORDER-ELIGIBILITY': '2027-01-08', 'APP-SIGNOFF-RECOVERY': '2027-02-19', 'APP-MULTI-ORDER-REPORTING': '2027-04-16'}
+
 class RoadmapTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -47,8 +49,14 @@ class RoadmapTest(unittest.TestCase):
                 if isinstance(point, dict) and point.get('date'):
                     self.assertLessEqual(point['date'], deadline, row['id'])
             if timeline.get('release', {}).get('date'):
-                self.assertEqual(timeline['release']['date'], timeline['targetRelease']['date'])
-                self.assertEqual('Target', timeline['release']['confidence'])
+                if row['id'] in NEW_FORECASTS:
+                    self.assertEqual(NEW_FORECASTS[row['id']], timeline['release']['date'])
+                    self.assertEqual('Forecast', timeline['release']['confidence'])
+                    self.assertEqual('2026-12-11' if row['id']=='APP-WAREHOUSE-RETURN' else '', timeline.get('targetRelease', {}).get('date', ''))
+                    self.assertEqual('', row['actual'])
+                else:
+                    self.assertEqual(timeline['release']['date'], timeline['targetRelease']['date'])
+                    self.assertEqual('Target', timeline['release']['confidence'])
         self.assertNotIn('2027-07-09', json.dumps(self.model))
 
     def test_fortnightly_calendar_keeps_the_december_exception(self):
@@ -62,8 +70,9 @@ class RoadmapTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'every fortnightly window'):build.validate(model)
 
     def test_public_export_contains_only_generic_feature_schedule(self):
-        self.assertEqual(36,len(self.model['features']))
-        self.assertEqual(30,sum(r.get('timeline',{}).get('visibility')=='active' for r in self.model['features']))
+        self.assertEqual(41,len(self.model['features']))
+        self.assertEqual(35,sum(r.get('timeline',{}).get('visibility')=='active' for r in self.model['features']))
+        self.assertTrue(set(NEW_FORECASTS) <= {r['id'] for r in self.model['features']})
         for row in self.model['features']:
             self.assertTrue(set(row)<=build.FIELDS|{'timeline'})
             self.assertFalse(re.match(r'(AU|QA)-\d',row['id']))

@@ -2,6 +2,21 @@
 // Display-only Taiwan Traditional Chinese; keep model IDs, dates and filter values canonical.
 (()=>{
 const pairs=[
+  ["Warehouse return and GPS continuity", "回倉與定位連續性"],
+  ["Driver sign-in continuity", "司機登入狀態延續"],
+  ["Manually completed order visibility", "手動完成訂單的顯示規則"],
+  ["Sign-off after itinerary changes", "行程異動後的簽收復原"],
+  ["Multi-order driver reporting", "多筆訂單司機回報"],
+  ["Complete the remaining warehouse return and navigation continuity checks.", "完成剩餘回倉與導航連續性驗證。"],
+  ["Verify sign-in continuity after shift changes.", "驗證換班後登入狀態延續。"],
+  ["Keep completed orders out of active driver work.", "將已完成訂單排除於司機待辦作業。"],
+  ["Recover sign-off safely after route changes.", "行程異動後安全恢復簽收流程。"],
+  ["Support eligible order selection and independent reporting receipts.", "支援符合資格的訂單選取及逐筆回報回執。"],
+  ["In progress", "進行中"],
+  ["Conditional", "有條件"],
+  ["Awaiting decision", "待決策"],
+  ["Conditional release forecast; readiness, acceptance and release approval are required.", "條件式上線預估，須確認就緒、通過驗收並取得上線核准。"],
+  ["Additional driver workflow scope is shown as conditional forecasts. Existing targets remain unchanged; capacity validation is open.", "新增司機作業範圍以條件式預估呈現，原定目標不變，產能仍待確認。"],
   [
     "SenditGo · Current roadmap",
     "SenditGo · 交付路線圖"

@@ -30,7 +30,9 @@ const attrs=[...body.matchAll(/(?:aria-label|data-marker-title|data-note|title|p
 const data=[...model.lanes,...model.features.flatMap(f=>[f.title,f.scope,f.lane,f.group,f.status,f.confidence,...f.surfaces,f.timeline?.note,...Object.values(f.timeline||{}).flatMap(v=>v&&typeof v==='object'&&!Array.isArray(v)?[v.note,v.confidence]:[])]),...model.cycles.flat(),...model.outlook.flat(),...model.milestones.flat(),...model.path,...model.markers.flatMap(m=>[m.title,m.note])].filter(Boolean);
 const missing=[...new Set([...staticText,...attrs,...data].filter(s=>/[A-Za-z]/.test(zh(s).replace(/\b(?:SenditGo|HOLIEN|Fleet|Web|App|V2|API|GA4|QA|Android|iOS|POD|JavaScript|English|OM|AM|PM)\b/g,''))))];
 assert.deepEqual(missing,[],'All current display strings must be translated; update locale.js for new scope');
-assert.equal(model.features.filter(f=>f.timeline?.visibility==='active').length,30);
+assert.equal(model.features.filter(f=>f.timeline?.visibility==='active').length,35);
+assert.equal(zh('Multi-order driver reporting'),'多筆訂單司機回報');
+assert.equal(zh('Conditional'),'有條件');
 assert.ok(read('timeline.js').includes('new Option(tx(value), value)'),'Filter values stay canonical');
 assert.ok(read('timeline.js').includes('window.roadmapLocale?.zh(source)'),'Search uses both languages');
 assert.ok(read('template.html').includes('{{locale}}'),'Rebuild preserves localization');

@@ -1,5 +1,5 @@
 {
-  "updated": "03 Dec 2026",
+  "updated": "04 Dec 2026",
   "begin": "2026-12-01",
   "end": "2027-04-30",
   "lanes": [
@@ -225,7 +225,8 @@
     "Testing belongs to its feature. Separate QA session reservations are not presented as feature delivery bars.",
     "All planned Web and Driver App V2 features target completion by 30 April 2027. The dates are accelerated target allocations, not capacity-validated commitments.",
     "The delivery cadence is every two weeks from 11 December, with the explicit 24 December exception.",
-    "Remaining work must be recalibrated against the target windows. Readiness and release approval remain required."
+    "Remaining work must be recalibrated against the target windows. Readiness and release approval remain required.",
+    "Additional driver workflow scope is shown as conditional forecasts. Existing targets remain unchanged; capacity validation is open."
   ],
   "features": [
     {
@@ -2308,6 +2309,295 @@
         "SITE-ENQUIRY",
         "SITE-DISCOVERY"
       ]
+    },
+    {
+      "id": "APP-WAREHOUSE-RETURN",
+      "title": "Warehouse return and GPS continuity",
+      "lane": "Operational enhancements",
+      "group": "Driver recovery",
+      "surfaces": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "status": "In progress",
+      "start": "2026-12-07",
+      "finish": "2026-12-24",
+      "confidence": "Forecast",
+      "release": "2026-12-24",
+      "actual": "",
+      "scope": "Complete the remaining warehouse return and navigation continuity checks.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "active",
+        "relatedIds": [],
+        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "start": {
+          "date": "2026-12-07",
+          "confidence": "Forecast",
+          "note": "Provisional start of the remaining work."
+        },
+        "apiNeededBy": {
+          "date": "2026-12-07",
+          "confidence": "Forecast",
+          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+        },
+        "implementationStart": {
+          "date": "2026-12-07",
+          "confidence": "Forecast",
+          "note": "Provisional implementation start."
+        },
+        "webAppReady": {
+          "date": "2026-12-08",
+          "confidence": "Forecast",
+          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+        },
+        "testingFinish": {
+          "date": "2026-12-11",
+          "confidence": "Forecast",
+          "note": "Provisional completion of the feature acceptance checks."
+        },
+        "release": {
+          "date": "2026-12-24",
+          "confidence": "Forecast",
+          "note": "Conditional release forecast; readiness, acceptance and release approval are required."
+        },
+        "apiReady": {
+          "date": "",
+          "confidence": "TBD",
+          "note": "Date not confirmed."
+        },
+        "targetRelease": {
+          "date": "2026-12-11",
+          "confidence": "Target",
+          "note": "Planned release target; acceptance and release approval required."
+        }
+      }
+    },
+    {
+      "id": "APP-SHIFT-SESSION",
+      "title": "Driver sign-in continuity",
+      "lane": "Operational enhancements",
+      "group": "Driver recovery",
+      "surfaces": [
+        "Android",
+        "iOS"
+      ],
+      "status": "Conditional",
+      "start": "2026-12-14",
+      "finish": "2026-12-24",
+      "confidence": "Forecast",
+      "release": "2026-12-24",
+      "actual": "",
+      "scope": "Verify sign-in continuity after shift changes.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "active",
+        "relatedIds": [],
+        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "start": {
+          "date": "2026-12-14",
+          "confidence": "Forecast",
+          "note": "Provisional start of the remaining work."
+        },
+        "apiNeededBy": {
+          "date": "2026-12-15",
+          "confidence": "Forecast",
+          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+        },
+        "webAppReady": {
+          "date": "2026-12-16",
+          "confidence": "Forecast",
+          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+        },
+        "testingFinish": {
+          "date": "2026-12-17",
+          "confidence": "Forecast",
+          "note": "Provisional completion of the feature acceptance checks."
+        },
+        "release": {
+          "date": "2026-12-24",
+          "confidence": "Forecast",
+          "note": "Conditional release forecast; readiness, acceptance and release approval are required."
+        },
+        "apiReady": {
+          "date": "",
+          "confidence": "TBD",
+          "note": "Date not confirmed."
+        }
+      }
+    },
+    {
+      "id": "APP-ORDER-ELIGIBILITY",
+      "title": "Manually completed order visibility",
+      "lane": "Operational enhancements",
+      "group": "Order operations",
+      "surfaces": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "status": "In progress",
+      "start": "2026-12-14",
+      "finish": "2027-01-08",
+      "confidence": "Forecast",
+      "release": "2027-01-08",
+      "actual": "",
+      "scope": "Keep completed orders out of active driver work.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "active",
+        "relatedIds": [],
+        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "start": {
+          "date": "2026-12-14",
+          "confidence": "Forecast",
+          "note": "Provisional start of the remaining work."
+        },
+        "apiNeededBy": {
+          "date": "2026-12-14",
+          "confidence": "Forecast",
+          "note": "Conditional date by which the API is needed; this is not a readiness confirmation."
+        },
+        "implementationStart": {
+          "date": "2026-12-14",
+          "confidence": "Forecast",
+          "note": "Provisional implementation start."
+        },
+        "webAppReady": {
+          "date": "2026-12-18",
+          "confidence": "Forecast",
+          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+        },
+        "testingFinish": {
+          "date": "2026-12-22",
+          "confidence": "Forecast",
+          "note": "Provisional completion of the feature acceptance checks."
+        },
+        "release": {
+          "date": "2027-01-08",
+          "confidence": "Forecast",
+          "note": "Conditional release forecast; readiness, acceptance and release approval are required."
+        },
+        "apiReady": {
+          "date": "",
+          "confidence": "TBD",
+          "note": "Date not confirmed."
+        }
+      }
+    },
+    {
+      "id": "APP-SIGNOFF-RECOVERY",
+      "title": "Sign-off after itinerary changes",
+      "lane": "Driver App V2",
+      "group": "Driver recovery",
+      "surfaces": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "status": "Conditional",
+      "start": "2027-01-25",
+      "finish": "2027-02-19",
+      "confidence": "Forecast",
+      "release": "2027-02-19",
+      "actual": "",
+      "scope": "Recover sign-off safely after route changes.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "active",
+        "relatedIds": [],
+        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "start": {
+          "date": "2027-01-25",
+          "confidence": "Forecast",
+          "note": "Provisional start of the remaining work."
+        },
+        "implementationStart": {
+          "date": "2027-01-25",
+          "confidence": "Forecast",
+          "note": "Provisional implementation start."
+        },
+        "webAppReady": {
+          "date": "2027-01-28",
+          "confidence": "Forecast",
+          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+        },
+        "testingFinish": {
+          "date": "2027-02-01",
+          "confidence": "Forecast",
+          "note": "Provisional completion of the feature acceptance checks."
+        },
+        "release": {
+          "date": "2027-02-19",
+          "confidence": "Forecast",
+          "note": "Conditional release forecast; readiness, acceptance and release approval are required."
+        },
+        "apiReady": {
+          "date": "",
+          "confidence": "TBD",
+          "note": "Date not confirmed."
+        }
+      }
+    },
+    {
+      "id": "APP-MULTI-ORDER-REPORTING",
+      "title": "Multi-order driver reporting",
+      "lane": "Driver App V2",
+      "group": "Driver journey",
+      "surfaces": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "status": "Awaiting decision",
+      "start": "2027-03-22",
+      "finish": "2027-04-16",
+      "confidence": "Forecast",
+      "release": "2027-04-16",
+      "actual": "",
+      "scope": "Support eligible order selection and independent reporting receipts.",
+      "dependencies": [],
+      "timeline": {
+        "visibility": "active",
+        "relatedIds": [],
+        "note": "Stage dates are provisional. The agreed target remains visible when the forecast differs.",
+        "start": {
+          "date": "2027-03-22",
+          "confidence": "Forecast",
+          "note": "Provisional start of the remaining work."
+        },
+        "decisionReview": {
+          "date": "2026-12-14",
+          "confidence": "Forecast",
+          "note": "Provisional design and scope checkpoint."
+        },
+        "implementationStart": {
+          "date": "2027-03-22",
+          "confidence": "Forecast",
+          "note": "Provisional implementation start."
+        },
+        "webAppReady": {
+          "date": "2027-04-01",
+          "confidence": "Forecast",
+          "note": "Provisional code-readiness checkpoint; acceptance testing follows."
+        },
+        "testingFinish": {
+          "date": "2027-04-08",
+          "confidence": "Forecast",
+          "note": "Provisional completion of the feature acceptance checks."
+        },
+        "release": {
+          "date": "2027-04-16",
+          "confidence": "Forecast",
+          "note": "Conditional release forecast; readiness, acceptance and release approval are required."
+        },
+        "apiReady": {
+          "date": "",
+          "confidence": "TBD",
+          "note": "Date not confirmed."
+        }
+      }
     }
   ]
 }
