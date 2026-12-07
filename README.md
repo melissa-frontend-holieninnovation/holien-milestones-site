@@ -2,6 +2,18 @@
 
 [Current Gantt roadmap](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/) · [Archived roadmaps](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/archive/)
 
+## Current approved public view
+
+The root `index.html` is the approved compact V1.5-style public roadmap, updated 7 December 2026. It is a self-contained bilingual HTML document with a single embedded public schedule (the application/json data element), five stage colours, monthly timeline, release markers, and date details on hover. Solid release markers represent actual or reported-live scoped releases, while outlined markers represent targets and forecasts. Unscheduled scope is kept separate from dated bars. No private ticket links or internal register are included.
+
+For future updates, reconcile the embedded public schedule with the planning source while preserving the compact renderer, stage semantics and bilingual parity. Do not publish private source identifiers, internal ticket links, priority data or resource assumptions. Verify both languages and the exact published artifact.
+
+**Migration boundary:** the older detailed renderer and its schedule in `roadmap/`, and `jira-milestones.svg`, are retained as legacy source/reference. They are not the current public presentation. Do not run the legacy build into the root or overwrite the approved compact view until its generator and tests have been migrated. All historical archives remain unchanged.
+
+## Previous detailed renderer (historical documentation)
+
+[Current Gantt roadmap](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/) · [Archived roadmaps](https://melissa-frontend-holieninnovation.github.io/holien-milestones-site/archive/)
+
 The root URL is the single current roadmap, retaining the compact typography, coloured lanes and release markers of V1.5. Older versions remain archived.
 
 Each delivery feature has one row with visible **Start** and **Release / target** columns. The row shows design/scope, API readiness or a required-by date, implementation, code readiness, testing finish and release. Coloured segments follow stage dates. Blank readiness dates remain open.
