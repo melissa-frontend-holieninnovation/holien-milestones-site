@@ -39,7 +39,7 @@ Functional completion target **19 March 2027** for essential Carrier, Driver, Se
 | 19–23 Apr | AU UAT, defect correction and regression |
 | 26–30 Apr | Staged rollout and post-release verification, final release approval |
 
-No new scope after functional completion. Unconfirmed detailed stage estimates are not invented; optional scope not essential before freeze remains deferred pending review.
+No new scope after functional completion. Every active feature has comparable remaining-work stage forecasts (design, API required-by where applicable, development, testing and delivery target). Stage forecasts are provisional; tutorial and multi-order reporting remain conditional pre-freeze scope pending review. Verification-only phases use testing/readiness ranges, not fictitious development or release evidence.
 
 ## Public scope
 
