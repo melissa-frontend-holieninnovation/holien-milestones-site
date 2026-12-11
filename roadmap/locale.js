@@ -1312,6 +1312,18 @@ const pairs=[
     "原定目標"
   ],
   [
+    "Agreed target phase",
+    "已確認目標階段"
+  ],
+  [
+    "New Fleet Web development follows V2; existing compatibility and rollback remain until retirement is approved.",
+    "Fleet Web 後續開發以 V2 為主；退場核准前保留既有相容與回復機制。"
+  ],
+  [
+    "Update route planning and roster workflows with weekly shift-based driver allocation, draft suggestions and manual adjustment.",
+    "更新路線規劃與班表流程，支援每週依班別分配司機、建議草稿與手動調整。"
+  ],
+  [
     "Proposed target phase",
     "建議交付階段"
   ],
@@ -1625,3 +1637,4 @@ if(typeof module==='object'&&module.exports){module.exports={zh,pairs};return;}
   window.roadmapLocale={lang,zh,tx,apply,restore};
 })(zh);
 })();
+
