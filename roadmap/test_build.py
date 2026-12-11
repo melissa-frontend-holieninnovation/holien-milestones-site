@@ -33,7 +33,7 @@ class RoadmapTest(unittest.TestCase):
     def test_april_target_plan_keeps_forecast_and_marks_proposals(self):
         self.assertEqual('2027-04-30', next(m['day'] for m in self.model['markers'] if m['title']=='April completion target'))
         self.assertEqual('2027-04-30 · Completion target', next(c[0] for c in self.model['cycles'] if c[0].startswith('2027-04-30')))
-        self.assertEqual(9, len([c for c in self.model['cycles'] if c[0].endswith(' · Agreed target')]))
+        self.assertEqual(5, len([c for c in self.model['cycles'] if c[0].endswith(' · Proposed target')]))
         self.assertIn('Target delivery plan · December to April', build.page(self.model))
         self.assertIn('V2 completion target: 30 Apr 2027.', build.page(self.model))
         self.assertNotIn('May business target', build.chart(self.model))
@@ -138,4 +138,3 @@ class RoadmapTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Invalid timeline checkpoint'):build.validate(model)
 
 if __name__=='__main__':unittest.main()
-

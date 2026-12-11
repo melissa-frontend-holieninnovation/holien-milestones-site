@@ -4,7 +4,7 @@
 
 ## Current approved public view
 
-The root `index.html` is the approved compact V1.5-style public roadmap, updated 7 December 2026. It is a self-contained bilingual HTML document with a single embedded public schedule (the application/json data element), five stage colours, monthly timeline, release markers, and date details on hover. Solid release markers represent actual or reported-live scoped releases, while outlined markers represent targets and forecasts. Unscheduled scope is kept separate from dated bars. No private ticket links or internal register are included.
+The root `index.html` is the approved compact V1.5-style public roadmap, updated 11 December 2026. It is a self-contained bilingual HTML document with a single embedded public schedule (the application/json data element), five stage colours, monthly timeline, release markers, and date details on hover. Solid release markers represent actual or reported-live scoped releases, while outlined markers represent targets and forecasts. Unscheduled scope is kept separate from dated bars. No private ticket links or internal register are included.
 
 For future updates, reconcile the embedded public schedule with the planning source while preserving the compact renderer, stage semantics and bilingual parity. Do not publish private source identifiers, internal ticket links, priority data or resource assumptions. Verify both languages and the exact published artifact.
 
@@ -31,11 +31,11 @@ All planned Web and Driver App V2 features target completion by **30 April 2027*
 | 2027-01-08 · Agreed target | Order Management, order details, proof of delivery, lists and future planning |
 | 2027-01-22 · Agreed target | Create Order and import; manager-controlled order redistribution |
 | 2027-02-05 · Readiness checkpoint | Release checkpoint |
-| 2027-02-19 · Proposed target | Route Planning and Roster Management; Core driver journey |
-| 2027-03-05 · Proposed target | Product scan feedback; Driver support contacts; Driver navigation and location |
-| 2027-03-19 · Proposed target | Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators |
-| 2027-04-02 · Proposed target | Driver tutorial and guided practice; Fleet Web navigation |
-| 2027-04-16 · Proposed target | Continuous lists; Management list sorting and filtering; Role templates and permissions |
+| 2027-02-19 · Agreed target | Route Planning and Roster Management; Core driver journey |
+| 2027-03-05 · Agreed target | Product scan feedback; Driver support contacts; Driver navigation and location |
+| 2027-03-19 · Agreed target | Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators |
+| 2027-04-02 · Agreed target | Driver tutorial and guided practice; Fleet Web navigation |
+| 2027-04-16 · Agreed target | Continuous lists; Management list sorting and filtering; Role templates and permissions |
 | 2027-04-30 · Completion target | Integrated V2 rollout |
 
 Testing is included within each feature. Final integrated acceptance and staged rollout occupy the 19–30 April target window. Readiness, accepted scope and approval are still required. The website's independent launch approval and unresolved scope remain undated.
@@ -48,9 +48,9 @@ The prototype, aesthetic update and functional V2 increments are separate delive
 
 ## Update and verify
 
-The public input is `roadmap/schedule.json`. A feature timeline checkpoint contains only `date`, `confidence` and a short public `note`. The `release` point is the active planned release (Target or Forecast confidence); `targetRelease` records the target. Never infer actual readiness or release approval from a planned date. Do not add private identifiers, feedback text, task links, internal priorities or resource assumptions.
+Historical only: the superseded detailed renderer used `roadmap/schedule.json`. The current input is the embedded JSON in root `index.html`. A feature timeline checkpoint contains only `date`, `confidence` and a short public `note`. The `release` point is the active planned release (Target or Forecast confidence); `targetRelease` records the target. Never infer actual readiness or release approval from a planned date. Do not add private identifiers, feedback text, task links, internal priorities or resource assumptions.
 
-Run from the repository root:
+The following commands apply only to the historical renderer; do not execute the legacy build into the current root:
 
 ```sh
 python3 roadmap/build.py
@@ -58,6 +58,6 @@ python3 -m unittest discover -s roadmap
 node --check roadmap/timeline.js
 ```
 
-GitHub Pages serves the root of `main`. Check generated HTML/SVG parity, target/forecast differences, stage dates, filtering, deep links and archive links before publishing. The renderer expands the chart to include later feature releases.
+GitHub Pages serves the root of `main`. Verify compact renderer topology, bilingual text, exact feature IDs and stage dates, approved versus forecast markers, privacy, and the deployed SHA before publishing. The 11 Dec compact view retains all 48 feature records; the legacy SVG is historical, not a competing current schedule.
 
 All ten older versions remain under `archive/` with historical notices. Their original version URLs redirect to the current roadmap. They are not maintained as parallel schedules.

@@ -1,5 +1,5 @@
 {
-  "updated": "11 Dec 2026",
+  "updated": "04 Dec 2026",
   "begin": "2026-12-01",
   "end": "2027-04-30",
   "lanes": [
@@ -37,12 +37,12 @@
       "8 January: Order Management, order details and direct proof of delivery. 22 January: Create Order and import; manager-controlled order redistribution."
     ],
     [
-      "February 2027 · Agreed target phase",
+      "February 2027 · Proposed target phase",
       "Operational optimisation",
       "Route Planning and Roster Management; Core driver journey."
     ],
     [
-      "March 2027 · Agreed target phase",
+      "March 2027 · Proposed target phase",
       "Driver App V2",
       "Product scan feedback; Driver support contacts; Driver navigation and location; Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators."
     ],
@@ -79,27 +79,27 @@
       "Readiness checkpoint only; no feature release is assumed."
     ],
     [
-      "2027-02-19 · Agreed target",
+      "2027-02-19 · Proposed target",
       "Route Planning and Roster Management; Core driver journey",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-03-05 · Agreed target",
+      "2027-03-05 · Proposed target",
       "Product scan feedback; Driver support contacts; Driver navigation and location",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-03-19 · Agreed target",
+      "2027-03-19 · Proposed target",
       "Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-04-02 · Agreed target",
+      "2027-04-02 · Proposed target",
       "Driver tutorial and guided practice; Fleet Web navigation",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-04-16 · Agreed target",
+      "2027-04-16 · Proposed target",
       "Continuous lists; Management list sorting and filtering; Role templates and permissions",
       "Target allocation; readiness, testing and release approval required."
     ],
@@ -131,27 +131,27 @@
       "Deliver both features with their existing integration and acceptance checks."
     ],
     [
-      "2027-02-19 · Agreed target",
+      "2027-02-19 · Proposed target",
       "Route Planning and Roster Management; Core driver journey",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-03-05 · Agreed target",
+      "2027-03-05 · Proposed target",
       "Product scan feedback; Driver support contacts; Driver navigation and location",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-03-19 · Agreed target",
+      "2027-03-19 · Proposed target",
       "Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-04-02 · Agreed target",
+      "2027-04-02 · Proposed target",
       "Driver tutorial and guided practice; Fleet Web navigation",
       "Target allocation; readiness, testing and release approval required."
     ],
     [
-      "2027-04-16 · Agreed target",
+      "2027-04-16 · Proposed target",
       "Continuous lists; Management list sorting and filtering; Role templates and permissions",
       "Target allocation; readiness, testing and release approval required."
     ],
@@ -226,8 +226,7 @@
     "All planned Web and Driver App V2 features target completion by 30 April 2027. The dates are accelerated target allocations, not capacity-validated commitments.",
     "The delivery cadence is every two weeks from 11 December, with the explicit 24 December exception.",
     "Remaining work must be recalibrated against the target windows. Readiness and release approval remain required.",
-    "Additional driver workflow scope is shown as conditional forecasts. Existing targets remain unchanged; capacity validation is open.",
-    "New Fleet Web development follows V2; existing compatibility and rollback remain until retirement is approved."
+    "Additional driver workflow scope is shown as conditional forecasts. Existing targets remain unchanged; capacity validation is open."
   ],
   "features": [
     {
@@ -1616,7 +1615,7 @@
       "confidence": "Target",
       "release": "2027-02-19",
       "actual": "",
-      "scope": "Update route planning and roster workflows with weekly shift-based driver allocation, draft suggestions and manual adjustment.",
+      "scope": "Update route planning and roster workflows.",
       "dependencies": [],
       "timeline": {
         "visibility": "active",
