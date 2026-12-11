@@ -22,23 +22,24 @@ Agreed targets are retained separately from conditional forecasts. Solid points 
 
 ## Target delivery plan
 
-All planned Web and Driver App V2 features target completion by **30 April 2027**. The dated feature stages are accelerated target allocations, not capacity-validated commitments. Actual checkpoints are preserved; API required-by dates are not readiness evidence. Earlier estimates are superseded as the active schedule.
+Functional completion target **19 March 2027** for essential Carrier, Driver, Sender and Consignee scope; staged production rollout target **30 April 2027**, subject to final approval. The compact chart is authoritative; intermediate dates are targets, not release evidence.
 
 | Target cycle | Scope |
 | --- | --- |
-| 2026-12-11 · Agreed target | Web V2 prototype, future-date assignment, fleet notifications and GA4 |
-| 2026-12-24 · Agreed target | Web V2 theme and aesthetics |
-| 2027-01-08 · Agreed target | Order Management, order details, proof of delivery, lists and future planning |
-| 2027-01-22 · Agreed target | Create Order and import; manager-controlled order redistribution |
-| 2027-02-05 · Readiness checkpoint | Release checkpoint |
-| 2027-02-19 · Agreed target | Route Planning and Roster Management; Core driver journey |
-| 2027-03-05 · Agreed target | Product scan feedback; Driver support contacts; Driver navigation and location |
-| 2027-03-19 · Agreed target | Scanning and proof recovery; Continue at another eligible stop; Operational completion indicators |
-| 2027-04-02 · Agreed target | Driver tutorial and guided practice; Fleet Web navigation |
-| 2027-04-16 · Agreed target | Continuous lists; Management list sorting and filtering; Role templates and permissions |
-| 2027-04-30 · Completion target | Integrated V2 rollout |
+| 11 Dec 2026 | Existing fortnightly release; actual deployment evidence required |
+| 24 Dec | Fleet visual-only migration; QA and retest |
+| 8 Jan 2027 | OM List/Map, Edit Order, direct POD, future shift; Data Retention readiness review only |
+| 22 Jan | Create/Import and manager-controlled redistribution; separate API and QA gates |
+| 5 Feb | Backbone and holiday readiness, outstanding defects; no mandatory release |
+| 19 Feb | Route Planning, Roster, Driver core; Sender and Consignee authentication foundations |
+| 5 Mar | Driver navigation, scan feedback, support; Sender Create/Import and public tracking/QR |
+| 19 Mar | Driver POD/recovery, Sender order history, Consignee search/detail/ETA/POD, essential Carrier scope |
+| 22–31 Mar | Cross-module integration, defect correction and feature freeze |
+| 1–16 Apr | Independent full system regression including permissions, data accuracy, iOS and Android |
+| 19–23 Apr | AU UAT, defect correction and regression |
+| 26–30 Apr | Staged rollout and post-release verification, final release approval |
 
-Testing is included within each feature. Final integrated acceptance and staged rollout occupy the 19–30 April target window. Readiness, accepted scope and approval are still required. The website's independent launch approval and unresolved scope remain undated.
+No new scope after functional completion. Unconfirmed detailed stage estimates are not invented; optional scope not essential before freeze remains deferred pending review.
 
 ## Public scope
 
