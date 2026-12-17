@@ -28,8 +28,8 @@ Functional completion target **19 March 2027** for essential Carrier, Driver, Se
 | --- | --- |
 | 11 Dec 2026 | Existing fortnightly release; actual deployment evidence required |
 | 24 Dec | Fleet visual-only migration; QA and retest |
-| 8 Jan 2027 | OM List/Map, Edit Order, direct POD, future shift; Data Retention readiness review only |
-| 22 Jan | Create/Import and manager-controlled redistribution; separate API and QA gates |
+| 8 Jan 2027 | OM List/Map, Edit Order, direct POD, future shift; Create Order |
+| 22 Jan | Import Orders and Import History, Orders and Run Sheets lists, Data Retention, manager-controlled redistribution; separate API and QA gates |
 | 5 Feb | Backbone and holiday readiness, outstanding defects; no mandatory release |
 | 19 Feb | Route Planning, Roster, Driver core; Sender and Consignee authentication foundations |
 | 5 Mar | Driver navigation, scan feedback, support; Sender Create/Import and public tracking/QR |
